@@ -1,0 +1,68 @@
+ /* Container for the progress bar */
+.progress-container {
+	width: 150px;
+	background-color: white; /* Light gray background */
+	border-radius: 10px;
+	overflow: hidden; /* Ensures the progress bar stays within the container */
+	height: 10px;
+	margin-top: 3px;
+}
+
+/* The actual progress bar */
+.progress-bar {
+	width: 0%;
+	height: 100%;
+	background-color: #004085; /* Teal color for the progress */
+	text-align: center;
+	line-height: 20px; /* Center the text vertically */
+	color: white;
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.banner-button {
+	padding: 0px;
+	margin: 0px;
+	cursor: pointer;
+	vertical-align: middle;
+	font-weight: bold;
+}	
+
+.zoom-small-a {
+	font-size: 16px;
+	height: 30px;
+	width: 42px;
+}
+
+.zoom-large-a {
+	font-size: 22px;
+	height: 30px;
+	width: 42px;
+}
+
+.banner-text {
+	font-size: 20px;
+	font-weight: bold;
+	color: #555;
+}
+
+.filter-failed {
+	padding-top: 3px;
+	background-color: #004085;
+	height: 30px;
+	width: 38px;
+}
+
+.filter-succeeded {
+	padding-top: 3px;	
+	background-color: #004085;	
+	height: 30px;
+	width: 38px;
+}
+
+.filter-flagged {
+	padding-top: 3px;
+	background-color: #004085;
+	height: 30px;
+	width: 38px;
+}

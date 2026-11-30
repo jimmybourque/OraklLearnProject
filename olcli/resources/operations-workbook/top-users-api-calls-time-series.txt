@@ -1,0 +1,30 @@
+AppEvents
+| where TimeGenerated >= startofday(ago(7d))
+| where TimeGenerated < startofday(now() + 1d)
+| where Name == "orakllearn.user.activity.api_request"
+| where isnotempty(UserAuthenticatedId)
+| extend
+    username = coalesce(tostring(Properties["user.username"]), "Unknown"),
+    displayName = coalesce(tostring(Properties["user.display_name"]), "Unknown")
+| extend userLabel = strcat(username, " — ", displayName)
+| join kind=inner (
+    AppEvents
+    | where TimeGenerated >= startofday(ago(7d))
+    | where TimeGenerated < startofday(now() + 1d)
+    | where Name == "orakllearn.user.activity.api_request"
+    | where isnotempty(UserAuthenticatedId)
+    | extend
+        username = coalesce(tostring(Properties["user.username"]), "Unknown"),
+        displayName = coalesce(tostring(Properties["user.display_name"]), "Unknown")
+    | extend userLabel = strcat(username, " — ", displayName)
+    | summarize totalApiCalls = count() by userLabel
+    | top 20 by totalApiCalls desc
+    | project userLabel
+) on userLabel
+| project TimeGenerated, userLabel
+| make-series apiCallCount = count() default = 0
+    on TimeGenerated
+    from startofday(ago(7d))
+    to startofday(now() + 1d)
+    step 1d
+    by userLabel

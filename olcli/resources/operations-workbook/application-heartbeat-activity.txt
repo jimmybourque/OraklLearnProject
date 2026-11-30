@@ -1,0 +1,17 @@
+let lookback = 24h;
+let binSize = 15m;
+AppMetrics
+| where TimeGenerated >= ago(lookback)
+| where Name == "orakllearn.instance.heartbeat"
+| extend ServiceName = coalesce(tostring(AppRoleName), tostring(Properties["instance.name"]), "Unknown")
+| extend Service = replace_regex(
+    replace_regex(
+        replace_regex(ServiceName, @"^[0-9a-fA-F]+-", ""),
+        @"^orakllearn-", ""),
+    @"-+\d+$", "")
+| make-series Heartbeats = sum(Sum) default = 0
+    on TimeGenerated
+    from ago(lookback)
+    to now()
+    step binSize
+    by Service

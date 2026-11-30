@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Flux cible d’importation documentaire</title>
+  <desc id="desc">Un document est validé, extrait, normalisé, prévisualisé puis transformé en livre brouillon.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#52637a"/></marker>
+    <style>
+      .b{fill:#fff;stroke:#334155;stroke-width:2;rx:14}.p{fill:#e8f0ff;stroke:#315ca8}.g{fill:#e8f8f1;stroke:#287a58}.o{fill:#fff5dd;stroke:#a66b13}
+      .t{font:600 17px "Segoe UI",Arial;fill:#182235;text-anchor:middle}.s{font:14px "Segoe UI",Arial;fill:#40506a;text-anchor:middle}.h{font:700 26px "Segoe UI",Arial;fill:#152238}
+      .l{stroke:#52637a;stroke-width:2.2;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1200" height="430" fill="#f7f9fc"/>
+  <text x="45" y="48" class="h">Importation vers un livre éditable</text>
+  <rect x="40" y="135" width="165" height="90" class="b p"/>
+  <text x="123" y="170" class="t">Téléversement</text><text x="123" y="197" class="s">DOCX, PDF, MD, HTML</text>
+  <rect x="250" y="135" width="165" height="90" class="b o"/>
+  <text x="333" y="170" class="t">Validation</text><text x="333" y="197" class="s">Type, taille, sécurité</text>
+  <rect x="460" y="135" width="165" height="90" class="b g"/>
+  <text x="543" y="170" class="t">Extraction</text><text x="543" y="197" class="s">Texte et médias</text>
+  <rect x="670" y="135" width="165" height="90" class="b g"/>
+  <text x="753" y="170" class="t">Normalisation</text><text x="753" y="197" class="s">Sections et chapitres</text>
+  <rect x="880" y="135" width="125" height="90" class="b p"/>
+  <text x="943" y="170" class="t">Aperçu</text><text x="943" y="197" class="s">Correction</text>
+  <rect x="1050" y="135" width="120" height="90" class="b p"/>
+  <text x="1110" y="170" class="t">Brouillon</text><text x="1110" y="197" class="s">Book</text>
+  <path d="M205 180 H250" class="l"/><path d="M415 180 H460" class="l"/><path d="M625 180 H670" class="l"/><path d="M835 180 H880" class="l"/><path d="M1005 180 H1050" class="l"/>
+  <rect x="460" y="290" width="375" height="75" class="b o"/>
+  <text x="648" y="320" class="t">Rapport d’importation</text>
+  <text x="648" y="346" class="s">Avertissements, éléments ignorés et provenance</text>
+  <path d="M543 225 V290" class="l"/><path d="M753 225 V290" class="l"/>
+</svg>

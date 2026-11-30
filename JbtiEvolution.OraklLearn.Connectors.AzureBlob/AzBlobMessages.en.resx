@@ -1,0 +1,231 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AzureBlobGetUploadUrl" xml:space="preserve">
+    <value>Creation of an empty blob for user upload</value>
+  </data>
+  <data name="AzureBlobGetUploadUrlException" xml:space="preserve">
+    <value>Blob creation failed</value>
+  </data>
+  <data name="AzureBlobGetUploadUrlSuccess" xml:space="preserve">
+    <value>Blob creation successful</value>
+  </data>
+  <data name="AzureBlobStorageBytesWriteException" xml:space="preserve">
+    <value>Error occurred during the transfer of bytes to Azure Blob Storage</value>
+  </data>
+  <data name="AzureBlobStorageDeletionException" xml:space="preserve">
+    <value>Error occurred while deleting the Azure Blob object</value>
+  </data>
+  <data name="AzureBlobStorageGetUrlException" xml:space="preserve">
+    <value>SAS generation failed</value>
+  </data>
+  <data name="AzureBlobStoragePrefixedDeletionException" xml:space="preserve">
+    <value>Error occurred while deleting Azure Blob objects with the prefix '{0}'</value>
+  </data>
+  <data name="AzureBlobStoragePrefixedListException" xml:space="preserve">
+    <value>Error occurred while listing Azure Blob objects with the prefix '{0}'</value>
+  </data>
+  <data name="AzureBlobStorageRead" xml:space="preserve">
+    <value>Reading of the filefrom Azure Blob Storage</value>
+  </data>
+  <data name="AzureBlobStorageReadException" xml:space="preserve">
+    <value>Error occurred during the reading of the file from Azure Blob Storage</value>
+  </data>
+  <data name="AzureBlobStorageReadSuccess" xml:space="preserve">
+    <value>Reading completed from Azure Blob Storage</value>
+  </data>
+  <data name="AzureBlobStorageStreamWriteException" xml:space="preserve">
+    <value>Error occurred during the transfer of the stream to Azure Blob Storage</value>
+  </data>
+  <data name="DeletingFromBlobStorage" xml:space="preserve">
+    <value>Deleting an Azure Blob object</value>
+  </data>
+  <data name="DeletingFromBlobStorageSuccess" xml:space="preserve">
+    <value>Deletion completed for an Azure Blob object</value>
+  </data>
+  <data name="DeletingPrefixedFromBlobStorage" xml:space="preserve">
+    <value>Deleting Azure Blob objects with the prefix '{0}'</value>
+  </data>
+  <data name="DeletingPrefixedFromBlobStorageSuccess" xml:space="preserve">
+    <value>Successfully deleted {0} Azure Blob objects with the prefix '{1}'</value>
+  </data>
+  <data name="GetPrefixedListFromBlobStorage" xml:space="preserve">
+    <value>Listing Azure Blob objects with the prefix '{0}'</value>
+  </data>
+  <data name="GetPrefixedListFromBlobStorageSuccess" xml:space="preserve">
+    <value>Successfully listing {0} Azure Blob objects with the prefix '{1}'</value>
+  </data>
+  <data name="IfBlobExists" xml:space="preserve">
+    <value>Checking that a file exists</value>
+  </data>
+  <data name="IfBlobExistsException" xml:space="preserve">
+    <value>Error occurred while checking whether a file exists</value>
+  </data>
+  <data name="IfBlobExistsSuccess" xml:space="preserve">
+    <value>Successfully checking that a file exists (exists={0})</value>
+  </data>
+  <data name="ReadJsonException" xml:space="preserve">
+    <value>An error occurred while reading a JSON file from Azure Blob Storage</value>
+  </data>
+  <data name="ReadJsonWithETag" xml:space="preserve">
+    <value>Reading the file from Azure Blob Storage with ETag</value>
+  </data>
+  <data name="ReadJsonWithETagException" xml:space="preserve">
+    <value>An error occurred while reading the file from Azure Blob Storage with the ETag</value>
+  </data>
+  <data name="ReadETagException" xml:space="preserve">
+    <value>An error occurred while reading the file’s ETag from Azure Blob Storage</value>
+  </data>
+  <data name="ReadJsonWithETagSuccess" xml:space="preserve">
+    <value>Successfully read the file from Azure Blob Storage with ETag.</value>
+  </data>
+  <data name="ServerSideCopySucceeded" xml:space="preserve">
+    <value>Server-side blob copies succeeded</value>
+  </data>
+  <data name="TransferringBytesEtagPrecondFailed" xml:space="preserve">
+    <value>Failed to write a file to Azure Blob Storage — invalid ETag</value>
+  </data>
+  <data name="TransferringBytesEtagToBlobStorage" xml:space="preserve">
+    <value>Writing a file to Azure Blob Storage with ETag</value>
+  </data>
+  <data name="TransferringBytesEtagToBlobStorageSuccess" xml:space="preserve">
+    <value>Successful write of a file to Azure Blob Storage with ETag</value>
+  </data>
+  <data name="TransferringBytesEtagWriteException" xml:space="preserve">
+    <value>Failed to write a file to Azure Blob Storage</value>
+  </data>
+  <data name="TransferringBytesToBlobStorage" xml:space="preserve">
+    <value>Bytes transfer to Azure Blob Storage</value>
+  </data>
+  <data name="TransferringBytesToBlobStorageSuccess" xml:space="preserve">
+    <value>Bytes transferred to Azure Blob Storage</value>
+  </data>
+  <data name="TransferringtStreamToBlobStorage" xml:space="preserve">
+    <value>Streaming transfert to Azure Blob Storage</value>
+  </data>
+  <data name="TransferringtStreamToBlobStorageSuccess" xml:space="preserve">
+    <value>Stream transferred to Azure Blob Storage</value>
+  </data>
+  <data name="ReadETag" xml:space="preserve">
+    <value>Reading the file’s ETag in Azure Blob Storage</value>
+  </data>
+  <data name="ReadETagSuccess" xml:space="preserve">
+    <value>Successfully read the file’s ETag in Azure Blob Storage</value>
+  </data>
+</root>

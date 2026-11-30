@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Architecture actuelle de OraklLearn</title>
+  <desc id="desc">Flux entre les utilisateurs, les API, Azure Blob Storage, Service Bus, les travailleurs, OpenAI, l’indexeur et le catalogue.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#52637a"/>
+    </marker>
+    <style>
+      .box { fill:#ffffff; stroke:#334155; stroke-width:2; rx:14; }
+      .primary { fill:#e8f0ff; stroke:#315ca8; }
+      .worker { fill:#e8f8f1; stroke:#287a58; }
+      .data { fill:#fff5dd; stroke:#a66b13; }
+      .external { fill:#f5ebff; stroke:#7444a4; }
+      .label { font:600 18px "Segoe UI", Arial, sans-serif; fill:#182235; text-anchor:middle; }
+      .small { font:14px "Segoe UI", Arial, sans-serif; fill:#40506a; text-anchor:middle; }
+      .line { stroke:#52637a; stroke-width:2.2; fill:none; marker-end:url(#arrow); }
+      .dash { stroke-dasharray:7 6; }
+      .title { font:700 28px "Segoe UI", Arial, sans-serif; fill:#152238; }
+      .subtitle { font:15px "Segoe UI", Arial, sans-serif; fill:#52637a; }
+    </style>
+  </defs>
+  <rect width="1200" height="650" fill="#f7f9fc"/>
+  <text x="50" y="48" class="title">Architecture fonctionnelle actuelle</text>
+  <text x="50" y="75" class="subtitle">Portails Web, traitements asynchrones et persistance sans base de données</text>
+
+  <rect x="45" y="145" width="180" height="90" class="box primary"/>
+  <text x="135" y="181" class="label">Utilisateurs</text>
+  <text x="135" y="207" class="small">Portail Web</text>
+
+  <rect x="45" y="390" width="180" height="90" class="box primary"/>
+  <text x="135" y="426" class="label">Administrateurs</text>
+  <text x="135" y="452" class="small">Portail Admin</text>
+
+  <rect x="315" y="120" width="200" height="110" class="box primary"/>
+  <text x="415" y="162" class="label">API utilisateur</text>
+  <text x="415" y="188" class="small">Validation, édition,</text>
+  <text x="415" y="209" class="small">collection, révision</text>
+
+  <rect x="315" y="380" width="200" height="110" class="box primary"/>
+  <text x="415" y="422" class="label">AdminAPI</text>
+  <text x="415" y="448" class="small">Profils, coûts, traces</text>
+  <text x="415" y="469" class="small">et catalogue</text>
+
+  <rect x="605" y="75" width="210" height="95" class="box data"/>
+  <text x="710" y="113" class="label">Azure Blob</text>
+  <text x="710" y="139" class="small">JSON, médias, index, PDF</text>
+
+  <rect x="605" y="230" width="210" height="95" class="box data"/>
+  <text x="710" y="268" class="label">Service Bus</text>
+  <text x="710" y="294" class="small">Files par niveau de service</text>
+
+  <rect x="605" y="390" width="210" height="95" class="box worker"/>
+  <text x="710" y="428" class="label">Indexer</text>
+  <text x="710" y="454" class="small">Publication et intégrité</text>
+
+  <rect x="925" y="205" width="220" height="110" class="box worker"/>
+  <text x="1035" y="247" class="label">Generator Host</text>
+  <text x="1035" y="273" class="small">Processeurs, limites,</text>
+  <text x="1035" y="294" class="small">transactions, idempotence</text>
+
+  <rect x="925" y="65" width="220" height="90" class="box external"/>
+  <text x="1035" y="102" class="label">OpenAI</text>
+  <text x="1035" y="128" class="small">Texte, image, audio</text>
+
+  <rect x="925" y="420" width="220" height="90" class="box worker"/>
+  <text x="1035" y="457" class="label">Catalogue</text>
+  <text x="1035" y="483" class="small">Index mémoire et recherche</text>
+
+  <path d="M225 190 H315" class="line"/>
+  <path d="M225 435 H315" class="line"/>
+  <path d="M515 150 L605 120" class="line"/>
+  <path d="M515 196 L605 260" class="line"/>
+  <path d="M515 414 L605 145" class="line dash"/>
+  <path d="M515 450 H605" class="line"/>
+  <path d="M815 276 H925" class="line"/>
+  <path d="M1035 205 V155" class="line"/>
+  <path d="M925 248 L815 130" class="line"/>
+  <path d="M710 390 V170" class="line dash"/>
+  <path d="M815 438 H925" class="line"/>
+  <path d="M925 470 L515 210" class="line dash"/>
+
+  <text x="548" y="251" class="small">message</text>
+  <text x="866" y="267" class="small">traitement</text>
+  <text x="862" y="454" class="small">index</text>
+</svg>

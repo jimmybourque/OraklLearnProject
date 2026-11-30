@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="common/topmenu.css">
+    <link rel="stylesheet" href="generator/common.css">
+    <link rel="stylesheet" href="generator/mainmenu.css">
+    <link rel="stylesheet" href="common/bookstructureeditor.css">
+    <link rel="stylesheet" href="common/bookstructurerelatedcontent.css">
+    <link rel="stylesheet" href="generator/viewsubjectselect.css">
+    <link rel="stylesheet" href="generator/viewconsole.css?v=console-trace-download-20260620">
+    <link rel="stylesheet" href="generator/popup.css">
+    <link rel="stylesheet" href="generator/presentation.css">
+    <link rel="stylesheet" href="common/responsive.css">
+
+    <script src="common.js"></script>
+    <script src="common-values.js"></script>
+    <script src="api.js"></script>
+    <script src="common/language.js"></script>
+    <script src="common/topmenu.js?v=topmenu-colors-20260620"></script>
+    <script src="generator/language.js"></script>
+    <script src="azure-openid.js?v=auth-cookie-session-20260710"></script>
+    <script src="generator/api.js"></script>
+    <script src="generator/common.js"></script>
+    <script src="generator/render.js"></script>
+    <script src="generator/values.js"></script>
+    <script src="generator/mainmenu.js"></script>
+    <script src="generator/viewbookstructure.js"></script>
+    <script src="common/bookstructureeditor.js"></script>
+    <script src="common/bookstructurerelatedcontent.js"></script>
+    <script src="common/bookstructuremenu.js"></script>
+    <script src="generator/viewsubjectselect.js"></script>
+    <script src="generator/viewconsole.js?v=console-trace-download-20260620"></script>
+    <script src="generator/viewbookinvoice.js"></script>
+    <script src="generator/viewbookreference.js"></script>
+    <script src="generator-events.js"></script>
+    <script src="generator/viewgenbooksettings1.js"></script>
+    <script src="generator/viewgenbooksettings2.js"></script>
+    <script src="generator/viewregenbooksettings.js"></script>
+    <script src="generator/viewbooktopic.js"></script>
+    <script src="generator/viewbookgenerated.js"></script>
+    <script src="generator/viewwelcome.js"></script>
+    <script src="generator/viewexamquestions.js"></script>
+    <script src="generator/viewexamsettings.js"></script>
+    <script src="generator/viewexamgenerated.js"></script>
+</head>
+
+<body class="container">
+
+    <div id="view" class="view"></div>
+
+    <div class="ribbon">
+        <div class="navigation-actions">
+            <button id="navigatePrior" data-csp-action="navigatePrior" class="no-select"></button>
+
+            <button id="navigateAbort" data-csp-action="abortConsole" style="display: none;"></button>
+
+            <button id="navigateNext" data-csp-action="navigateNext" class="no-select"></button>
+        </div>
+        <div class="navigation-progress"></div>
+    </div>
+
+    <!-- Popup modal -->
+    <div id="popupRelatedContents" class="modal-background" style="display: none; z-index: 6000;">
+        <div class="modal">
+            <div id='relatedContentView'></div>
+        </div>
+    </div>
+
+    <div id="popupBookList" class="modal-background" style="display: none; z-index: 6000;">
+        <div class="modal-list">
+            <div id='popupBookListView'></div>
+        </div>
+    </div>
+</body>
+</html>

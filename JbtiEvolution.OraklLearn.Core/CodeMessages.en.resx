@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CalculateNextDailyRunFailed" xml:space="preserve">
+    <value>Could not calculate the next daily run for '{0}'</value>
+  </data>
+  <data name="CalculateNextWeeklyRunFailed" xml:space="preserve">
+    <value>Could not calculate the next weekly run for '{0}'</value>
+  </data>
+  <data name="CalculateNextMonthlyRunFailed" xml:space="preserve">
+    <value>Could not calculate the next monthly run for '{0}'</value>
+  </data>
+  <data name="InvalidScheduleTime" xml:space="preserve">
+    <value>Invalid time '{0}' for schedule '{1}'</value>
+  </data>
+  <data name="MissingDaysOfWeek" xml:space="preserve">
+    <value>Weekly schedule '{0}' must define {1}</value>
+  </data>
+  <data name="UnsupportedScheduleKind" xml:space="preserve">
+    <value>Unsupported schedule kind: {0}</value>
+  </data>
+  <data name="InvalidDayValue" xml:space="preserve">
+    <value>Monthly schedule '{0}' must define {1} between 1 and 31</value>
+  </data>
+  <data name="StartingSchedule" xml:space="preserve">
+    <value>Starting schedule loop for {0}</value>
+  </data>
+  <data name="ScheduleNextRun" xml:space="preserve">
+    <value>Next run for {0} is {1:u}</value>
+  </data>
+  <data name="RunningScheduleFailed" xml:space="preserve">
+    <value>Error while running schedule {0}</value>
+  </data>
+  <data name="StoppedSchedule" xml:space="preserve">
+    <value>Stopped schedule loop for {0}</value>
+  </data>
+  <data name="StartingDataIntegrityWorker" xml:space="preserve">
+    <value>[WORKER] Starting Data Integrity Worker</value>
+  </data>
+  <data name="NoScheduleDefinedForDataIntegrity" xml:space="preserve">
+    <value>No scheduling configuration is defined for the data integrity task.</value>
+  </data>
+  <data name="ScheduleLabel_NoSchedule" xml:space="preserve">
+    <value>No schedules are configured.</value>
+  </data>
+  <data name="ScheduleLabel_MonthlyWithFallback" xml:space="preserve">
+    <value>{0}, or on the last day when the month is shorter.</value>
+  </data>
+  <data name="ScheduleLabel_MonthlyDescription" xml:space="preserve">
+    <value>Schedule '{0}' runs on day {1} of each month at {2} ({3})</value>
+  </data>
+  <data name="ScheduleLabel_MonthlyNoDayConfigured" xml:space="preserve">
+    <value>Schedule '{0}' runs every month at {1} ({2}), but no day of the month is configured.</value>
+  </data>
+  <data name="ScheduleLabel_WeeklyDescription" xml:space="preserve">
+    <value>Schedule '{0}' runs every {1} at {2} ({3}).</value>
+  </data>
+  <data name="ScheduleLabel_WeeklyNoDaysConfigured" xml:space="preserve">
+    <value>Schedule '{0}' runs every week at {1} ({2}), but no days of the week are configured.</value>
+  </data>
+  <data name="ScheduleLabel_DailyDescription" xml:space="preserve">
+    <value>Schedule '{0}' runs every day at {1} ({2}).</value>
+  </data>
+  <data name="ScheduleLabel_ScheduleDisabled" xml:space="preserve">
+    <value>Schedule '{0}' is disabled.</value>
+  </data>
+  <data name="ScheduleLabel_UnknownRecurrenceKind" xml:space="preserve">
+    <value>Schedule '{0}' uses an unknown recurrence kind.</value>
+  </data>
+  <data name="ScheduleLabel_FirstDay" xml:space="preserve">
+    <value>_</value>
+  </data>
+  <data name="ScheduleLabel_NextDay" xml:space="preserve">
+    <value>_</value>
+  </data>
+  <data name="ScheduleLabel_And" xml:space="preserve">
+    <value>and</value>
+  </data>
+  <data name="ScheduleConflictName" xml:space="preserve">
+    <value>A schedule name collision was detected for '{0}'. Schedule names must be unique.</value>
+  </data>
+  <data name="ScheduleWithNextRun" xml:space="preserve">
+    <value>{0} Next run {1}</value>
+  </data>
+  <data name="BucketCollectionMinimumTwoBucket" xml:space="preserve">
+    <value>At least two buckets are required</value>
+  </data>
+</root>

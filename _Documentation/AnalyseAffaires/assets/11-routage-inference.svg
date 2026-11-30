@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Routage de l’inférence par portée</title>
+  <desc id="desc">Une demande passe par une politique de routage qui sélectionne un candidat selon capacité, budget et circuit, puis trace le résultat.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#52637a"/></marker>
+    <style>
+      .b{fill:#fff;stroke:#334155;stroke-width:2;rx:14}.p{fill:#e8f0ff;stroke:#315ca8}.g{fill:#e8f8f1;stroke:#287a58}.o{fill:#fff5dd;stroke:#a66b13}.v{fill:#f5ebff;stroke:#7444a4}
+      .t{font:600 17px "Segoe UI",Arial;fill:#182235;text-anchor:middle}.s{font:14px "Segoe UI",Arial;fill:#40506a;text-anchor:middle}.h{font:700 26px "Segoe UI",Arial;fill:#152238}
+      .l{stroke:#52637a;stroke-width:2.2;fill:none;marker-end:url(#a)}.d{stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="1200" height="500" fill="#f7f9fc"/>
+  <text x="45" y="48" class="h">Routage, repli et budget d’inférence</text>
+  <rect x="45" y="185" width="180" height="90" class="b p"/>
+  <text x="135" y="221" class="t">Portée</text><text x="135" y="247" class="s">Texte, image, audio</text>
+  <rect x="285" y="185" width="220" height="90" class="b o"/>
+  <text x="395" y="221" class="t">Politique</text><text x="395" y="247" class="s">Qualité, coût, délai</text>
+  <rect x="565" y="185" width="200" height="90" class="b v"/>
+  <text x="665" y="221" class="t">Routeur</text><text x="665" y="247" class="s">Capacité et circuit</text>
+  <rect x="840" y="80" width="200" height="75" class="b g"/>
+  <text x="940" y="112" class="t">Candidat A</text><text x="940" y="136" class="s">Prioritaire</text>
+  <rect x="840" y="195" width="200" height="75" class="b g"/>
+  <text x="940" y="227" class="t">Candidat B</text><text x="940" y="251" class="s">Repli autorisé</text>
+  <rect x="840" y="310" width="200" height="75" class="b g"/>
+  <text x="940" y="342" class="t">Candidat C</text><text x="940" y="366" class="s">Optionnel</text>
+  <rect x="1065" y="195" width="105" height="75" class="b p"/>
+  <text x="1118" y="227" class="t">Résultat</text><text x="1118" y="251" class="s">et coût</text>
+  <path d="M225 230 H285" class="l"/><path d="M505 230 H565" class="l"/>
+  <path d="M765 215 L840 130" class="l"/><path d="M765 230 H840" class="l"/><path d="M765 245 L840 335" class="l"/>
+  <path d="M1040 117 C1090 130 1118 165 1118 195" class="l"/><path d="M1040 232 H1065" class="l"/><path d="M1040 347 C1090 335 1118 300 1118 270" class="l"/>
+  <path d="M1118 270 C1080 455 665 445 665 275" class="l d"/>
+  <text x="850" y="430" class="s">mesures, budget et état de circuit</text>
+</svg>

@@ -1,0 +1,65 @@
+Client->API:HTTP/GET collection/exams
+activate API
+
+# UI initialization
+API->Storage:Read profile and projects
+deactivate API
+activate Storage
+
+Storage->API:d
+deactivate Storage
+activate API
+
+alt session enabled
+  API->API: Read plan
+end
+
+API->Client:array[exam], session-data?
+deactivate API
+activate Client
+
+# Creates a new project with selected exams
+note over Client, API: Create a new project with selected exams by user
+Client->API:HTTP/POST reviewproject
+activate API
+
+API->Storage: Create new project
+API->Storage: Read and update profile
+
+API->Client: project-data
+deactivate API
+
+# Start a practice session
+note over Client, API: Start a session from a selected project
+Client->API: HTTP/POST reviewproject/{project-id}/session
+activate API
+
+API->Storage: Read project
+API->API: Create practice plan
+API->Storage: Update project with plan
+API->Storage: Read and update the profile
+
+API->Client: session-data
+deactivate API
+
+# Start a practice session
+note over Client, API: Terminate a session
+Client->API: HTTP/DELETE reviewproject/{project-id}/session/{session-id}
+activate API
+API->Storage: Read and update project
+API->Storage: Read and update profile
+
+API->Client:
+deactivate API
+
+
+# Delete a project
+note over Client, API: Delete a project selected by user
+Client->API:HTTP/DELETE reviewproject/{project-id}
+activate API
+
+API->Storage: Delete project
+API->Storage: Read and update profile
+
+API->Client:
+deactivate API

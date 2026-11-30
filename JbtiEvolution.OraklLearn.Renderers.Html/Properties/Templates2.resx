@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BookImageLabel" xml:space="preserve">
+    <value>Image du livre</value>
+  </data>
+  <data name="ChapterImageLabel" xml:space="preserve">
+    <value>Image contextuelle du chapitre</value>
+  </data>
+  <data name="Copyrights" xml:space="preserve">
+    <value>Générateur de livre par intelligence artificielle, JBTI Évolution inc, Québec, 2024</value>
+  </data>
+  <data name="KnowledgeReviewChapterTitle" xml:space="preserve">
+    <value>Révision des connaissances</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction" xml:space="preserve">
+    <value>Prenez le temps de revoir et consolider ce que vous avez appris...</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction1" xml:space="preserve">
+    <value>Prendre le temps de répondre à un exercice de révision après la lecture d’un texte permet de mieux ancrer les connaissances fraîchement acquises. Cela aide à identifier les points forts et les aspects à améliorer pour progresser. C’est aussi une excellente façon de se challenger et de renforcer la mémorisation à long terme.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction2" xml:space="preserve">
+    <value>En pratiquant régulièrement des exercices de révision, on développe des habitudes d’apprentissage efficaces et on gagne en confiance. Ces moments d’évaluation favorisent une meilleure gestion du temps et une approche plus structurée face aux défis cognitifs.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction3" xml:space="preserve">
+    <value>Une excellente façon de se challenger et de renforcer la mémorisation à long terme est de réviser rapidement ce que l'on vient d'apprendre. En répondant calmement, on évite le stress et maximise ses chances de réussir à retenir des informations à moyen terme. Enfin, il est toujours gratifiant de constater ses progrès et d’apprendre de ses erreurs !</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction4" xml:space="preserve">
+    <value>Réviser ses connaissances permet de transformer progressivement les informations en réflexes, facilitant ainsi leur mobilisation en situation réelle. Cette démarche active stimule la motivation, car chaque étape franchie devient une source de satisfaction et encourage à poursuivre l’apprentissage.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction5" xml:space="preserve">
+    <value>En pratiquant régulièrement des exercices de révision, on développe des habitudes d’apprentissage efficaces et on gagne en confiance. Ces moments d’évaluation favorisent une meilleure gestion du temps et une approche plus structurée face aux défis cognitifs.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction6" xml:space="preserve">
+    <value>Les exercices de révision jouent un rôle clé dans le renforcement de la plasticité cérébrale. Ils permettent au cerveau de mieux s’adapter aux nouvelles informations. En les répétant à intervalles réguliers, on consolide les connaissances dans la mémoire à long terme, facilitant ainsi leur rappel et leur application ultérieure.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction7" xml:space="preserve">
+    <value>En confrontant plusieurs notions à travers des exercices de révision des connaissances, on améliore sa capacité à établir des liens entre différents concepts, ce qui favorise une compréhension plus approfondie du sujet. À long terme, cette pratique développe un esprit critique et des compétences d’analyse transférables à d’autres domaines.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction8" xml:space="preserve">
+    <value>Des études en sciences cognitives, telles que celles de Bahrick et al. (1993) sur l’apprentissage distribué, démontrent que l’espacement des révisions améliore significativement la rétention à long terme. Ce principe, appelé effet d’espacement, révèle que revoir régulièrement les informations sur une période prolongée consolide mieux la mémoire que des révisions concentrées en une seule session.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction9" xml:space="preserve">
+    <value>L’étude d’Hermann Ebbinghaus a montré que, sans révision, on oublie rapidement ce qu’on a appris, souvent en quelques heures ou jours. Sa courbe de l'oubli illustre que plus le temps passe, plus il devient difficile de se souvenir des informations. Cependant, des révisions espacées dans le temps permettent de mieux retenir et de ralentir l’oubli. Cette approche est particulièrement utile pour apprendre des notions complexes, car elle renforce la mémoire et facilite leur utilisation en situation réelle.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction10" xml:space="preserve">
+    <value>En revisitant un sujet, le cerveau établit de nouvelles associations avec d'autres connaissances acquises. Cela améliore la capacité à relier et utiliser ces informations. Ces nouvelles connexions renforcent la compréhension globale.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction11" xml:space="preserve">
+    <value>Réviser régulièrement entraîne le cerveau à rester concentré plus longtemps sur un sujet précis. Cela développe des habitudes d’attention et d’engagement mental. Une bonne concentration accélère l’acquisition future.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction12" xml:space="preserve">
+    <value>Réviser les bases est essentiel pour aborder des concepts plus complexes par la suite. Une compréhension solide des fondements facilite l’apprentissage progressif. Cela évite des lacunes nuisibles plus tard.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction13" xml:space="preserve">
+    <value>Réviser oblige à se rappeler activement des informations plutôt que de simplement les relire passivement. Cette pratique renforce les capacités cognitives. Cela rend les informations plus faciles à retrouver plus tard.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction14" xml:space="preserve">
+    <value>En étant bien préparé grâce à des révisions régulières, on réduit le stress face à une évaluation ou une tâche nécessitant ces connaissances. La confiance accrue favorise une meilleure performance.</value>
+  </data>
+  <data name="LegalNotice" xml:space="preserve">
+    <value>Ce livre a été généré le %GENERATED-DATE% et les informations qu'il contient n’ont pas été vérifiées par un réviseur. Veillez à vérifier toutes les informations avant de les utiliser ou de les divulguer, car ce livre est uniquement dédié à des fins de divertissement.</value>
+  </data>
+  <data name="ListenAudioBook" xml:space="preserve">
+    <value>Écouter le livre audio</value>
+  </data>
+  <data name="ReadingTimeMinute" xml:space="preserve">
+    <value>{0} minute{1} de lecture</value>
+  </data>
+  <data name="TableOfContentLink" xml:space="preserve">
+    <value>[table des matières]</value>
+  </data>
+  <data name="UnsupportedAudioPlayer" xml:space="preserve">
+    <value>Votre navigateur ne supporte pas l'élément audio</value>
+  </data>
+</root>

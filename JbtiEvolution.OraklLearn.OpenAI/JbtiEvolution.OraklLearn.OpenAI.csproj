@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenAI" Version="2.11.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\JbtiEvolution.OraklLearn.Core\JbtiEvolution.OraklLearn.Core.csproj" />
+    <ProjectReference Include="..\JbtiEvolution.OraklLearn.Inference\JbtiEvolution.OraklLearn.Inference.csproj" />
+    <ProjectReference Include="..\JbtiEvolution.OraklLearn.Renderers.Html\JbtiEvolution.OraklLearn.Renderers.Html.csproj" />
+    <ProjectReference Include="..\JbtiEvolution.OraklLearn.Types\JbtiEvolution.OraklLearn.Types.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="OpenAIMessages.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>OpenAIMessages.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="OpenAIMessages.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>OpenAIMessages.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

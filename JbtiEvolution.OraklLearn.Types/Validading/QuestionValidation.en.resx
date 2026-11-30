@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Word" xml:space="preserve">
+    <value>Word</value>
+  </data>
+  <data name="Choice" xml:space="preserve">
+    <value>Choice</value>
+  </data>
+  <data name="Phrase" xml:space="preserve">
+    <value>Phrase</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="LeftLabel" xml:space="preserve">
+    <value>Left-label</value>
+  </data>
+  <data name="RightLabel" xml:space="preserve">
+    <value>Right-label</value>
+  </data>
+  <data name="StepUnit" xml:space="preserve">
+    <value>Step-unit</value>
+  </data>
+  <data name="GoodWord" xml:space="preserve">
+    <value>Good-word</value>
+  </data>
+  <data name="BadWord" xml:space="preserve">
+    <value>Bad-word</value>
+  </data>
+  <data name="Statement" xml:space="preserve">
+    <value>Statement</value>
+  </data>
+  <data name="CorrectedStatement" xml:space="preserve">
+    <value>Corrected-statement</value>
+  </data>
+  <data name="FindError_IncorrectWord" xml:space="preserve">
+    <value>The incorrect word must be part of the affirmation statement</value>
+  </data>
+  <data name="FindError_CorrectWord" xml:space="preserve">
+    <value>The correct word must be part of the correct statement</value>
+  </data>
+  <data name="FindError_WordConflict" xml:space="preserve">
+    <value>The incorrect word must be different from the correct word</value>
+  </data>
+  <data name="FindError_StatementConflict" xml:space="preserve">
+    <value>The affirmation statement must be different from the choice statements</value>
+  </data>
+  <data name="LineLink_LeftWordConflict" xml:space="preserve">
+    <value>Left word cannot be included in the right list</value>
+  </data>
+  <data name="LineLink_LeftRightWordConflict" xml:space="preserve">
+    <value>Duplicated values in both lists are not permitted</value>
+  </data>
+  <data name="MatrixCategory_SubjectAndCategoryConflict1" xml:space="preserve">
+    <value>A subject must not use the same word as a category</value>
+  </data>
+  <data name="MatrixCategory_SubjectAndCategoryConflict2" xml:space="preserve">
+    <value>The specified reference (subject) in the answer must not be found at the question level (category)</value>
+  </data>
+  <data name="WordBox_InvalidTagCount" xml:space="preserve">
+    <value>The number of tags {0} does not match the count of valid words.</value>
+  </data>
+  <data name="MatrixCategory_OneTagPerSentence" xml:space="preserve">
+    <value>Only one tag {0} is allowed per sentence</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Question</value>
+  </data>
+  <data name="Explanation" xml:space="preserve">
+    <value>Explanation</value>
+  </data>
+  <data name="DuplicateValueNotPermitted" xml:space="preserve">
+    <value>Duplicate value for {0} is not allowed</value>
+  </data>
+  <data name="MissingOrInvalidAnswerIndexing" xml:space="preserve">
+    <value>Missing or invalid answer indexing</value>
+  </data>
+  <data name="InvalidRange" xml:space="preserve">
+    <value>The {0} size must be between {1} and {2} items</value>
+  </data>
+  <data name="InvalidLength" xml:space="preserve">
+    <value>Length of {0} must be between {1} and {2}</value>
+  </data>
+  <data name="InvalidValidMarkRange" xml:space="preserve">
+    <value>At least {0} and at most {1} valid {2} are required</value>
+  </data>
+  <data name="InvalidInvalidMarkRange" xml:space="preserve">
+    <value>At least {0} and at most {1} invalid {2} are required</value>
+  </data>
+  <data name="InvalidTextMissingValue" xml:space="preserve">
+    <value>Missing value for {0}</value>
+  </data>
+  <data name="TextLengthTooShort" xml:space="preserve">
+    <value>The {0} text is too short</value>
+  </data>
+  <data name="TextLengthTooLong" xml:space="preserve">
+    <value>The {0} text is too long</value>
+  </data>
+  <data name="ShouldShortenText" xml:space="preserve">
+    <value>You should shorten the length of the {0}</value>
+  </data>
+  <data name="ShouldLengthenText" xml:space="preserve">
+    <value>You should increase the length of {0}</value>
+  </data>
+  <data name="ValueNotPermittedForKind" xml:space="preserve">
+    <value>{0} value is not permitted for the question type {1}</value>
+  </data>
+  <data name="Chapter" xml:space="preserve">
+    <value>Chapter</value>
+  </data>
+  <data name="Section" xml:space="preserve">
+    <value>Section</value>
+  </data>
+</root>

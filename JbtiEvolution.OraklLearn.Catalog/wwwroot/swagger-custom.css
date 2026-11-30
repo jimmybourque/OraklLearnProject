@@ -1,0 +1,29 @@
+body {
+    background-color: #eff;
+}
+
+.swagger-ui .topbar-wrapper::before {
+    content: "";
+    background: url('/images/logo-jbti.png') no-repeat;
+    background-size: contain;
+    height: 50px;
+    width: 150px;
+    display: block;
+}
+
+a[rel="noopener noreferrer"] {
+    display: none;
+}
+
+.swagger-ui .topbar {
+    background-color: #0056b3;
+}
+
+.information-container {
+    display: block;
+}
+
+.swagger-ui .opblock-tag[data-tag="catalog"] {
+    background: #fbfbfb !important;
+    border-radius: 5px;
+}

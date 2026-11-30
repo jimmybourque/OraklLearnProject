@@ -1,0 +1,39 @@
+.intruder-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.intruder-choice {
+    display: block;
+    min-width: 80px;
+    max-width: 300px;
+    padding: 5px;
+    text-align: center;
+    border: 2px dashed #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: normal;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: white;
+    dashWidth: 4dp;
+    dashGap: 2dp;
+    margin-bottom: 3px;
+}
+
+    .intruder-choice:hover {
+        background-color: #191919;
+        border: 2px solid #191919;
+        color: white;
+    }
+
+    .intruder-choice.intruder-selected {
+        background-color: #eee;
+        border: 2px solid #ccc;
+        color: black;
+        text-decoration: line-through;
+        text-decoration-color: black;
+    }

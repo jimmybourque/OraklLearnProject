@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Flux implanté de sauvegarde et de restauration</title>
+  <desc id="desc">Une sauvegarde validée capture la version courante avant son remplacement. Une restauration vérifie la version attendue, capture la version courante, puis crée une nouvelle version.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#52637a"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#334155;stroke-width:2;rx:14}
+      .api{fill:#e8f0ff;stroke:#315ca8}
+      .history{fill:#fff5dd;stroke:#a66b13}
+      .current{fill:#e8f8f1;stroke:#287a58}
+      .guard{fill:#f5ebff;stroke:#7444a4}
+      .title{font:700 26px "Segoe UI",Arial;fill:#152238}
+      .label{font:600 17px "Segoe UI",Arial;fill:#182235;text-anchor:middle}
+      .small{font:14px "Segoe UI",Arial;fill:#40506a;text-anchor:middle}
+      .line{stroke:#52637a;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+      .dash{stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="1200" height="560" fill="#f7f9fc"/>
+  <text x="45" y="48" class="title">Historique immuable — flux implanté</text>
+
+  <text x="45" y="95" class="label" text-anchor="start">Sauvegarde</text>
+  <rect x="45" y="125" width="190" height="80" class="box api"/>
+  <text x="140" y="158" class="label">Modification valide</text>
+  <text x="140" y="183" class="small">Version N attendue</text>
+  <rect x="300" y="125" width="190" height="80" class="box history"/>
+  <text x="395" y="158" class="label">Instantané N</text>
+  <text x="395" y="183" class="small">overwrite = false</text>
+  <rect x="555" y="125" width="190" height="80" class="box current"/>
+  <text x="650" y="158" class="label">Version courante</text>
+  <text x="650" y="183" class="small">Écriture N + 1</text>
+  <path d="M235 165 H300" class="line"/>
+  <path d="M490 165 H555" class="line"/>
+
+  <text x="45" y="290" class="label" text-anchor="start">Restauration</text>
+  <rect x="45" y="320" width="190" height="80" class="box api"/>
+  <text x="140" y="353" class="label">Choisir version K</text>
+  <text x="140" y="378" class="small">expectedVersion = N</text>
+  <rect x="300" y="320" width="190" height="80" class="box guard"/>
+  <text x="395" y="353" class="label">Vérifier N</text>
+  <text x="395" y="378" class="small">Conflit HTTP 409</text>
+  <rect x="555" y="320" width="190" height="80" class="box history"/>
+  <text x="650" y="353" class="label">Instantané N</text>
+  <text x="650" y="378" class="small">Avant restauration</text>
+  <rect x="810" y="320" width="190" height="80" class="box current"/>
+  <text x="905" y="353" class="label">Restaurer K</text>
+  <text x="905" y="378" class="small">Nouvelle version N + 1</text>
+  <path d="M235 360 H300" class="line"/>
+  <path d="M490 360 H555" class="line"/>
+  <path d="M745 360 H810" class="line"/>
+
+  <rect x="300" y="455" width="445" height="70" class="box history"/>
+  <text x="522" y="484" class="label">Historique sous le préfixe du contenu</text>
+  <text x="522" y="509" class="small">Liste, aperçu et comparaison sans modifier les versions</text>
+  <path d="M395 205 V455" class="line dash"/>
+  <path d="M650 400 V455" class="line dash"/>
+</svg>

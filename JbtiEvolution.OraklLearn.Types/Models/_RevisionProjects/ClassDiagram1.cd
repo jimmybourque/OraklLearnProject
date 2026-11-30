@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="JbtiEvolution.OraklLearn.Types.Models.RevisionProjectCollection">
+    <Position X="0.5" Y="1.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\_RevisionProjects\RevisionProjectCollection.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Items" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="JbtiEvolution.OraklLearn.Types.Models.RevisionProjectItem">
+    <Position X="3.5" Y="1.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAIiAAAAQAAAAAAAABAAAAAAAgAAA=</HashCode>
+      <FileName>Models\_RevisionProjects\RevisionProjectCollection.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Exams" />
+      <Property Name="Sessions" />
+      <Property Name="QuestionsKpi" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="JbtiEvolution.OraklLearn.Types.Models.RevisionProjectItemExam">
+    <Position X="6.75" Y="1.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAAAAAAEAQCAAAAAAAAAAAAAAFAAAAAAAAAAA=</HashCode>
+      <FileName>Models\_RevisionProjects\RevisionProjectCollection.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Questions" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="JbtiEvolution.OraklLearn.Types.Models.ExamQuestion">
+    <Position X="10" Y="1.25" Width="1.5" />
+    <Members>
+      <Method Name="IsValid" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAQCBAGAgAkAkAAAAAAgAQAIAAQQEAAAAEAAA=</HashCode>
+      <FileName>Models\_Exams\Exam.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="KindEnum" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Answers" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="JbtiEvolution.OraklLearn.Types.Models.ExamQuestionAnswer">
+    <Position X="12.75" Y="1.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAQAAAAAAAEAgAAAAAAAAQAAAAAAEACAAAAAA=</HashCode>
+      <FileName>Models\_Exams\Exam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="JbtiEvolution.OraklLearn.Types.Models.RevisionSession">
+    <Position X="4.5" Y="4.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAEAAAAAAAAAAAAEABAAAggAAIABA=</HashCode>
+      <FileName>Models\_RevisionProjects\RevisionSession.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="JbtiEvolution.OraklLearn.Types.Models.QuestionForeignKey">
+    <Position X="6.75" Y="4.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAAAAAAAAAAAAAAAAAAAAAAABAEAAAAAAFAAA=</HashCode>
+      <FileName>Models\_RevisionProjects\RevisionSession.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="JbtiEvolution.OraklLearn.Types.Models.RevisionQuestionKpi">
+    <Position X="2.25" Y="4.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAEAACAAAAAAA=</HashCode>
+      <FileName>Models\_RevisionProjects\RevisionProjectCollection.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="JbtiEvolution.OraklLearn.Types.Models.ExamQuestionTypes">
+    <Position X="12.75" Y="4" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAAAAAAAAABAAAgAAAAAAAAgACCABASAAAAKE=</HashCode>
+      <FileName>Models\_Exams\Exam.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

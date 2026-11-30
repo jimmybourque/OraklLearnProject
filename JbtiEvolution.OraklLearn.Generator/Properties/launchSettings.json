@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "JbtiEvolution.OraklLearn.Generator": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

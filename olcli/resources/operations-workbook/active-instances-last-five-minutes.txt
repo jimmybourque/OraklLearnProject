@@ -1,0 +1,53 @@
+let ExpectedReplicas = datatable(Service:string, ExpectedReplicaCount:int)
+[
+    "admin-portal", 1,
+    "catalogue", 1,
+    "generator-fast", 1,
+    "generator-moderated", 1,
+    "generator-slow", 2,
+    "indexer", 1,
+    "user-portal", 1
+];
+let Heartbeats =
+    AppMetrics
+    | where TimeGenerated >= ago(12h)
+    | where Name == "orakllearn.instance.heartbeat"
+    | extend
+        InstanceId = coalesce(
+            tostring(Properties["instance.name"]),
+            tostring(AppRoleInstance),
+            tostring(AppRoleName),
+            "Unknown"),
+        ServiceName = coalesce(tostring(AppRoleName), tostring(Properties["instance.name"]), "Unknown")
+    | extend Service = replace_regex(
+        replace_regex(
+            replace_regex(ServiceName, @"^[0-9a-fA-F]+-", ""),
+            @"^orakllearn-", ""),
+        @"-+\d+$", "");
+let ServiceHealth =
+    Heartbeats
+    | summarize LastHeartbeat = max(TimeGenerated) by Service;
+let ActiveInstanceCounts =
+    Heartbeats
+    | summarize InstanceLastHeartbeat = max(TimeGenerated) by Service, InstanceId
+    | where InstanceLastHeartbeat > ago(2m)
+    | join kind=leftouter ExpectedReplicas on Service
+    | extend ExpectedReplicaCount = coalesce(ExpectedReplicaCount, 1)
+    // A stopped container's hexadecimal ID remains in telemetry briefly after a
+    // deployment. Keep only the newest expected replicas for each service.
+    | sort by Service asc, InstanceLastHeartbeat desc
+    | serialize
+    | extend InstanceRank = row_number(1, prev(Service) != Service)
+    | where InstanceRank <= ExpectedReplicaCount
+    | summarize RunningInstances = count() by Service;
+ServiceHealth
+| join kind=leftouter ActiveInstanceCounts on Service
+| extend
+    RunningInstances = coalesce(RunningInstances, 0),
+    HeartbeatAgeMinutes = round(datetime_diff("second", now(), LastHeartbeat) / 60.0, 1)
+| extend Status = case(
+    LastHeartbeat > ago(2m), "Up",
+    LastHeartbeat > ago(3m), "Delayed",
+    "Down")
+| project Service, Status, RunningInstances, LastHeartbeat, HeartbeatAgeMinutes
+| order by case(Status == "Down", 0, Status == "Delayed", 1, 2) asc, Service asc

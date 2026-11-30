@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!--Common part-->
+    <script src="examrevision/values.js"></script>
+    <script src="common.js"></script>
+    <script src="common/html-sanitizer.js"></script>
+    <script src="common-values.js"></script>
+    <script src="api.js"></script>
+    <script src="azure-openid.js?v=auth-cookie-session-20260710"></script>
+    <script src="examrevision/language.js"></script>
+    <script src="examrevision/graph.js"></script>
+    <script src="examrevision/common.js"></script>
+    <script src="examrevision/api.js"></script>
+    <script src="examrevision/mainmenu.js"></script>
+    <script src="examrevision/revision.js"></script>
+    <script src="examrevision/render.js"></script>
+    <script src="examrevision/popup.js"></script>
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="examrevision/popup.css">
+    <link rel="stylesheet" href="examrevision/common.css">
+    <link rel="stylesheet" href="examrevision/mainmenu.css">
+    <link rel="stylesheet" href="examrevision/graph.css">
+    <link rel="stylesheet" href="common/topmenu.css">
+
+    <!--Question part-->
+    <script src="common/renderer.js"></script>
+    <script src="common/menu.js"></script>
+    <script src="common/language.js"></script>
+    <script src="common/topmenu.js?v=topmenu-colors-20260620"></script>
+    <script src="questionsjs/flow-viewer.js"></script>
+    <script src="questionsjs/linelink-viewer.js"></script>
+    <script src="questionsjs/wordbox-viewer.js"></script>
+    <script src="examrevision-events.js"></script>
+    <script src="questionsjs/textbox-viewer.js"></script>
+    <script src="questionsjs/scrambled-viewer.js"></script>
+    <script src="questionsjs/matrix-viewer.js"></script>
+    <script src="questionsjs/finderror-viewer.js"></script>
+    <script src="questionsjs/select-viewer.js"></script>
+    <script src="questionsjs/choices-viewer.js"></script>
+    <script src="questionsjs/intruder-viewer.js"></script>
+
+    <link rel="stylesheet" href="questionscss/flow.css">
+    <link rel="stylesheet" href="questionscss/matrix.css">
+    <link rel="stylesheet" href="questionscss/linelink.css">
+    <link rel="stylesheet" href="questionscss/wordbox.css">
+    <link rel="stylesheet" href="questionscss/scrambled.css">
+    <link rel="stylesheet" href="questionscss/intruder.css">
+    <link rel="stylesheet" href="common/responsive.css">
+
+    <title>JBTI Evolution</title>
+</head>
+
+<body class="welcome" data-csp-action="hideMenusExam" style="overflow: hidden;">
+    <div id="exam-error-progress">
+        <div id="countdown" class="banner-text"></div>
+        <div class="progress-container" style="background-color: white" id="progress-container">
+            <div class="progress-bar" style="background-color: #990000;" id="progress-bar"></div>
+        </div>
+    </div>
+
+    <div class="left-main-menu left-main-menu-vertical-scroll" id="left-main-menu" data-csp-action="toggleLeftMainMenu">
+        <div style="height: 100%; margin-left: 40px; margin-right: 40px; display: grid; place-items: center; font-size:24px; color: #666;">
+            <img src="images/icons8/id-dhrS15M4PZIW-size-200-color-dddddd-63923a93.png" style="margin-top: 50px;" />
+            <div id='welcomeMessageLeftMenu'></div>
+        </div>
+    </div>
+
+    <div class="left-main-menu-button" id="left-main-menu-button" data-csp-action="toggleLeftMainMenu">
+        <div></div>
+    </div>
+
+    <div class="right-main-menu" id="right-main-menu" data-csp-action="toggleRightMainMenu">
+    </div>
+
+    <div class="right-main-menu-button" id="right-main-menu-button" data-csp-action="toggleRightMainMenu">
+        <div></div>
+    </div>
+
+    <div class="no-select" style="align-self: start;">
+        <div id='presenter-container' style="display: none;"></div>
+
+        <div id='presenter-welcome' style="display: grid; margin-top: 100px; place-items: center; font-size: 24px; color: black;">
+            <img src="images/front-book-shelf.png" style="opacity: 0.2; width: 80%;" />
+            <br />
+
+            <div style="display: flex; gap: 10px;">
+                <button id="btnShowProjects" class='show-big-button' style="display: none;"
+                        data-csp-action="toggleLeftMainMenu"></button>
+
+                <button id="btnShowCollection" class='show-big-button' style="display: none;"
+                        data-csp-action="toggleRightMainMenu"></button>
+            </div>
+            <br />
+            <div id="welcomeMessage1"></div>
+            <div id="welcomeMessage2"></div>
+        </div>
+    </div>
+
+    <div id="genericModal" class="popup-background no-select" data-csp-action="stopPropagation">
+        <div id='genericModalView' class="popup-view-center">
+            <div class="popup-title" id="genericModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+                <div class="popup-content">
+                    <div><label id="genericModalText"></label></div>
+                    <div id="genericModalButton" style="float: right; margin-top: 10px; margin-bottom: 10px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="tooltip" class="tooltip" style="display: none;"></div>
+</body>
+</html>

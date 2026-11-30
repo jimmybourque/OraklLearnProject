@@ -1,0 +1,354 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentDeserializationFailed" xml:space="preserve">
+    <value>Failed to deserialize '{0}'</value>
+  </data>
+  <data name="ReadingIndexFromStorageException" xml:space="preserve">
+    <value>Failed to deserialize '{0}'</value>
+  </data>
+  <data name="ExceptionLabel" xml:space="preserve">
+    <value>Exception</value>
+  </data>
+  <data name="IncorrectExpectedContentObject" xml:space="preserve">
+    <value>The content object was not of the expected content type '{0}.{1}'</value>
+  </data>
+  <data name="InvalidJsonOrEmpty" xml:space="preserve">
+    <value>The JSON is empty or invalid</value>
+  </data>
+  <data name="InvalidServiceBusMessage" xml:space="preserve">
+    <value>The Service Bus message body is empty or invalid</value>
+  </data>
+  <data name="ListenerStarted" xml:space="preserve">
+    <value>Indexer listening to Service Bus queue {0} with max parallelism {1}</value>
+  </data>
+  <data name="ListenerStopped" xml:space="preserve">
+    <value>Indexer stopped listening to Service Bus queue {0}</value>
+  </data>
+  <data name="ProcessingMessageFailed" xml:space="preserve">
+    <value>Processing of the Service Bus message failed</value>
+  </data>
+  <data name="ProcessorUnsupportedAction" xml:space="preserve">
+    <value>Unsupported action '{0}' by the {1}</value>
+  </data>
+  <data name="ReadingJsonFailed" xml:space="preserve">
+    <value>Failed to read the JSON file '{0}'</value>
+  </data>
+  <data name="ServiceBusMessageFailed" xml:space="preserve">
+    <value>Failed to process the message Service-Bus-ID='{0}'</value>
+  </data>
+  <data name="ServiceBusProcessorError" xml:space="preserve">
+    <value>Service Bus processor error from {0} on {1}</value>
+  </data>
+  <data name="TraceLabel" xml:space="preserve">
+    <value>Trace</value>
+  </data>
+  <data name="UnsupportedContentKindForRemoval" xml:space="preserve">
+    <value>Unsupported content kind '{0}.{1}'</value>
+  </data>
+  <data name="CanCreateIndexesIfNotExistFailed" xml:space="preserve">
+    <value>The initial index creation phase has failed</value>
+  </data>
+  <data name="AutoCreateIndexesFailed" xml:space="preserve">
+    <value>The automatic creation of index files, when they do not exist, failed</value>
+  </data>
+  <data name="ReadAudioFailed" xml:space="preserve">
+    <value>Failed to load audio file '{0}'</value>
+  </data>
+  <data name="ProcessingMessageBegun" xml:space="preserve">
+    <value>{0} - Receiving the message {1}</value>
+  </data>
+  <data name="ProcessingMessageFinished" xml:space="preserve">
+    <value>{0} - End of processing the message {1}</value>
+  </data>
+  <data name="UserProfileNotExists" xml:space="preserve">
+    <value>The user profile '{0}' does not exist</value>
+  </data>
+  <data name="UserProfileSerializationError" xml:space="preserve">
+    <value>The user profile serialization failed '{0}'</value>
+  </data>
+  <data name="UserProfileUpdateFailed" xml:space="preserve">
+    <value>The user profile update failed '{0}'</value>
+  </data>
+  <data name="Report_DeleteBookContent" xml:space="preserve">
+    <value>Removed book index entry because '{0}' does not exist.</value>
+  </data>
+  <data name="Report_DeleteExamContent" xml:space="preserve">
+    <value>Removed exam index entry because '{0}' does not exist.</value>
+  </data>
+  <data name="TheBook" xml:space="preserve">
+    <value>the book</value>
+  </data>
+  <data name="TheExam" xml:space="preserve">
+    <value>the exam</value>
+  </data>
+  <data name="ProfileItemRemovedReason" xml:space="preserve">
+    <value>Integrity check removed {0} '{1}' from the profile. Reason: {2}.</value>
+  </data>
+  <data name="ProfileItemNotFoundInStorage" xml:space="preserve">
+    <value>File not found in content storage.</value>
+  </data>
+  <data name="ProfileFileContentsNotFoundInIndex" xml:space="preserve">
+    <value>The content was marked as originating from the catalog, but it is no longer present in the catalog.</value>
+  </data>
+  <data name="Report_RemovedProfileContent" xml:space="preserve">
+    <value>Removed {0} '{1}' ({2}) from the profile. Reason: {3}.</value>
+  </data>
+  <data name="Report_UpdatedProfileContent" xml:space="preserve">
+    <value>Updated {0} '{1}' ({2}) from the profile. Reason: {3}.</value>
+  </data>
+  <data name="Report_BookMissingChildFiles" xml:space="preserve">
+    <value>The book ({0}) references storage files that cannot be found.</value>
+  </data>
+  <data name="Report_InvalidOrUnreadableBookFile" xml:space="preserve">
+    <value>Fichier du livre invalide ou illisible ({0}).</value>
+  </data>
+  <data name="Report_MovingStoredFileFailure" xml:space="preserve">
+    <value>Failed to move stored catalog file ({0}).</value>
+  </data>
+  <data name="Report_DeletedStoredFile" xml:space="preserve">
+    <value>Deleted stored catalog file ({0}).</value>
+  </data>
+  <data name="MovedFileToArchiveStorage" xml:space="preserve">
+    <value>Moved catalog file '{0}' to indexer storage '{1}'.</value>
+  </data>
+  <data name="DeletionFailedSourceFile" xml:space="preserve">
+    <value>The file '{0}' was copied to '{1}' but could not be deleted from the catalog storage.</value>
+  </data>
+  <data name="UpdatingBookIndexFailed" xml:space="preserve">
+    <value>The book index was modified, but saving the file failed ({0}).</value>
+  </data>
+  <data name="UpdatingExamIndexFailed" xml:space="preserve">
+    <value>The exam index was modified, but saving the file failed ({0}).</value>
+  </data>
+  <data name="IntegrityReportFailed" xml:space="preserve">
+    <value>The integrity report could not be saved ({0}).</value>
+  </data>
+  <data name="CouldNotExtractContentIdFromStorageId" xml:space="preserve">
+    <value>This storage ID does not contain the content ID '{0}'</value>
+  </data>
+  <data name="MultipleContentOwnersDetected" xml:space="preserve">
+    <value>Multiple owners detected for the {0} '{1}'. Users '{2}' lost their ownership.</value>
+  </data>
+  <data name="OrphanedStoredContentFile" xml:space="preserve">
+    <value>No owner and no pointing index detected for {0} '{1}'. The book has been removed from storage.</value>
+  </data>
+  <data name="Indexer_EventMultipleOwners" xml:space="preserve">
+    <value>The user's ownership right on the '{0}' '{1}' ({2}) has been removed because multiple owners were defined.</value>
+  </data>
+  <data name="IntegrityService" xml:space="preserve">
+    <value>Data Integrity Service</value>
+  </data>
+  <data name="UserProfileLoadingFailed" xml:space="preserve">
+    <value>The user profile could not be loaded from storage '{0}'.</value>
+  </data>
+  <data name="LoadingBookFailed" xml:space="preserve">
+    <value>Failed to load the book '{0}' from storage</value>
+  </data>
+  <data name="LoadingExamFailed" xml:space="preserve">
+    <value>Failed to load the exam '{0}' from storage</value>
+  </data>
+  <data name="SavingReportFailed" xml:space="preserve">
+    <value>[ERROR] Failed to write the integrity service report</value>
+  </data>
+  <data name="Step_StoredBooksIntegrityCheck" xml:space="preserve">
+    <value>Processing stored book integrity check</value>
+  </data>
+  <data name="Step_BookIndexIntegrityCheck" xml:space="preserve">
+    <value>Processing book index integrity check</value>
+  </data>
+  <data name="Step_ExamIndexIntegrityCheck" xml:space="preserve">
+    <value>Processing exam index integrity check</value>
+  </data>
+  <data name="Step_ProfileIntegrityCheck" xml:space="preserve">
+    <value>Processing user profile integrity check</value>
+  </data>
+  <data name="Step_StorageIntegrityCheck" xml:space="preserve">
+    <value>Processing storage integrity check</value>
+  </data>
+  <data name="Step_Started" xml:space="preserve">
+    <value>STARTED</value>
+  </data>
+  <data name="Step_Stopped" xml:space="preserve">
+    <value>STOPPED</value>
+  </data>
+  <data name="ReportedNoIssue" xml:space="preserve">
+    <value>No issues were detected</value>
+  </data>
+  <data name="ReportedIssues" xml:space="preserve">
+    <value>Some issues were detected. Please refer to the report '{0}'</value>
+  </data>
+  <data name="Step_Sanitization" xml:space="preserve">
+    <value>Cleanup of residual files</value>
+  </data>
+  <data name="Report_SanitizingContentId" xml:space="preserve">
+    <value>Cleanup of content files '{0}'</value>
+  </data>
+  <data name="Report_SanitizingContentIdFailed" xml:space="preserve">
+    <value>Cleanup failed of content files '{0}'</value>
+  </data>
+  <data name="RegistryAddingFailed" xml:space="preserve">
+    <value>Failed to add registry entry; the entry already exists: ContentId={0}, ProfileId={1}</value>
+  </data>
+  <data name="RegistryRemovingFailed" xml:space="preserve">
+    <value>Failed to remove registry entry; the entry does not exist: ContentId={0}, ProfileId={1}</value>
+  </data>
+  <data name="UnsupportedEventMessage" xml:space="preserve">
+    <value>Unsupported message: schema={0}, version={1}</value>
+  </data>
+  <data name="ContentRemovedUnllinkedFromProfile" xml:space="preserve">
+    <value>Access to '{0}' has been removed because {1} was withdrawn from the catalog.</value>
+  </data>
+  <data name="UnsupportedEnumValue" xml:space="preserve">
+    <value>Unsupported value '{0}.{1}'</value>
+  </data>
+  <data name="ContentTitleND" xml:space="preserve">
+    <value>content-not-found-unknown-title</value>
+  </data>
+  <data name="DataIntegrityWaitingInstancesLocked" xml:space="preserve">
+    <value>Waiting for all instances to acknowledge mutex lock: '{0}'.</value>
+  </data>
+  <data name="DataIntegrityLockedLongerAllowed" xml:space="preserve">
+    <value>The data-integrity mutex remained locked longer than the allowed wait time</value>
+  </data>
+  <data name="ProfileItemNotPublished" xml:space="preserve">
+    <value>The integrity check has removed the published content flag for {0} '{1}'.</value>
+  </data>
+  <data name="ProfileFileContentsNotIndexed" xml:space="preserve">
+    <value>Missing content in the catalog</value>
+  </data>
+  <data name="Report_RelationshipRemoved" xml:space="preserve">
+    <value>Relationship '{0}' removed</value>
+  </data>
+  <data name="Report_RelationshipChanged" xml:space="preserve">
+    <value>Relationship '{0}' changed to '{1}'</value>
+  </data>
+  <data name="Report_RelationshipCreated" xml:space="preserve">
+    <value>Relationship '{0}' added</value>
+  </data>
+  <data name="Report_RelationshipChangedError" xml:space="preserve">
+    <value>Modification of the profile's relationship with content {0} '{1}' ({2}). Reason: {3}.</value>
+  </data>
+  <data name="Step_RegistryIndexIntegrityCheck" xml:space="preserve">
+    <value>Processing the veracity of the content registry</value>
+  </data>
+  <data name="Report_InconsistentRelationship" xml:space="preserve">
+    <value>Inconsistent content relationship '{0}' detected for the content '{1}' and the profile '{2}'. Reason: entry removed from the registry.</value>
+  </data>
+</root>

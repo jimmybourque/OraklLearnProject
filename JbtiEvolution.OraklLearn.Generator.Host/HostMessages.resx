@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="InternalErrorMissingGeneratedBook" xml:space="preserve">
+    <value>Erreur interne : le livre généré est manquant.</value>
+  </data>
+  <data name="MessageHandlerException" xml:space="preserve">
+    <value>Le gestionnaire de messages a rencontré une exception: {0}</value>
+  </data>
+  <data name="MissingServiceBusSettings" xml:space="preserve">
+    <value>Aucune configuration active trouvée pour la ServiceBus-Queue</value>
+  </data>
+  <data name="NoDefaultPdfConverterAppearance" xml:space="preserve">
+    <value>La configuration d’apparence par défaut de PdfConverter est manquante.</value>
+  </data>
+  <data name="ProcessingTransactionFailed" xml:space="preserve">
+    <value>Une erreur est survenue lors du traitement de la transaction '{0}'. Veuillez contacter l’assistance technique.</value>
+  </data>
+  <data name="ProcessorReady" xml:space="preserve">
+    <value>Processeurs prêts</value>
+  </data>
+  <data name="ProfileUpdateException" xml:space="preserve">
+    <value>Échec de la mise à jour du profil utilisateur pour '{0}' après le traitement de l’échec de la transaction '{1}'</value>
+  </data>
+  <data name="ReceivedMessage" xml:space="preserve">
+    <value>Message reçu: {0}</value>
+  </data>
+  <data name="ServiceBusListening" xml:space="preserve">
+    <value>L’écoute de ServiceBus pour les messages a démarré.</value>
+  </data>
+  <data name="ServiceBusStopped" xml:space="preserve">
+    <value>L’écoute de ServiceBus pour les messages est arrêtée.</value>
+  </data>
+  <data name="StartProcessorTaskId" xml:space="preserve">
+    <value>[Début] Transaction={0}, Processus={1}, Schéma={2}</value>
+  </data>
+  <data name="StopProcessorTaskId" xml:space="preserve">
+    <value>[Fin] Transaction={0}, Processus={1}, Schéma={2}, Durée={3}</value>
+  </data>
+  <data name="SystemInfo1" xml:space="preserve">
+    <value>SysInfo=Mémoire totale: {0} MB, Mémoire libre: {1}, vCPU: {2}</value>
+  </data>
+  <data name="SystemInfo2" xml:space="preserve">
+    <value>SysInfo=Machine: {0}, Utilisateur: {1}, OS: {2}, Accès privilège: {3}</value>
+  </data>
+  <data name="SystemInfo3" xml:space="preserve">
+    <value>SysInfo=Runtime: {0}</value>
+  </data>
+  <data name="CantProcessBecauseMutex" xml:space="preserve">
+    <value>Le traitement transactionnel du schéma '{0}' est verrouillé par le mutex '{1}'</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Non disponible</value>
+  </data>
+  <data name="PostponedTransaction" xml:space="preserve">
+    <value>Transaction reportée: {0}</value>
+  </data>
+  <data name="RequiredMutexNotRegistered" xml:space="preserve">
+    <value>Le mutex '{0}' requis par le schéma '{1}' n’est pas enregistré</value>
+  </data>
+  <data name="TransactionCanceledByHost" xml:space="preserve">
+    <value>L’exécution de la transaction a été interrompue par l’hôte</value>
+  </data>
+  <data name="RejectedMessageInvalidTimestamp" xml:space="preserve">
+    <value>Message rejeté car la transaction {0} possède un horodatage de création invalide.</value>
+  </data>
+  <data name="RejectedMessageExpired" xml:space="preserve">
+    <value>Message rejeté car la transaction {0} date de {1} secondes; l’âge maximal autorisé est de {2} secondes.</value>
+  </data>
+</root>

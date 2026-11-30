@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BookImageLabel" xml:space="preserve">
+    <value>Image of the book</value>
+  </data>
+  <data name="ChapterImageLabel" xml:space="preserve">
+    <value>Contextual image of the chapter</value>
+  </data>
+  <data name="Copyrights" xml:space="preserve">
+    <value>AI Book Generator, JBTI Évolution Inc., Quebec, 2024</value>
+  </data>
+  <data name="KnowledgeReviewChapterTitle" xml:space="preserve">
+    <value>Knownledge review</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction" xml:space="preserve">
+    <value>Take the time to review and consolidate what you have learned...</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction1" xml:space="preserve">
+    <value>Taking the time to complete a revision exercise after reading a text helps solidify newly acquired knowledge. It also helps identify strengths and areas for improvement to make progress. Additionally, it’s an excellent way to challenge yourself and enhance long-term retention.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction2" xml:space="preserve">
+    <value>By regularly practicing review exercises, one develops effective learning habits and gains confidence. These assessment moments promote better time management and a more structured approach to cognitive challenges.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction3" xml:space="preserve">
+    <value>An excellent way to challenge oneself and strengthen long-term memory is to quickly review what one has just learned. By responding calmly, one avoids stress and maximizes the chances of successfully retaining information in the medium term. Finally, it is always rewarding to observe one's progress and learn from mistakes!</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction4" xml:space="preserve">
+    <value>Reviewing one's knowledge gradually transforms information into reflexes, making it easier to apply in real-life situations. This active approach boosts motivation, as each step achieved becomes a source of satisfaction and encourages continued learning.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction5" xml:space="preserve">
+    <value>By regularly practicing review exercises, one develops effective learning habits and builds confidence. These evaluation moments promote better time management and a more structured approach to cognitive challenges.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction6" xml:space="preserve">
+    <value>Review exercises play a key role in strengthening brain plasticity. They allow the brain to better adapt to new information. By repeating them at regular intervals, knowledge is consolidated in long-term memory, making it easier to recall and apply later.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction7" xml:space="preserve">
+    <value>By confronting multiple concepts through knowledge revision exercises, one enhances the ability to draw connections between different ideas, fostering a deeper understanding of the subject. In the long term, this practice develops critical thinking and analytical skills that are transferable to other fields.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction8" xml:space="preserve">
+    <value>Studies in cognitive science, such as those by Bahrick et al. (1993) on distributed learning, demonstrate that spaced review significantly enhances long-term retention. This principle, known as the spacing effect, shows that regularly reviewing information over an extended period strengthens memory more effectively than cramming in a single session.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction9" xml:space="preserve">
+    <value>Hermann Ebbinghaus’s study showed that, without review, we quickly forget what we have learned, often within a few hours or days. His forgetting curve illustrates that the more time passes, the harder it becomes to recall information. However, spaced reviews over time help improve retention and slow down forgetting. This approach is particularly useful for learning complex concepts, as it strengthens memory and makes it easier to apply the knowledge in real situations.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction10" xml:space="preserve">
+    <value>When revisiting a topic, the brain creates new associations with other acquired knowledge. This enhances the ability to connect and utilize the information. These new connections strengthen overall understanding.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction11" xml:space="preserve">
+    <value>Regular revision trains the brain to stay focused longer on a specific topic. It helps develop habits of attention and mental engagement. Good concentration speeds up future learning.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction12" xml:space="preserve">
+    <value>Reviewing the basics is essential for tackling more complex concepts later on. A solid understanding of the fundamentals facilitates progressive learning and helps prevent harmful gaps in knowledge down the line.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction13" xml:space="preserve">
+    <value>Reviewing forces active recall of information rather than merely passive rereading. This practice strengthens cognitive abilities and makes it easier to retrieve the information later.</value>
+  </data>
+  <data name="KnowledgeReviewIntroduction14" xml:space="preserve">
+    <value>Being well-prepared through regular review reduces stress when facing an assessment or a task requiring this knowledge. Increased confidence promotes better performance.</value>
+  </data>
+  <data name="LegalNotice" xml:space="preserve">
+    <value>This book was generated on %GENERATED-DATE%, and the information it contains has not been reviewed by an editor. Please verify all information before using or disclosing it, as this book is intended solely for entertainment purposes.</value>
+  </data>
+  <data name="ListenAudioBook" xml:space="preserve">
+    <value>Listen to the audiobook</value>
+  </data>
+  <data name="ReadingTimeMinute" xml:space="preserve">
+    <value>{0} minute{1} of reading</value>
+  </data>
+  <data name="TableOfContentLink" xml:space="preserve">
+    <value>[table of contents}</value>
+  </data>
+  <data name="UnsupportedAudioPlayer" xml:space="preserve">
+    <value>Your browser does not support the audio element</value>
+  </data>
+</root>

@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <!--<link rel="stylesheet" href="https://unpkg.com/easymde/dist/easymde.min.css">
+    <script src="https://unpkg.com/easymde/dist/easymde.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>-->
+
+    <link rel="stylesheet" href="imports/easymde/easymde.min.css">
+    <script src="imports/easymde/easymde.min.js"></script>
+    <link rel="stylesheet" href="bookeditor/easymde.css">
+    <script src="imports/easymde/markdown-it.min.js"></script>
+
+    <link rel="stylesheet" href="banner.css">
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="bookeditor/contentkpi.css">
+    <link rel="stylesheet" href="common/toolbox.css">
+    <link rel="stylesheet" href="bookreader/tips.css">
+    <link rel="stylesheet" href="bookreader/acronyms.css">
+    <link rel="stylesheet" href="common/topmenu.css">
+    <link rel="stylesheet" href="common/bookstructureeditor.css">
+    <link rel="stylesheet" href="common/bookstructurerelatedcontent.css">
+
+    <link rel="stylesheet" href="bookeditor/common.css">
+    <link rel="stylesheet" href="bookeditor/quiz.css">
+    <link rel="stylesheet" href="bookeditor/mainmenu.css">
+    <link rel="stylesheet" href="bookeditor/editmenu.css">
+    <link rel="stylesheet" href="common/responsive.css?v=statusbar-right-20260620">
+    <link rel="stylesheet" href="common/content-history.css?v=content-history-20260901-3">
+
+    <script src="azure-openid.js?v=auth-cookie-session-20260710"></script>
+    <script src="common/language.js"></script>
+    <script src="bookeditor/language.js"></script>
+    <script src="common.js"></script>
+    <script src="bookeditor/contentkpi.js"></script>
+    <script src="common-values.js"></script>
+    <script src="common/filepicker.js"></script>
+    <script src="common/topmenu.js?v=topmenu-colors-20260620"></script>
+    <script src="common/bookstructureeditor.js"></script>
+    <script src="common/bookstructurerelatedcontent.js"></script>
+    <script src="common/bookstructuremenu.js"></script>
+    <script src="bookreader/acronyms.js"></script>
+
+    <script src="api.js"></script>
+    <script src="bookeditor/values.js"></script>
+    <script src="bookeditor/transactiontasks.js"></script>
+    <script src="bookeditor/easymde.js"></script>
+    <script src="bookeditor/common.js?v=statusbar-overlay-20260620"></script>
+    <script src="bookeditor/quiz.js"></script>
+    <script src="bookeditor/api.js?v=content-history-20260831"></script>
+    <script src="bookeditor/mainmenu.js"></script>
+    <script src="bookeditor/menu.js"></script>
+    <script src="bookeditor/render.js"></script>
+    <script src="common/content-history.js?v=content-history-20260910-5"></script>
+    <script src="bookeditor-events.js"></script>
+</head>
+
+<body data-csp-action="clearMenus" data-csp-touch-action="clearMenus" data-content-history-kind="book">
+
+    <div class="left-main-menu left-main-menu-vertical-scroll" id="left-main-menu" data-csp-action="stopPropagation">
+        <div style="height: 100%; margin-left: 40px; margin-right: 40px; display: grid; place-items: center; font-size:24px; color: #666;">
+            <img src="images/icons8/id-dhrS15M4PZIW-size-200-color-dddddd-63923a93.png" style="margin-top: 50px;" />
+            <div id='welcomeMessageLeftMenu'></div>
+        </div>
+    </div>
+
+    <div class="left-main-menu-button" id="left-main-menu-button" data-csp-action="toggleLeftMainMenu">
+        <div></div>
+    </div>
+
+
+    <div class="frame-outer-div">
+        <div class="frame-top-div banner-top" id="banner1" style="z-index: 1000;">
+
+            <div style="align-items: center; display: flex; ">
+
+                <button id="btn-load-book" style="cursor: pointer; width: 44px; margin-left: 5px;" class="banner-button enabled-on-editing" data-csp-action="loadBookModal">
+                    <img id="btn-load-book-img" style="margin-top: 4px;" src='images/icons8/id-2828-size-20-color-ffffff-daf24775.png'>
+                </button>
+
+                <button disabled id="btn-save-book" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="saveCurrentBook">
+                    <img id="btn-save-book-img" style="margin-top: 4px;" src='images/icons8/id-u9SVIxvnE3YD-size-20-color-ffffff-a93db489.png'>
+                </button>
+
+                <button id="btn-content-history" type="button" style="cursor: pointer; width: 44px; margin-left: 2px; font-size: 23px;" class="banner-button">↶</button>
+
+                <button disabled id="btn-info" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="showBookInfoModal">
+                    <img id="btn-info-img" style="margin-top: 4px;" src='images/icons8/id-77-size-20-color-ffffff-c9d007e9.png'>
+                </button>
+
+                <button disabled id="btn-text-review" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="showSpellingCheckModal">
+                    <img id="btn-text-review-img" style="margin-top: 4px;" src='images/icons8/id-78997-size-21-color-ffffff-3c1d24fd.png'>
+                </button>
+
+                <button disabled id="btn-text-expansion" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="showTextExpansionModal">
+                    <img id="btn-text-expansion-img" style="margin-top: 4px;" src='images/icons8/id-VHxc2bWUO6Bp-size-20-color-ffffff-2ba1a530.png'>
+                </button>
+
+                <button disabled id="btn-refactor-text" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="showRefactorTextModal">
+                    <img id="btn-refactor-text-img" style="margin-top: 4px;" src='images/icons8/id-hCltzAH6P8aj-size-20-color-ffffff-243ec33e.png'>
+                </button>
+
+                <button disabled id="btn-content-tuner" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="showContentTunerModal">
+                    <img id="btn-content-tuner-img" style="margin-top: 4px;" src='images/icons8/id-21698-size-20-color-ffffff-2852df9b.png'>
+                </button>
+
+                <button disabled id="btn-ai-writer" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="showWriterModal">
+                    <img id="btn-ai-writer-img" style="margin-top: 4px;" src='images/icons8/id-hGBTBdUownyO-size-20-color-ffffff-b1f5363b.png'>
+                </button>
+
+                <button disabled id="btn-content-kpi" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="showContentKpiModal">
+                    <img id="btn-content-kpi-img" style="margin-top: 4px;" src='images/icons8/id-58173-size-20-color-ffffff-022615a6.png'>
+                </button>
+
+                <button disabled id="btn-gen-media" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="showGenMediaModal">
+                    <img id="btn-gen-media-img" style="margin-top: 4px;" src='images/icons8/id-Imv4VIewVo4o-size-20-color-ffffff-47a54bfa.png'>
+                </button>
+
+                <button disabled id="btn-preview" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button enabled-on-editing" data-csp-action="togglePreview">
+                    <img id="btn-preview-img" style="margin-top: 4px;" src='images/icons8/id-60022-size-20-color-ffffff-e5b6c646.png'>
+                </button>
+            </div>
+        </div>
+
+        <div class="frame-remaining-div scroll-container" data-csp-action="hideMenusEditor" style="margin-top: 5px; gap: 3px;">
+            <div id="quiz-container" class="scroll-center user-container" style="display: none; padding-bottom: 60px;">
+            </div>
+
+            <div id="content-container" class="scroll-center user-container" style="display: none; padding-bottom: 60px;">
+
+                <div id="imageView">
+                    <div id="imageViewHeader" class="part-items-header"></div>
+                    <div id="imageViewContainer" class="image-view-container">
+                        <img id="imageViewHolder" class="image-graphic" data-csp-action="zoomImage" />
+
+                        <div id="graphicImageView" style="display: flex; align-items: center;">
+                            <div style="display: flex; flex-direction: column; margin-left: 10px; gap: 15px;">
+                                <div class="labeled-button" data-csp-action="importImage">
+                                    <img src="images/icons8/id-IxFiIPz9rBI4-size-26-color-004085-3619dfdc.png" width="26" height="26" />
+                                    <div>Importer une image</div>
+                                </div>
+                                <div class="labeled-button" data-csp-action="removeImage">
+                                    <img src="images/icons8/id-hIAUrnPKGHfl-size-26-color-004085-176e63ab.png" width="26" height="26" />
+                                    <div>Retirer l'image</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tagsNotRenderable">
+                    <div id="partTitleHeader" class="part-items-header"></div>
+                    <input id="partTitleText" type="text" autocomplete="off" class="chapter-title" data-csp-input-action="partTitleTextChange" />
+
+                    <div id="partKeyWordsHeader" class="part-items-header"></div>
+
+                    <div id="partkeywords" class="part-items-list" style="display: none;">
+                        <div id="partKeyWords" class="list-items-container" data-csp-input-action="partTitleTextChange"></div>
+                        <div id="partAddKeyword" class="part-item-add-inner"></div>
+                    </div>
+                </div>
+
+                <div id="partContentHeader" class="part-items-header"></div>
+                <textarea id="markdown-editor"></textarea>
+
+                <div id="externalRefNotRenderable">
+                    <div id="partExternalRefHeader" class="part-items-header"></div>
+                    <div id="partExternalRefs" class="part-items-list">
+                        <div id="partExternalRefsItems" class="list-items-container" style="flex-direction: column;"></div>
+                        <div id="partAddExternalRef" class="part-item-add-inner" style="margin-left: 5px;"></div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="content-kpi-container scroll-center" id="contentKpiToolbox">
+                <div style="display: block; width:100%;">
+                    <div class="toolbox-header" style="height: 30px; margin-right: 3px;">
+                        <div class="content-kpi-header" style="margin-left: 1px;">
+                            <img src="images/icons8/id-58173-size-20-color-ffffff-022615a6.png" />
+                            <span id="kpiSectionTitle"></span>
+                        </div>
+                        <button class="toolbox-close" data-csp-action="closeContentKpiToolbox">x</button>
+                    </div>
+                    <select id="selectKpiCatalog" style="font-size: 12px; height: 28px; width: calc(100% - 3px); margin-bottom: 5px;"
+                            data-csp-action="filterKpiMeasures">
+                    </select>
+                    <div style="margin-bottom: 5px; font-size: 12px; height: 28px; width: calc(100% - 3px); display: flex; flex-direction:row; align-items: center; ">
+                        <label class="kpi-level-checkbox" data-level="Good" data-csp-action="filterKpiMeasures">
+                            <input id="kpi-good-check" type="checkbox" />
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="kpi-level-checkbox" data-level="Minor" data-csp-action="filterKpiMeasures">
+                            <input id="kpi-minor-check" type="checkbox" />
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="kpi-level-checkbox" data-level="Moderate" data-csp-action="filterKpiMeasures">
+                            <input id="kpi-moderate-check" type="checkbox" />
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="kpi-level-checkbox" data-level="Major" data-csp-action="filterKpiMeasures">
+                            <input id="kpi-major-check" type="checkbox" />
+                            <span class="checkmark"></span>
+                        </label>
+                        <label id="kpi-item-count">0 éléments</label>
+                    </div>
+                    <div id="content-kpi-list" class="toolbox-content" style="padding-bottom: 50px;">
+                        <div id="kpi-measure-1" class="content-kpi-measure">
+                            <div class="name">
+                                <div class="kpi-level3-dot"></div>
+                                <span>measure-inc</span>
+                                <button class="close-kpi-row" data-csp-action="removeKpiMeasure" data-kpi-id="1">x</button>
+                            </div>
+                            <div class="detail">Plusieurs phrases sont complexe pour être lu par des enfants.</div>
+                            <div class="recommendation">Vous devriez simplifier les phrases ou les séparer.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-right user-container" id="editorOptions" style="font-size: 14px; padding-left: 2px; display: none;">
+                <button id="btn-bold" class="banner-button enabled-on-editing" data-csp-action="editor.toggleBold">
+                    <img id="btn-bold-img" style="margin-top: 4px;" src='images/icons8/id-78937-size-20-color-004085-8769da14.png'>
+                </button>
+
+                <button id="btn-italic" class="banner-button enabled-on-editing" data-csp-action="editor.toggleItalic">
+                    <img id="btn-italic-img" style="margin-top: 4px;" src='images/icons8/id-862-size-18-color-004085-4b1a1188.png'>
+                </button>
+
+                <button id="btn-striketrough" class="banner-button enabled-on-editing" data-csp-action="editor.toggleStrikethrough">
+                    <img id="btn-striketrough-img" style="margin-top: 4px;" src='images/icons8/id-4457-size-20-color-004085-f44a4cb7.png'>
+                </button>
+
+                <button id="btn-header" class="banner-button enabled-on-editing" data-csp-action="incrementHeading">
+                    <img id="btn-header-img" style="margin-top: 4px;" src='images/icons8/id-lwc3wJvRWU1H-size-20-color-004085-0cf2dcc7.png'>
+                </button>
+
+                <button id="btn-ordered-list" style="margin-top: 15px;" class=" banner-button enabled-on-editing" data-csp-action="editor.toggleOrderedList">
+                    <img id="btn-ordered-list-img" style="margin-top: 4px;" src='images/icons8/id-3Fiyr1QyDdNh-size-26-color-004085-8c027d1b.png'>
+                </button>
+
+                <button id="btn-unordered-list" class="banner-button enabled-on-editing" data-csp-action="editor.toggleUnorderedList">
+                    <img id="btn-unordered-list-img" style="margin-top: 4px;" src='images/icons8/id-78973-size-26-color-004085-ef851c8a.png'>
+                </button>
+
+                <button id="btn-code" style="margin-top: 15px;" class="banner-button enabled-on-editing" data-csp-action="editor.toggleCodeBlock">
+                    <img id="btn-code-img" style="margin-top: 4px;" src='images/icons8/id-12635-size-20-color-004085-f8c6e02d.png'>
+                </button>
+
+                <button id="btn-horizontal-line" class="banner-button enabled-on-editing" data-csp-action="editor.drawHorizontalRule">
+                    <img id="btn-horizontal-line-img" style="margin-top: 4px;" src='images/icons8/id-WeOgTBKEK9Zc-size-20-color-004085-044a11e2.png'>
+                </button>
+
+                <button id="btn-table" class="banner-button enabled-on-editing" data-csp-action="insertMarkdownTable">
+                    <img id="btn-table-img" style="margin-top: 4px;" src='images/icons8/id-99488-size-20-color-004085-13ce8ffc.png'>
+                </button>
+
+                <button id="btn-acronym" style="margin-top: 15px;" class="banner-button enabled-on-editing" data-csp-action="insertAcronym">
+                    <img id="btn-acronym-img" style="margin-top: 4px;" src='images/icons8/id-31746-size-22-color-004085-e300257c.png'>
+                </button>
+
+                <button id="btn-hyperlink" class="banner-button enabled-on-editing" data-csp-action="editor.toggleLink">
+                    <img id="btn-hyperlink-img" style="margin-top: 4px;" src='images/icons8/id-7867-size-18-color-004085-83e7e3f6.png'>
+                </button>
+            </div>
+        </div>
+
+        <div id="statebar" class="state-bar" style="font-family: 'Times New Roman';">
+            <div id="status-text" class="status-text state-bar-alert" style="margin-right: 2px; z-index: 10000; float: left;"></div>
+            <div></div>
+            <div class="alerts-container">
+                <div id="text-length-alert" class="state-bar-alert no-select" style="display: none;"></div>
+                <div id="word-count-alert" class="state-bar-alert no-select" style="display: none;"></div>
+                <div id="position-alert" class="state-bar-alert no-select" style="display: none;"></div>
+                <div id="chapter-index-alert" class="state-bar-alert no-select" style="display: none;"></div>
+                <div id="editing-global-alert" class="state-bar-alert no-select" style="display: none;"></div>
+                <div id="session-alert" data-translate="sessionAlert"
+                     data-csp-action="cacheIfSessionActive"
+                     class="state-bar-alert no-select" style="cursor: pointer; display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="bookInfoModal" class="popup-background">
+        <div id='bookInfoView' class="popup-view-left-top" style="max-width: 350px;">
+            <div class="popup-title" data-translate="bookInformationModal"></div>
+
+            <div id="settingsContainer" class="popup-content"></div>
+
+            <div style="background-color: #880000; font-size: 16px; font-weight: normal; color: white; margin-top: 10px;" id="book-settings-error"></div>
+
+            <div style="float:right; margin-top: 20px; margin-bottom: 10px; margin-right: 10px;">
+                <button style="margin-right:2px;" data-csp-action="hideBookInfoModal" data-translate="cancelButton"></button>
+                <button data-csp-action="confirmBookInfoModal" data-translate="confirmButton"></button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="openBookModal" class="popup-background">
+        <div id='openBookView' class="popup-view-left-top">
+            <div class="popup-title" data-translate="loadingBook"></div>
+
+            <div class="popup-content">
+                <div id="openBookList" style="display: flex; flex-direction: column; height: 400px;"></div>
+
+                <div style="float:right; margin-top: 20px; margin-bottom: 10px;">
+                    <button style="margin-right:2px;" data-csp-action="hideLoadBookModal" data-translate="cancelButton"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="spellingCheckModal" class="popup-background no-select">
+        <div class="popup-view-center">
+            <div class="popup-title" data-translate="spellingCheck" style="width: 100%; padding-left: 10px;"></div>
+
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+                <div style="display: flex;">
+                    <img width="36" height="36" style="margin-left: 10px; margin-right: 10px;"
+                         src="images/icons8/id-4hGUZoWc6Eyu-size-36-color-004085-a7bab3c1.png">
+
+                    <div style="margin-left: 5px; margin-right: 5px;">
+                        <label data-translate="spellingCheckExplanation1"></label>
+                        <!--<br /><br />
+                        <label class="creditsDeductedNotice" data-translate="creditsDeductedNotice"></label>-->
+                    </div>
+                </div>
+                <div class="popup-content">
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="hideSpellingCheckModal"
+                                data-translate="cancelButton"></button>
+                        <button id="btnConfirmReview" data-csp-action="confirmSpellingCheckModal"
+                                data-translate="confirmButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="genericModal" class="popup-background no-select" style="z-index: 100000;">
+        <div id='genericModalView' class="popup-view-center">
+            <div class="popup-title" id="genericModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+                <div class="popup-content">
+                    <div><label id="genericModalText"></label></div>
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="closeGenericModal"
+                                data-translate="closeButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="gotoGenMediaModal" class="popup-background no-select">
+        <div id='gotoGenMediaModalView' class="popup-view-center">
+            <div class="popup-title" id="gotoGenMediaModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+
+                <div style="display: flex;">
+                    <img width="36" height="36" style="margin-left: 10px; margin-right: 10px;"
+                         src="images/icons8/id-Imv4VIewVo4o-size-36-color-004085-e6acda13.png">
+
+                    <div style="margin-left: 5px; margin-right: 5px;">
+                        <div><label id="gotoGenMediaModalLine1"></label></div>
+                        <br />
+                        <div><label id="gotoGenMediaModalLine2"></label></div>
+                    </div>
+                </div>
+
+                <div class="popup-content">
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="hideGenMediaModal"
+                                data-translate="cancelButton"></button>
+                        <button style="margin-right:2px;" data-csp-action="gotoGenBookModal"
+                                data-translate="confirmButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="textExpansionModal" class="popup-background no-select">
+        <div id='textExpansionModalView' class="popup-view-center">
+            <div class="popup-title" id="textExpansionModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal;">
+
+                <div style="display: flex;">
+                    <img width="36" height="36" style="margin-left: 10px; margin-right: 10px;"
+                         src="images/icons8/id-VHxc2bWUO6Bp-size-36-color-004085-4fe4ea16.png">
+
+                    <div style="display: flex; flex-direction: column;">
+                        <div style="margin-left: 5px; margin-right: 5px;">
+                            <div><label id="textExpansionLine"></label></div>
+                        </div>
+                        <br />
+                        <div style="display: flex; flex-direction: row; gap: 10px;">
+                            <div id="textExpansionDeph" style="width: 170px;"></div>
+                            <div id="textExpansionLayout" style="width: 170px;"></div>
+                        </div>
+                        <br />
+                        <div style="display: block; margin-left: 5px; margin-right: 5px;">
+                            <label class="creditsDeductedNotice" data-translate="reviewForMistakeNotice"></label>
+                        </div>
+                        <!--<br />
+                        <div style="display: block; margin-left: 5px; margin-right: 5px;">
+                            <label class="creditsDeductedNotice" data-translate="creditsDeductedNotice"></label>
+                        </div>-->
+                    </div>
+                </div>
+
+                <div class="popup-content">
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="hideTextExpansionModal"
+                                data-translate="cancelButton"></button>
+                        <button style="margin-right:2px;" data-csp-action="confirmTextExpansionModal"
+                                data-translate="confirmButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="contentTunerModal" class="popup-background no-select">
+        <div id='contentTunerModalView' class="popup-view-center">
+            <div class="popup-title" id="contentTunerModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+
+                <div style="display: flex;">
+                    <img width="36" height="36" style="margin-left: 10px; margin-right: 10px;"
+                         src="images/icons8/id-21698-size-36-color-004085-daae6973.png">
+
+                    <div style="display: flex; flex-direction: column;">
+                        <div style="margin-left: 5px; margin-right: 5px;">
+                            <div><label id="contentTunerLine1"></label></div>
+                            <br />
+                            <div><label id="contentTunerLine2"></label></div>
+                        </div>
+                        <br />
+                        <div style="display: flex; flex-direction: row; gap: 10px;">
+                            <div id="optionContentTunerAudience" style="width: 140px;"></div>
+                            <div id="optionContentTunerLanguage" style="width: 140px;"></div>
+                            <div id="optionContentTunerTone" style="width: 140px;"></div>
+                        </div>
+                        <div style="display: flex; flex-direction: row; gap: 10px; margin-top: 10px;">
+                            <div id="optionContentTunerWritingType" style="width: 180px;"></div>
+                            <div id="optionContentTunerCulture" style="width: 270px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popup-content">
+                    <div style="float: left; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="resetTunerOptions"
+                                data-translate="resetButton"></button>
+                    </div>
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="hideContentTunerModal"
+                                data-translate="cancelButton"></button>
+                        <button style="margin-right:2px;" data-csp-action="confirmContentTunerModal"
+                                data-translate="adjustButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="contentKpiModal" class="popup-background no-select">
+        <div id='contentKpiModalView' class="popup-view-center">
+            <div class="popup-title" id="contentKpiModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+
+                <div style="display: flex;">
+                    <img width="48" height="48" style="margin-left: 10px; margin-right: 10px;"
+                         src="images/icons8/id-58173-size-48-color-004085-a49eadd9.png">
+
+                    <div style="display: flex; flex-direction: column;">
+                        <div style="margin-left: 5px; margin-right: 5px;">
+                            <div><label id="contentKpiLine1"></label></div>
+                            <br />
+                            <div><label id="contentKpiLine2"></label></div>
+                        </div>
+                        <br />
+                        <div style="display: flex; flex-direction: row; gap: 10px;">
+                            <div id="optionContentKpiAudience" style="width: 140px;"></div>
+                            <div id="optionContentKpiLanguage" style="width: 140px;"></div>
+                            <div id="optionContentKpiTone" style="width: 140px;"></div>
+                        </div>
+                        <div style="display: flex; flex-direction: row; gap: 10px; margin-top: 10px;">
+                            <div id="optionContentKpiWritingType" style="width: 180px;"></div>
+                            <div id="optionContentKpiCulture" style="width: 270px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popup-content">
+                    <div style="float: left; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="resetContentKpiOptions"
+                                data-translate="resetButton"></button>
+                    </div>
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="hideContentKpiModal"
+                                data-translate="cancelButton"></button>
+                        <button style="margin-right:2px;" data-csp-action="confirmContentKpiModal"
+                                data-translate="analyseButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="refactorTextModal" class="popup-background no-select">
+        <div id='refactorTextModalView' class="popup-view-center">
+            <div class="popup-title" id="refactorTextModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+
+                <div style="display: flex;">
+                    <img width="36" height="36" style="margin-left: 10px; margin-right: 10px;"
+                         src="images/icons8/id-hCltzAH6P8aj-size-36-color-004085-9542db0b.png">
+
+                    <div style="display: flex; flex-direction: column;">
+                        <div style="margin-left: 5px; margin-right: 5px;">
+                            <div><label id="refactorTextLine"></label></div>
+                        </div>
+                        <br />
+                        <div style="display: flex; flex-direction: row; gap: 10px;">
+                            <div id="refactorTextLayout" style="width: 170px;"></div>
+                        </div>
+                        <!--<br />
+                        <div style="display: block; margin-left: 5px; margin-right: 5px;">
+                            <label class="creditsDeductedNotice" data-translate="creditsDeductedNotice"></label>
+                        </div>-->
+                    </div>
+                </div>
+
+                <div class="popup-content">
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="hideRefactorTextModal"
+                                data-translate="cancelButton"></button>
+                        <button style="margin-right:2px;" data-csp-action="confirmRefactorTextModal"
+                                data-translate="refactorButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="runningTaskModal" class="popup-background no-select">
+        <div id='runningTaskModalView' class="popup-view-center" style="min-width: 80%;">
+            <div class="popup-title" id="runningTaskModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+
+                <div style="display: flex;">
+                    <img width="36" height="36" style="margin-left: 10px; margin-right: 10px;"
+                         src="images/misc/spinner1.gif">
+
+                    <div style="display: flex; flex-direction: column;">
+                        <div style="margin-left: 5px; margin-right: 5px;">
+                            <div><label id="runningTaskLine1"></label></div>
+                            <br />
+                            <label id="clickTaskIgnore"></label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popup-content">
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="ignoreRunningTaskModal"
+                                data-translate="ignoreButton"></button>
+                        <button style="margin-right:2px;" data-csp-action="hideRunningTaskModal"
+                                data-translate="closeButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="writerModal" class="popup-background no-select">
+        <div id='writerModalView' class="popup-view-center">
+            <div class="popup-title" id="writerModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+
+                <div style="display: flex;">
+                    <img width="36" height="36" style="margin-left: 10px; margin-right: 10px;"
+                         src="images/icons8/id-hGBTBdUownyO-size-36-color-004085-465d6539.png">
+
+                    <div style="display: flex; flex-direction: column;">
+                        <div style="margin-left: 5px; margin-right: 5px;">
+                            <div><label id="writerModalLine"></label></div>
+                        </div>
+                        <br />
+                        <div style="display: flex; flex-direction: row; gap: 10px;">
+                            <div id="optionWriterTitle" style="width: 140px;"></div>
+                            <div id="optionWriterContent" style="width: 140px;"></div>
+                            <div id="optionWriterKeyWords" style="width: 140px;"></div>
+                            <div id="optionWriterExternalReferences" style="width: 140px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="popup-content">
+                    <div style="float: left; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="resetWriterOptions"
+                                data-translate="resetButton"></button>
+                    </div>
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <div style="float: right;">
+                            <button style="margin-right:2px;" data-csp-action="hideWriterModal"
+                                    data-translate="cancelButton"></button>
+                        <button style="margin-right:2px;" data-csp-action="confirmWriterModal"
+                                    data-translate="writeButton"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

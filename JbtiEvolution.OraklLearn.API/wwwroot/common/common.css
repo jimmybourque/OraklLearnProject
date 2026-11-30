@@ -1,0 +1,41 @@
+﻿html {
+    overflow-y: scroll;
+    max-width: 600px;
+}
+
+.body {
+    background-color: #ddd;
+}
+
+.banner-top {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    height: 30px;
+    background-color: #eee;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align: center;
+    color: #555;
+    max-width: 600px;
+    display: flex; /* Flexbox layout for the parent container */
+    justify-content: space-between; /* Pushes child divs to opposite sides */
+    align-items: center; /* Aligns items vertically in the center (optional) */
+}
+
+.banner-top {
+    color: white;
+    text-align: center;
+}
+
+.banner-bottom {
+    color: white;
+    text-align: center;
+}
+
+.content-area {
+    flex: 1; /* Takes up remaining space between the banners */
+    overflow-y: auto; /* Enables vertical scrolling */
+    padding-top: 40px;
+}

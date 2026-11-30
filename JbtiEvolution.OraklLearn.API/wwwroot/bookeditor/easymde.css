@@ -1,0 +1,23 @@
+﻿.CodeMirror .cm-header-1, editor-preview h1 {
+    font-size: 1.45em;
+}
+
+.CodeMirror .cm-header-2, editor-preview h2 {
+    font-size: 1.30em;
+}
+
+.CodeMirror .cm-header-3, editor-preview h3 {
+    font-size: 1.15em;
+}
+
+.CodeMirror .cm-header-4, editor-preview h4 {
+    font-size: 1em;
+}
+
+.CodeMirror .cm-header-5, editor-preview h5 {
+    font-size: 0.85em;
+}
+
+.CodeMirror .cm-header-6, editor-preview h6 {
+    font-size: 0.70em;
+}

@@ -1,0 +1,94 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="OraklLearn book generator module overview with examples.">
+    <title>OraklLearn Book Generator</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css?v=20260622-portal-button">
+    <script src="/docs/config.js" defer></script>
+    <script src="script.js?v=20260622-portal-button" defer></script>
+</head>
+<body data-page="moduleBookGenerator">
+    <header class="site-header" aria-label="Primary navigation">
+        <a class="brand" href="../index.html" aria-label="OraklLearn portal">
+            <img src="../images/orakllearn-logo.png" alt="OraklLearn">
+        </a>
+        <nav class="nav-links" aria-label="Page sections">
+            <a href="index.html#workflows" data-i18n="navWorkflows">Workflows</a>
+            <a href="index.html#modules" data-i18n="navModules">Modules</a>
+            <a href="admin.html" data-i18n="navAdmin">Admin</a>
+            <a href="index.html#platform" data-i18n="navPlatform">Platform</a>
+        </nav>
+        <div class="header-actions">
+            <div class="language-switch" aria-label="Language">
+                <button type="button" class="language-button is-active" data-language="en" aria-pressed="true">EN</button>
+                <button type="button" class="language-button" data-language="fr" aria-pressed="false">FR</button>
+            </div>
+            <a class="promo-portal-button" href="#" data-admin-portal-link data-i18n="navAdmin">Admin</a>
+            <a class="promo-portal-button" href="../index.html" data-i18n="navPortal">Portal</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="module-page-hero">
+            <div class="module-hero-layout">
+                <div class="module-hero-copy">
+                    <img class="module-hero-icon" src="images/menu/book-generator.png" alt="">
+                    <p class="eyebrow"><span class="lang-en">Generator module</span><span class="lang-fr">Module générateur</span></p>
+                    <h1><span class="lang-en">Generate a structured book from a focused topic.</span><span class="lang-fr">Générer un livre structuré à partir d'un sujet ciblé.</span></h1>
+                    <p><span class="lang-en">The creation flow starts with a topic and keywords, then guides the user through book options, chapter settings, media filters, credit confirmations, title suggestions, table-of-contents review, and final content generation.</span><span class="lang-fr">Le flux de création commence par un sujet et des mots clés, puis guide l'utilisateur dans les options du livre, les paramètres de chapitre, les filtres média, les confirmations de crédits, les titres proposés, la révision de la table des matières et la génération finale.</span></p>
+                    <div class="module-hero-actions">
+                        <a class="primary-action" href="../generator.html?p=bookgen" data-i18n="closingAction">Launch OraklLearn</a>
+                        <a class="secondary-action" href="index.html#modules" data-i18n="closingModulesAction">Explore modules</a>
+                    </div>
+                </div>
+                <figure class="module-hero-media">
+                    <img src="images/examples/book-generator-welcome.png" alt="">
+                    <figcaption><span class="lang-en">Welcome screen for starting a book from known information.</span><span class="lang-fr">Écran d'accueil pour démarrer un livre à partir d'informations connues.</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="module-section">
+            <div>
+                <p class="eyebrow"><span class="lang-en">Functions</span><span class="lang-fr">Fonctions</span></p>
+                <h2><span class="lang-en">What the module can do</span><span class="lang-fr">Ce que le module permet</span></h2>
+            </div>
+            <ul class="feature-list">
+                <li><strong><span class="lang-en">Shape the topic</span><span class="lang-fr">Cadrer le sujet</span></strong><span class="lang-en">Collect a precise subject, keywords, language, knowledge level, perspective and optional context filters.</span><span class="lang-fr">Saisir un sujet précis, des mots clés, la langue, le niveau, la perspective et des filtres de contexte optionnels.</span></li>
+                <li><strong><span class="lang-en">Configure the book</span><span class="lang-fr">Configurer le livre</span></strong><span class="lang-en">Choose book length, chapter structure, cover image, chapter images, audio, external references and section quizzes.</span><span class="lang-fr">Choisir la longueur, la structure des chapitres, l'image de couverture, les images de chapitre, l'audio, les références externes et les quiz de section.</span></li>
+                <li><strong><span class="lang-en">Review before production</span><span class="lang-fr">Réviser avant la production</span></strong><span class="lang-en">Confirm credit costs, compare generated title suggestions, and edit the review plus table of contents before generating the full content.</span><span class="lang-fr">Confirmer les coûts en crédits, comparer les titres proposés et modifier la révision ainsi que la table des matières avant la génération complète.</span></li>
+            </ul>
+        </section>
+
+        <section class="module-section">
+            <div>
+                <p class="eyebrow"><span class="lang-en">Example flow</span><span class="lang-fr">Exemple de flux</span></p>
+                <h2><span class="lang-en">From idea to readable book</span><span class="lang-fr">De l'idée au livre lisible</span></h2>
+            </div>
+            <ol class="flow-list">
+                <li><div><strong><span class="lang-en">Enter the topic</span><span class="lang-fr">Saisir le sujet</span></strong><span class="lang-en">Describe the learning goal and provide keywords to keep the generator focused.</span><span class="lang-fr">Décrire l'objectif d'apprentissage et fournir des mots clés pour garder la génération ciblée.</span></div></li>
+                <li><div><strong><span class="lang-en">Select options</span><span class="lang-fr">Choisir les options</span></strong><span class="lang-en">Set book and chapter options, then decide which media and filters should be applied.</span><span class="lang-fr">Définir les options du livre et des chapitres, puis choisir les médias et filtres à appliquer.</span></div></li>
+                <li><div><strong><span class="lang-en">Validate cost and structure</span><span class="lang-fr">Valider le coût et la structure</span></strong><span class="lang-en">Approve the credit cost, pick or keep a title, then refine the table of contents.</span><span class="lang-fr">Approuver le coût en crédits, choisir ou conserver un titre, puis raffiner la table des matières.</span></div></li>
+                <li><div><strong><span class="lang-en">Generate and read</span><span class="lang-fr">Générer et lire</span></strong><span class="lang-en">Generate the final book and open it in the viewer for reading, editing or exam creation.</span><span class="lang-fr">Générer le livre final et l'ouvrir dans le lecteur pour lire, éditer ou créer un examen.</span></div></li>
+            </ol>
+        </section>
+
+        <section class="module-gallery">
+            <p class="eyebrow"><span class="lang-en">Example images</span><span class="lang-fr">Images d'exemple</span></p>
+            <h2><span class="lang-en">Screens from the generation path</span><span class="lang-fr">Écrans du parcours de génération</span></h2>
+            <div class="example-gallery-grid">
+                <figure class="example-image-card"><img src="images/examples/book-generator-welcome.png" alt=""><figcaption><span class="lang-en">Start the book generator.</span><span class="lang-fr">Démarrer le générateur de livre.</span></figcaption></figure>
+                <figure class="example-image-card"><img src="images/examples/book-generator-topic.png" alt=""><figcaption><span class="lang-en">Describe the book subject.</span><span class="lang-fr">Décrire le sujet du livre.</span></figcaption></figure>
+                <figure class="example-image-card"><img src="images/examples/book-generator-settings.png" alt=""><figcaption><span class="lang-en">Continue toward settings and cost validation.</span><span class="lang-fr">Poursuivre vers les paramètres et la validation des coûts.</span></figcaption></figure>
+            </div>
+        </section>
+
+        <section class="module-next-grid" aria-label="Related modules">
+            <a class="module-next-card" href="module-book-editor.html"><strong><span class="lang-en">Next: edit the book</span><span class="lang-fr">Suite: éditer le livre</span></strong><span><span class="lang-en">Refine chapters, images, sources and AI-assisted improvements.</span><span class="lang-fr">Raffiner les chapitres, images, sources et améliorations assistées par IA.</span></span></a>
+            <a class="module-next-card" href="module-exam-generator.html"><strong><span class="lang-en">Then: generate an exam</span><span class="lang-fr">Ensuite: générer un examen</span></strong><span><span class="lang-en">Turn the book into structured practice questions.</span><span class="lang-fr">Transformer le livre en questions de pratique structurées.</span></span></a>
+        </section>
+    </main>
+</body>
+</html>

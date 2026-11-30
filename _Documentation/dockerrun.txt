@@ -1,0 +1,15 @@
+docker stop orakllearnfast
+docker rm orakllearnfast
+docker run --name orakllearnfast --env-file "C:\project\AIBookGenerator\.env-default" -e "ServiceBus__ActiveQueue=fast" jbtievolutionorakllearngeneratorcontainer:latest
+
+docker stop orakllearnmoderated
+docker rm orakllearnmoderated
+docker run --name orakllearnmoderated --env-file "C:\project\AIBookGenerator\.env-default" -e "ServiceBus__ActiveQueue=moderated" jbtievolutionorakllearngeneratorcontainer:latest
+
+docker stop orakllearnslow1
+docker rm orakllearnslow1
+docker run --name orakllearnslow1 --env-file "C:\project\AIBookGenerator\.env-generator" -e "ServiceBus__ActiveQueue=slow" jbtievolutionorakllearngeneratorcontainer:latest
+
+docker stop orakllearnslow2
+docker rm orakllearnslow2
+docker run --name orakllearnslow2 --env-file "C:\project\AIBookGenerator\.env-generator" -e "ServiceBus__ActiveQueue=slow" jbtievolutionorakllearngeneratorcontainer:latest

@@ -1,0 +1,36 @@
+union
+(
+    AppMetrics
+    | where TimeGenerated >= ago(7d)
+    | where Name == "orakllearn.processor.executions"
+    | extend processorType = tostring(Properties["processor.type"])
+    | extend processorType = iff(isempty(processorType) or processorType =~ "unknown", "Unknown", processorType)
+    | project TimeGenerated, processorType, executions = todouble(Sum)
+),
+(
+    datatable(processorType:string)
+    [
+        "BookDeeperStructureProcessor",
+        "BookGeneratorProcessor",
+        "BookRegeneratorProcessor",
+        "BookStructureProcessor",
+        "ContentKpiExamplesProcessor",
+        "ContentKpiProcessor",
+        "ContentTunerProcessor",
+        "ContentWriterProcessor",
+        "ExamGeneratorProcessor",
+        "ExamReviewProcessor",
+        "FinetunePromptProcessor",
+        "SpellingCheckMDProcessor",
+        "StructureTextProcessor",
+        "TextExpansionProcessor",
+        "Unknown"
+    ]
+    | extend TimeGenerated = ago(7d), executions = 0.0
+)
+| make-series executions = sum(executions) default = 0
+    on TimeGenerated
+    from ago(7d)
+    to now()
+    step 1h
+    by processorType

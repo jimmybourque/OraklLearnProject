@@ -1,0 +1,28 @@
+﻿.console-output {
+    background-color: #7393B3;
+    font-size: 12px;
+    font-weight: normal;
+    border-radius: 5px;
+    height: 250px;
+    width: 100%;
+    max-width: 500px;
+    color: white;
+    resize: none;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.console-timer {
+    color: black;
+    border-radius: 5px;
+    height: 18px;
+    font-size: 12px;
+    font-weight: bold;
+    align-self: center;
+}
+
+.console-download-button {
+    align-self: center;
+    margin-top: 10px;
+    min-width: 220px;
+}

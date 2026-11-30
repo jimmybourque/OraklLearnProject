@@ -1,0 +1,265 @@
+services:
+  # Docker Windows may not enforce read_only with the same guarantees as Linux
+  # containers. Keep it as defense-in-depth; writable state is isolated below.
+  orakllearn-web-user:
+    image: ${ORAKLLEARN_IMAGE_PREFIX:-jbtievolution}/orakllearn.api:${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "powershell", "-NoProfile", "-NonInteractive", "-Command", "if (-not (Test-NetConnection localhost -Port 8080 -InformationLevel Quiet)) { exit 1 }"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    build:
+      context: .
+      dockerfile: JbtiEvolution.OraklLearn.API/Dockerfile
+      args:
+        BUILD_VERSION: ${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    deploy:
+      mode: replicated
+      replicas: 1
+      resources:
+        limits:
+          cpus: "1"
+          memory: 512M
+    cpus: "1"
+    mem_limit: 512M
+    env_file:
+      - .containers-envs/user.env
+      - .containers-envs-secrets/user_secrets.env
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_HTTP_PORTS: 8080
+      ASPNETCORE_URLS: http://+:8080
+    volumes:
+      - type: volume
+        source: orakllearn_api_cookie_keys
+        target: C:\app\data\portal\data-protection-keys
+      - type: volume
+        source: orakllearn_api_msal_cache
+        target: C:\app\data\portal\msal-token-cache
+      - type: volume
+        source: orakllearn_api_rate_limit
+        target: C:\app\data\portal\rate-limit
+    ports:
+      - "9500:8080"
+    networks:
+      - edge
+      - application
+
+  orakllearn-web-admin:
+    image: ${ORAKLLEARN_IMAGE_PREFIX:-jbtievolution}/orakllearn.adminapi:${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "powershell", "-NoProfile", "-NonInteractive", "-Command", "if (-not (Test-NetConnection localhost -Port 8080 -InformationLevel Quiet)) { exit 1 }"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    build:
+      context: .
+      dockerfile: JbtiEvolution.OraklLearn.AdminAPI/Dockerfile
+      args:
+        BUILD_VERSION: ${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    deploy:
+      mode: replicated
+      replicas: 1
+      resources:
+        limits:
+          cpus: "1"
+          memory: 512M
+    cpus: "1"
+    mem_limit: 512M
+    env_file:
+      - .containers-envs/admin.env
+      - .containers-envs-secrets/admin_secrets.env
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_HTTP_PORTS: 8080
+      ASPNETCORE_URLS: http://+:8080
+    volumes:
+      - type: volume
+        source: orakllearn_admin_cookie_keys
+        target: C:\app\data\admin\data-protection-keys
+      - type: volume
+        source: orakllearn_admin_msal_cache
+        target: C:\app\data\admin\msal-token-cache
+      - type: volume
+        source: orakllearn_admin_rate_limit
+        target: C:\app\data\admin\rate-limit
+    ports:
+      - "9501:8080"
+    networks:
+      - edge
+      - application
+
+  orakllearn-generator-fast:
+    image: ${ORAKLLEARN_IMAGE_PREFIX:-jbtievolution}/orakllearn.generator:${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "powershell", "-NoProfile", "-NonInteractive", "-Command", "if (-not (Get-Process -Name dotnet -ErrorAction SilentlyContinue)) { exit 1 }"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    build:
+      context: .
+      dockerfile: JbtiEvolution.OraklLearn.Generator.Host/Dockerfile
+      args:
+        BUILD_VERSION: ${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    deploy:
+      mode: replicated
+      replicas: 1
+      resources:
+        limits:
+          cpus: "0.25"
+          memory: 512M
+    cpus: "0.25"
+    mem_limit: 512M
+    env_file:
+      - .containers-envs/generator.env
+      - .containers-envs-secrets/generator_secrets.env
+    environment:
+      ServiceBus__ActiveQueue: fast
+    networks:
+      - workers
+
+  orakllearn-generator-moderated:
+    image: ${ORAKLLEARN_IMAGE_PREFIX:-jbtievolution}/orakllearn.generator:${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "powershell", "-NoProfile", "-NonInteractive", "-Command", "if (-not (Get-Process -Name dotnet -ErrorAction SilentlyContinue)) { exit 1 }"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    build:
+      context: .
+      dockerfile: JbtiEvolution.OraklLearn.Generator.Host/Dockerfile
+      args:
+        BUILD_VERSION: ${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    deploy:
+      mode: replicated
+      replicas: 1
+      resources:
+        limits:
+          cpus: "0.25"
+          memory: 512M
+    cpus: "0.25"
+    mem_limit: 512M
+    env_file:
+      - .containers-envs/generator.env
+      - .containers-envs-secrets/generator_secrets.env
+    environment:
+      ServiceBus__ActiveQueue: moderated
+    networks:
+      - workers
+
+  orakllearn-generator-slow:
+    image: ${ORAKLLEARN_IMAGE_PREFIX:-jbtievolution}/orakllearn.generator:${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "powershell", "-NoProfile", "-NonInteractive", "-Command", "if (-not (Get-Process -Name dotnet -ErrorAction SilentlyContinue)) { exit 1 }"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    build:
+      context: .
+      dockerfile: JbtiEvolution.OraklLearn.Generator.Host/Dockerfile
+      args:
+        BUILD_VERSION: ${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    deploy:
+      mode: replicated
+      replicas: 2
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 1G
+    cpus: "1.0"
+    mem_limit: 1G
+    env_file:
+      - .containers-envs/generator.env
+      - .containers-envs-secrets/generator_secrets.env
+    environment:
+      ServiceBus__ActiveQueue: slow
+    networks:
+      - workers
+
+  orakllearn-indexer:
+    image: ${ORAKLLEARN_IMAGE_PREFIX:-jbtievolution}/orakllearn.indexer:${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "powershell", "-NoProfile", "-NonInteractive", "-Command", "if (-not (Get-Process -Name dotnet -ErrorAction SilentlyContinue)) { exit 1 }"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    build:
+      context: .
+      dockerfile: JbtiEvolution.OraklLearn.Indexer/Dockerfile
+      args:
+        BUILD_VERSION: ${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    deploy:
+      mode: replicated
+      replicas: 1
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M
+    cpus: "0.5"
+    mem_limit: 512M
+    env_file:
+      - .containers-envs/indexer.env
+      - .containers-envs-secrets/indexer_secrets.env
+    networks:
+      - workers
+
+  orakllearn-catalog:
+    image: ${ORAKLLEARN_IMAGE_PREFIX:-jbtievolution}/orakllearn.catalog:${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "powershell", "-NoProfile", "-NonInteractive", "-Command", "if (-not (Test-NetConnection localhost -Port 8080 -InformationLevel Quiet)) { exit 1 }"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    build:
+      context: .
+      dockerfile: JbtiEvolution.OraklLearn.Catalog/Dockerfile
+      args:
+        BUILD_VERSION: ${ORAKLLEARN_IMAGE_TAG:-1.0.0}
+    deploy:
+      mode: replicated
+      replicas: 1
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M
+    cpus: "0.5"
+    mem_limit: 512M
+    env_file:
+      - .containers-envs/catalog.env
+      - .containers-envs-secrets/catalog_secrets.env
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_HTTP_PORTS: 8080
+      ASPNETCORE_URLS: http://+:8080
+    networks:
+      - application
+
+volumes:
+  orakllearn_api_cookie_keys:
+  orakllearn_api_msal_cache:
+  orakllearn_api_rate_limit:
+  orakllearn_admin_cookie_keys:
+  orakllearn_admin_msal_cache:
+  orakllearn_admin_rate_limit:
+  
+networks:
+  # Public-facing services only. Host publication remains limited to API/Admin.
+  edge:
+  # API/Admin reach the internal Catalog through this shared network.
+  application:
+  # Generator and Indexer are isolated from the web edge and Catalog.
+  workers:

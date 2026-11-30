@@ -1,0 +1,44 @@
+﻿.toolbox {
+    background: #fff;
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.toolbox-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #004085;
+    color: #fff;
+    height: 22px;
+    padding-left: 5px;
+    border-radius: 5px;
+    margin-bottom: 5px; 
+}
+
+.toolbox-title {
+    font-size: 16px;
+}
+
+.toolbox-close {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 2px 6px;
+    line-height: 1;
+    margin-left: auto;
+    margin-right: 3px;
+    height: 22px;
+}
+
+    .toolbox-close:hover {
+        background: #e05c5c;
+    }
+
+.toolbox-content {
+    color: #222;
+    font-size: 14px;
+}

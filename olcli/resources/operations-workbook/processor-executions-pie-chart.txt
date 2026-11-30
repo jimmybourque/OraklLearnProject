@@ -1,0 +1,7 @@
+AppMetrics
+| where TimeGenerated >= ago(7d)
+| where Name == "orakllearn.processor.executions"
+| extend processorType = tostring(Properties["processor.type"])
+| extend processorType = iff(isempty(processorType) or processorType =~ "unknown", "Unknown", processorType)
+| summarize executions = sum(Sum) by processorType
+| order by executions desc

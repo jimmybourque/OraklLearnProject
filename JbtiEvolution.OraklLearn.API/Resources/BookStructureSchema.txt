@@ -1,0 +1,60 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "sections": {
+      "type": "array",
+      "items": [
+        {
+          "type": "object",
+          "properties": {
+            "section_title": {
+              "type": "string"
+            },
+            "chapters": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "required": [
+            "section_title",
+            "chapters"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "section_title": {
+              "type": "string"
+            },
+            "chapters": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "required": [
+            "section_title",
+            "chapters"
+          ]
+        }
+      ]
+    }
+  },
+  "required": [
+    "sections"
+  ]
+}

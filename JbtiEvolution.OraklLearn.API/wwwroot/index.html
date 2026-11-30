@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>JBTI Evolution Portal</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="portal/portal.css">
+    <script src="api.js" defer></script>
+    <script src="portal/translate.js" defer></script>
+    <script src="portal/portal.js" defer></script>
+</head>
+<body>
+    <div class="portal-hologram portal-hologram-book" aria-hidden="true">
+        <span class="hologram-book-spine"></span>
+        <span class="hologram-book-page"></span>
+    </div>
+    <div class="portal-hologram portal-hologram-ai" aria-hidden="true">AI</div>
+    <main class="portal-shell">
+        <header class="portal-account" id="portalAccount" aria-live="polite"></header>
+
+        <section class="portal-hero" aria-labelledby="portalTitle">
+            <div class="portal-brand">
+                <h1 id="portalTitle" class="orakllearn-logo">
+                    <a href="https://orakllearn.com" target="_blank" rel="noopener noreferrer">
+                        <img src="images/orakllearn-logo.png" alt="OraklLearn">
+                    </a>
+                </h1>
+            </div>
+            <p class="portal-summary" id="portalSummary">
+                Select the workspace you want to open.
+            </p>
+        </section>
+
+        <section class="portal-library" id="portalLibrary" aria-label="Your content" hidden>
+            <article class="portal-list-panel">
+                <div class="portal-list-header">
+                    <div>
+                        <p id="portalBooksEyebrow" class="portal-list-eyebrow">Collection</p>
+                        <h2 id="portalBooksTitle">Books</h2>
+                    </div>
+                    <span id="portalBooksStatus" class="portal-list-status"></span>
+                </div>
+                <div class="portal-list-search">
+                    <label id="portalBooksSearchLabel" for="portalBooksSearch">Search</label>
+                    <input id="portalBooksSearch" type="search" autocomplete="off">
+                    <div class="portal-list-search-options">
+                        <div class="portal-kind-filter" role="group" aria-label="Content type">
+                            <label>
+                                <input id="portalFilterBooks" type="checkbox" checked>
+                                <span id="portalFilterBooksLabel">Books</span>
+                            </label>
+                            <label>
+                                <input id="portalFilterExams" type="checkbox" checked>
+                                <span id="portalFilterExamsLabel">Exams</span>
+                            </label>
+                        </div>
+                        <button id="portalCatalogButton" class="portal-catalog-button" type="button">Catalog</button>
+                    </div>
+                </div>
+                <div id="portalBooksList" class="portal-list"></div>
+            </article>
+
+            <article class="portal-list-panel">
+                <div class="portal-list-header">
+                    <div>
+                        <p id="portalProjectsEyebrow" class="portal-list-eyebrow">Revision</p>
+                        <h2 id="portalProjectsTitle">Revision projects</h2>
+                    </div>
+                    <span id="portalProjectsStatus" class="portal-list-status"></span>
+                </div>
+                <div class="portal-list-search">
+                    <label id="portalProjectsSearchLabel" for="portalProjectsSearch">Search</label>
+                    <input id="portalProjectsSearch" type="search" autocomplete="off">
+                </div>
+                <div id="portalProjectsList" class="portal-list"></div>
+            </article>
+        </section>
+
+        <section class="module-filter" aria-labelledby="moduleFilterLabel">
+            <label id="moduleFilterLabel" for="moduleFilter">Filter</label>
+            <select id="moduleFilter"></select>
+        </section>
+
+        <section class="module-grid" id="moduleGrid" aria-label="Application modules"></section>
+
+        <section class="portal-learning-note" aria-labelledby="portalLearningNoteTitle">
+            <h2 id="portalLearningNoteTitle">Learn with focused micro-books</h2>
+            <div id="portalLearningNoteContent" class="portal-learning-note-content"></div>
+        </section>
+
+        <footer class="portal-footer">
+            <div>
+                <strong id="footerBrand">JBTI &Eacute;volution</strong>
+                <span id="footerText">OraklLearn learning content workspace</span>
+                <span class="portal-copyright">&copy; 2026 JBTI &Eacute;volution and Jimmy Bourque - <a href="docs/index.html">OraklLearn</a></span>
+            </div>
+            <a href="about.html" id="aboutLink">About</a>
+        </footer>
+    </main>
+
+    <div class="portal-login-required-dialog" id="portalLoginRequiredDialog" hidden>
+        <div class="portal-event-backdrop" data-login-required-close="true"></div>
+        <section class="portal-login-required-window" role="dialog" aria-modal="true" aria-labelledby="portalLoginRequiredTitle" aria-describedby="portalLoginRequiredMessage">
+            <header class="portal-event-header">
+                <div>
+                    <h2 id="portalLoginRequiredTitle">Login required</h2>
+                </div>
+            </header>
+            <div class="portal-login-required-content">
+                <p id="portalLoginRequiredMessage">You must be logged in to access the modules.</p>
+            </div>
+            <footer class="portal-event-footer portal-login-required-actions">
+                <button id="portalLoginRequiredCancelButton" class="portal-auth-secondary-button" type="button">Cancel</button>
+                <button id="portalLoginRequiredLoginButton" class="portal-auth-button" type="button">Login</button>
+            </footer>
+        </section>
+    </div>
+
+    <div class="portal-catalog-dialog" id="portalCatalogDialog" hidden>
+        <div class="portal-event-backdrop" data-catalog-close="true"></div>
+        <section class="portal-catalog-window" role="dialog" aria-modal="true" aria-labelledby="portalCatalogTitle" aria-describedby="portalCatalogDescription">
+            <header class="portal-event-header">
+                <div>
+                    <p id="portalCatalogEyebrow" class="portal-list-eyebrow">Catalog</p>
+                    <h2 id="portalCatalogTitle">Catalog search</h2>
+                    <p id="portalCatalogDescription" class="portal-catalog-description">Search published books and exams.</p>
+                </div>
+                <span id="portalCatalogStatus" class="portal-list-status"></span>
+            </header>
+            <div class="portal-catalog-search">
+                <label id="portalCatalogSearchLabel" for="portalCatalogSearch">Keywords</label>
+                <input id="portalCatalogSearch" type="search" autocomplete="off">
+                <details class="portal-catalog-advanced-panel">
+                    <summary class="portal-catalog-advanced-toggle">
+                        <span>Advanced</span><span class="portal-catalog-advanced-chevron" aria-hidden="true">⌄</span>
+                    </summary>
+                    <div class="portal-catalog-advanced-filters">
+                    <div class="portal-catalog-param">
+                        <span class="portal-catalog-param-title">Content</span>
+                        <div class="portal-kind-filter" role="group" aria-label="Content type">
+                            <label><input id="portalCatalogFilterBooks" type="checkbox" checked> <span id="portalCatalogFilterBooksLabel">Books</span></label>
+                            <label><input id="portalCatalogFilterExams" type="checkbox" checked> <span id="portalCatalogFilterExamsLabel">Exams</span></label>
+                        </div>
+                    </div>
+                    <div class="portal-catalog-param">
+                        <span class="portal-catalog-param-title">Language</span>
+                        <div class="portal-catalog-language-options">
+                            <label><input type="checkbox" value="fr" data-portal-catalog-language> <span>Français</span></label>
+                            <label><input type="checkbox" value="en" data-portal-catalog-language> <span>English</span></label>
+                        </div>
+                    </div>
+                    <div class="portal-catalog-param">
+                        <span class="portal-catalog-param-title" for="portalCatalogTags">Tags</span>
+                        <input id="portalCatalogTags" type="text" placeholder="history, science" autocomplete="off">
+                    </div>
+                    <div class="portal-catalog-param">
+                        <span class="portal-catalog-param-title" for="portalCatalogSort">Sort by</span>
+                        <select id="portalCatalogSort">
+                            <option value="relevance">Relevance</option>
+                            <option value="newest">Newest</option>
+                            <option value="title">Title</option>
+                        </select>
+                    </div>
+                    </div>
+                </details>
+            </div>
+            <div id="portalCatalogResults" class="portal-catalog-results"></div>
+            <footer class="portal-event-footer">
+                <button id="portalCatalogCloseButton" class="portal-auth-button" type="button">OK</button>
+            </footer>
+        </section>
+    </div>
+
+    <div class="portal-catalog-summary-dialog" id="portalCatalogSummaryDialog" hidden>
+        <div class="portal-event-backdrop" data-catalog-summary-close="true"></div>
+        <section class="portal-catalog-summary-window" role="dialog" aria-modal="true" aria-labelledby="portalCatalogSummaryTitle">
+            <header class="portal-event-header">
+                <div>
+                    <p id="portalCatalogSummaryEyebrow" class="portal-list-eyebrow">Catalogue</p>
+                    <h2 id="portalCatalogSummaryTitle">Book summary</h2>
+                </div>
+            </header>
+            <div id="portalCatalogSummaryContent" class="portal-catalog-summary-content"></div>
+            <footer class="portal-event-footer">
+                <button id="portalCatalogSummaryCloseButton" class="portal-auth-button" type="button">OK</button>
+            </footer>
+        </section>
+    </div>
+
+    <div class="portal-costing-dialog" id="portalCostingDialog" hidden>
+        <div class="portal-event-backdrop" data-costing-close="true"></div>
+        <section class="portal-costing-window" role="dialog" aria-modal="true" aria-labelledby="portalCostingTitle">
+            <header class="portal-event-header">
+                <div>
+                    <p id="portalCostingEyebrow" class="portal-list-eyebrow">Profile</p>
+                    <h2 id="portalCostingTitle">Costing</h2>
+                </div>
+            </header>
+            <div id="portalCostingContent" class="portal-costing-content"></div>
+            <footer class="portal-event-footer">
+                <button id="portalCostingOkButton" class="portal-auth-button" type="button">OK</button>
+            </footer>
+        </section>
+    </div>
+
+    <div class="portal-event-dialog" id="portalEventDialog" hidden>
+        <div class="portal-event-backdrop" data-event-close="true"></div>
+        <section class="portal-event-window" role="dialog" aria-modal="true" aria-labelledby="portalEventsTitle">
+            <header class="portal-event-header">
+                <div>
+                    <p id="portalEventsEyebrow" class="portal-list-eyebrow">Profile</p>
+                    <h2 id="portalEventsTitle">Events</h2>
+                </div>
+                <span id="portalEventsStatus" class="portal-list-status"></span>
+            </header>
+            <div class="portal-event-search">
+                <label id="portalEventsSearchLabel" for="portalEventsSearch">Search</label>
+                <input id="portalEventsSearch" type="search" autocomplete="off">
+            </div>
+            <div class="portal-events-columns" aria-hidden="true">
+                <span id="portalEventsMessageColumn">Message</span>
+                <span id="portalEventsDateColumn">Date</span>
+            </div>
+            <div id="portalEventsList" class="portal-events-list"></div>
+            <footer class="portal-event-footer">
+                <button id="portalEventsOkButton" class="portal-auth-button" type="button">OK</button>
+            </footer>
+        </section>
+    </div>
+</body>
+</html>

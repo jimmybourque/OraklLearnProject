@@ -1,0 +1,96 @@
+﻿.relatedcontents-textarea-container {
+    width: 100%;
+    height: 80px;
+    display: none;
+    margin-right: 3px;
+    background-color: white;
+    z-index: 1000;
+}
+
+.relatedcontents-textarea-edit {
+    width: 100%;
+    height: 70px;
+    min-height: 70px;
+    resize: none;
+    font-weight: normal;
+    font-size: 16px;
+    resize: vertical;
+    padding-right: 32px;
+    margin-right: 3px;
+    outline: none;
+    overflow: hidden;
+}
+
+.relatedcontents-editor-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4);
+    position: absolute;
+    top: 200px;
+    left: 525px;
+    width: 900px;
+    height: 460px;
+}
+
+.relatedContent-editor-list {
+    border-color: silver;
+    border-width: 0.5px;
+    background-color: #e6f7ff;
+    border-style: solid;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4);
+    height: 180px;
+    padding-bottom: 20px;
+    left: 100px;
+}
+
+label[id='remainingRelativeContentChars'] {
+    font-size: 16px;
+    margin-top: -18px;
+    display: flex;
+    justify-content: flex-end;
+    font-weight: normal;
+    padding-right: 6px;
+    margin-right: 20px;
+}
+
+.relatedContent-editor-after-list {
+    border-color: silver;
+    border-width: 0.5px;
+    background-color: #e6f7ff;
+    border-style: solid;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4);
+    overflow: auto;
+    height: 220px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    left: 100px;
+}
+
+    .relatedContent-editor-after-list button {
+        z-index: 100; /* Assurez-vous que le bouton est au-dessus des autres éléments */
+    }
+
+
+button[id="relatedcontent-editor-addcontent-btn"] {
+    background-color: #e6f7ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0px 0px 0px 0px;
+}
+
+    button[id="relatedcontent-editor-addcontent-btn"]:disabled {
+        background-color: #e6f7ff;
+        cursor: default;
+        opacity: 0.3;
+    }
+
+    button[id="relatedcontent-editor-addcontent-btn"] img {
+        width: 20px;
+        height: 20px;
+    }

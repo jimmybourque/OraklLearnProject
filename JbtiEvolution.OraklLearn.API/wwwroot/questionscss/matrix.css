@@ -1,0 +1,43 @@
+.matrixContainer {
+	display: grid;
+	border: 1px solid #ccc;
+	width: auto;
+}
+
+.matrixRadius {
+	border-radius: 7px;
+}
+
+.matrixHeader {
+	writing-mode: vertical-rl;
+	transform: rotate(-60deg);
+	text-align: right;
+	justify-self: center;
+	font-size: 16px;
+	word-wrap: break-word; /* Allow wrapping of long words */
+	word-break: break-word; /* Ensure breaking works on all words */
+	margin-right: 50px;
+}
+
+.matrixRowTitle {
+	font-size: 16px;
+	display: flex;
+	align-items: center;
+	margin-left: 5px;
+	background-color: #f4f4f4;
+	border: 1px solid #ccc;
+	min-height: 35px;
+}
+
+.matrixCell {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid #ddd;
+}
+
+.matrixCheckbox {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}

@@ -1,0 +1,252 @@
+﻿.content-kpi-container {
+    display: none;
+    max-width: 250px;
+    font-size: 12px;
+    padding-left: 2px;
+    background-color: #eee;
+}
+
+.content-kpi-header {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    font-size: 14px;
+    align-items: center;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.content-kpi-measure {
+    margin: 0px 3px 5px 0px;
+    padding: 3px;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: #aaa 2px 1px 2px;
+}
+
+    .content-kpi-measure:hover {
+        background-color: #eee;
+    }
+
+    .content-kpi-measure .name {
+        font-weight: bold;
+        font-size: 14px;
+        color: black;
+        display: flex;
+        flex-direction: row;
+        gap: 4px;
+    }
+
+    .content-kpi-measure .detail {
+        font-size: 12px;
+        color: black;
+        margin-top: 3px;
+    }
+
+    .content-kpi-measure .recommendation {
+        font-size: 12px;
+        color: #888;
+        margin-top: 3px;
+    }
+
+.close-kpi-row {
+    margin-left: auto;
+    color: black;
+    background-color: transparent;
+    height: 22px;
+    margin-top: -2px;
+}
+
+    .close-kpi-row:hover {
+        background: white;
+    }
+
+.kpi-level1-dot {
+    width: 12px;
+    min-width: 12px;
+    height: 10px;
+    background: #94D82D;
+    border-radius: 30%;
+    display: inline-block;
+    margin-top: 3px;
+}
+
+.kpi-level2-dot {
+    width: 12px;
+    min-width: 12px;
+    height: 10px;
+    background: #FCC419;
+    border-radius: 30%;
+    display: inline-block;
+    margin-top: 3px;
+}
+
+.kpi-level3-dot {
+    width: 12px;
+    min-width: 12px;
+    height: 10px;
+    background: #FA759E;
+    border-radius: 30%;
+    display: inline-block;
+    margin-top: 3px;
+}
+
+
+.kpi-generate-examples {
+    font-size: 12px;
+    color: black;
+    border: 2px solid #004085;
+    background-color: white;
+    height: 20px;
+    margin-top: 8px;
+    margin-bottom: 1px;
+    border-radius: 4px;
+}
+
+    .kpi-generate-examples[data-color="Minor"] {
+        border: 2px solid #94D82D;
+    }
+
+        .kpi-generate-examples[data-color="Minor"]:hover {
+            background-color: #94D82D;
+        }
+
+    .kpi-generate-examples[data-color="Moderate"] {
+        border: 2px solid #FCC419;
+    }
+
+        .kpi-generate-examples[data-color="Moderate"]:hover {
+            background-color: #FCC419;
+        }
+
+    .kpi-generate-examples[data-color="Major"] {
+        border: 2px solid #FA759E;
+    }
+
+        .kpi-generate-examples[data-color="Major"]:hover {
+            background-color: #FA759E;
+        }
+
+
+
+
+
+
+.kpi-level-checkbox {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+    .kpi-level-checkbox input[type="checkbox"] {
+        display: none; /* Hide the default checkbox */
+    }
+
+    .kpi-level-checkbox .checkmark {
+        width: 18px;
+        height: 18px;
+        background: #eee;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        margin-right: 8px;
+        display: inline-block;
+        position: relative;
+        transition: background 0.2s, border 0.2s;
+    }
+
+    /* UNCHECKED state */
+    .kpi-level-checkbox[data-level="Minor"] input[type="checkbox"] + .checkmark {
+        background: #94D82D;
+        border-color: #94D82D;
+    }
+
+    .kpi-level-checkbox[data-level="Moderate"] input[type="checkbox"] + .checkmark {
+        background: #FCC419;
+        border-color: #FCC419;
+    }
+
+    .kpi-level-checkbox[data-level="Major"] input[type="checkbox"] + .checkmark {
+        background: #FA759E;
+        border-color: #FA759E;
+    }
+
+    .kpi-level-checkbox[data-level="Good"] input[type="checkbox"] + .checkmark {
+        background: #fff;
+        border-color: #aaa;
+    }
+
+    /* CHECKED state */
+    .kpi-level-checkbox[data-level="Minor"] input[type="checkbox"]:checked + .checkmark {
+        background: #94D82D;
+        border-color: #94D82D;
+    }
+
+    .kpi-level-checkbox[data-level="Moderate"] input[type="checkbox"]:checked + .checkmark {
+        background: #FCC419;
+        border-color: #FCC419;
+    }
+
+    .kpi-level-checkbox[data-level="Major"] input[type="checkbox"]:checked + .checkmark {
+        background: #FA759E;
+        border-color: #FA759E;
+    }
+
+    .kpi-level-checkbox[data-level="Good"] input[type="checkbox"]:checked + .checkmark {
+        background: #fff;
+        border-color: #aaa;
+    }
+
+    /* Default checkmark (white) */
+    .kpi-level-checkbox .checkmark::after {
+        content: "";
+        position: absolute;
+        left: 5px;
+        top: 0px;
+        width: 6px;
+        height: 12px;
+        border: solid white;
+        border-width: 0 3px 3px 0;
+        opacity: 0;
+        transform: scale(0) rotate(45deg);
+        transition: all 0.2s;
+    }
+
+    .kpi-level-checkbox input[type="checkbox"]:checked + .checkmark::after {
+        opacity: 1;
+        transform: scale(1) rotate(45deg);
+    }
+
+    /* Only for Good level: gray checkmark when checked */
+    .kpi-level-checkbox[data-level="Good"] input[type="checkbox"]:checked + .checkmark::after {
+        border-color: #868e96; /* gray */
+    }
+
+
+.example-kpi-row {
+    margin-top: 5px;
+    padding: 4px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+    .example-kpi-row:hover {
+        background-color: #FFFFDC;
+    }
+
+    .example-kpi-row .example {
+        color: #004085;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .example-kpi-row .recommendation {
+        font-size: 12px;
+        color: #222;
+    }
+
+
+.example-kpi-row-header {
+    display: flex;
+    align-items: flex-start;
+}

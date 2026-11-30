@@ -1,0 +1,720 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ApplyDistribution" xml:space="preserve">
+    <value>Calcul de la distribution des types de questions selon les ratios</value>
+  </data>
+  <data name="ApplyDistributionVariationDetected" xml:space="preserve">
+    <value>Variation de {0} détectée suite à la distribution du nombre de question par type</value>
+  </data>
+  <data name="AsyncGenerateChapterDuration" xml:space="preserve">
+    <value>Durée: {0}</value>
+  </data>
+  <data name="AsyncGenerateChapterEndTask" xml:space="preserve">
+    <value>Fin de la tâche</value>
+  </data>
+  <data name="AsyncGenerateChapterStartTask" xml:space="preserve">
+    <value>Début de la tâche</value>
+  </data>
+  <data name="AtLeastOneSectionMustBeDefined" xml:space="preserve">
+    <value>Au moins une section avec un chapitre doit être définie</value>
+  </data>
+  <data name="AudioTextLengthViolation" xml:space="preserve">
+    <value>La longueur du texte audio de {0} dépasse le maximum autorisé de {1}</value>
+  </data>
+  <data name="BookGenerationMissingOrNotCompletedTrace" xml:space="preserve">
+    <value>Trace du livre introuvable ou incomplète</value>
+  </data>
+  <data name="BookGenerationScheduled" xml:space="preserve">
+    <value>Planification initiée de la création du livre</value>
+  </data>
+  <data name="BookGenerationTotalDuration" xml:space="preserve">
+    <value>Durée totale: {0}</value>
+  </data>
+  <data name="BookGenerationTraceNotFound" xml:space="preserve">
+    <value>La trace du livre est introuvable (BID = {0})</value>
+  </data>
+  <data name="BookGenerationTraceUnauthorized" xml:space="preserve">
+    <value>Accès non autorisé à la trace du livre</value>
+  </data>
+  <data name="BookStructureScope" xml:space="preserve">
+    <value>Analyse de la structure du livre en référence</value>
+  </data>
+  <data name="BuildStructure" xml:space="preserve">
+    <value>Construction de la structure du livre</value>
+  </data>
+  <data name="BuildStructureExtended" xml:space="preserve">
+    <value>Construction de la structure étendue</value>
+  </data>
+  <data name="CanAppendIntroConclusion" xml:space="preserve">
+    <value>Ajout de l'introduction et de la conclusion</value>
+  </data>
+  <data name="CanDefineKeywords" xml:space="preserve">
+    <value>Élaboration des mots clés du livre à partir des titres de sections et de chapitres</value>
+  </data>
+  <data name="CanDefineSubject" xml:space="preserve">
+    <value>Élaboration du sujet du livre à partir des titres de sections et de chapitres</value>
+  </data>
+  <data name="CanDownloadImage" xml:space="preserve">
+    <value>Téléchargement de l'image</value>
+  </data>
+  <data name="CanGenerateBookTagsConvertJsonException" xml:space="preserve">
+    <value>Convertion échouée de la structure Json : {0}</value>
+  </data>
+  <data name="CanGenerateChapterAudioTimeout" xml:space="preserve">
+    <value>Le temps d'attente pour débuter la génération du fichier audio du chapitre est dépassé de {0} minutes</value>
+  </data>
+  <data name="CanGenerateChapterQuestions" xml:space="preserve">
+    <value>Génération des questions du chapitre</value>
+  </data>
+  <data name="CanGenerateSectionQuiz" xml:space="preserve">
+    <value>Génération des quiz en fin de section</value>
+  </data>
+  <data name="CanListExternalBookSources" xml:space="preserve">
+    <value>Recensement des sources de documents externes</value>
+  </data>
+  <data name="CanMergeException" xml:space="preserve">
+    <value>Erreur survenue lors de la fusion de fichier mp3</value>
+  </data>
+  <data name="CanOptimizeChapterContent" xml:space="preserve">
+    <value>Correction du contenu du texte complet du chapitre</value>
+  </data>
+  <data name="CanProcessSections" xml:space="preserve">
+    <value>Traitement de la section</value>
+  </data>
+  <data name="CanTagAcronyms" xml:space="preserve">
+    <value>Marquer les acronymes</value>
+  </data>
+  <data name="ChapterAudioGenerationFailed" xml:space="preserve">
+    <value>Échec de génération du fichier audio d'un bloc de text pour le chapitre</value>
+  </data>
+  <data name="ChapterLabel" xml:space="preserve">
+    <value>Chapitre</value>
+  </data>
+  <data name="ConsoleTracerBookStructureGenerated" xml:space="preserve">
+    <value>La structure organique du livre a été générée</value>
+  </data>
+  <data name="ConsoleTracerRequestLabel" xml:space="preserve">
+    <value>Requête:</value>
+  </data>
+  <data name="ConsoleTracerResponseLabel" xml:space="preserve">
+    <value>Réponse:</value>
+  </data>
+  <data name="CreditClaimCalculationErrorDetection" xml:space="preserve">
+    <value>Falsification détectée dans le calcul de la facture</value>
+  </data>
+  <data name="CreditClaimed" xml:space="preserve">
+    <value>{0} ont été réclamés au profil de l'utilisateur</value>
+  </data>
+  <data name="CreditClaimInsufficientCredit" xml:space="preserve">
+    <value>{0} crédits nécessaire alors que {1} crédits au profil</value>
+  </data>
+  <data name="CreditClaimLoadProfileException" xml:space="preserve">
+    <value>Profil utilisateur introuvable '{0}'</value>
+  </data>
+  <data name="CreditClaimPreauthorizationSucceeded" xml:space="preserve">
+    <value>Montant de la transaction de {0} crédits préautorisé</value>
+  </data>
+  <data name="CreditClaimUpdateProfileException" xml:space="preserve">
+    <value>Mise à jour échouée du profil de l'utilisateur</value>
+  </data>
+  <data name="CreditClaimUserProfileNotFound" xml:space="preserve">
+    <value>Profil utilisateur introuvable '{0}'</value>
+  </data>
+  <data name="DownloadChapterImages" xml:space="preserve">
+    <value>Téléchargement de l'image initié</value>
+  </data>
+  <data name="EnumValueNotSupported" xml:space="preserve">
+    <value>{0}.{1} n'est pas pris en charge</value>
+  </data>
+  <data name="ExamDeserializeJsonBookFailed" xml:space="preserve">
+    <value>Erreur de chargement du livre Json</value>
+  </data>
+  <data name="ExamFlowDeserializeJsonFailed" xml:space="preserve">
+    <value>Erreur de chargement du livre Json</value>
+  </data>
+  <data name="ExamDeserializeJsonFailed" xml:space="preserve">
+    <value>Erreur de désérialisation de la séquence d'un processus d'examen en Json</value>
+  </data>
+  <data name="ExamScrambledDeserializeJsonFailed" xml:space="preserve">
+    <value>Erreur de désérialisation d'un mot mélangé en Json</value>
+  </data>
+  <data name="ExamExistingNonConformQuestion" xml:space="preserve">
+    <value>Des questions ont été retirées car elles sont identifiées non conformes</value>
+  </data>
+  <data name="ExamExpectedQuestionCountFailed" xml:space="preserve">
+    <value>Le nombre de questions attendu de {0} ne correspond pas à la quantité générée de {1}</value>
+  </data>
+  <data name="ExamJsonException" xml:space="preserve">
+    <value>Erreur lors de la désérialisation des questions en Json</value>
+  </data>
+  <data name="CanLoadInitialBookContent" xml:space="preserve">
+    <value>Chargement du contenu initial du livre</value>
+  </data>
+  <data name="CanLoadInitialBookContentException" xml:space="preserve">
+    <value>Erreur de chargement du livre Json</value>
+  </data>
+  <data name="ExamMinActiveQuestionKindsViolation" xml:space="preserve">
+    <value>Au moins {0} types de questions doivent être actives</value>
+  </data>
+  <data name="ExamMinimumQuestionCountViolation" xml:space="preserve">
+    <value>Le nombre de questions générées valides {0}/{1} est inférieur au minimum acceptable de {2}% selon la tolérance</value>
+  </data>
+  <data name="ExamMissingJsonPartAI" xml:space="preserve">
+    <value>Structure Json introuvable dans la réponse AI</value>
+  </data>
+  <data name="ExamNoQuestionAIReturned" xml:space="preserve">
+    <value>Aucune question/réponse retournée par l'AI</value>
+  </data>
+  <data name="ExamNoResponseAI" xml:space="preserve">
+    <value>Aucune données reçue du service AI</value>
+  </data>
+  <data name="ExtractingChapterKeyWords" xml:space="preserve">
+    <value>Identifier les mots clés du chapitre</value>
+  </data>
+  <data name="FinetuningPrompt" xml:space="preserve">
+    <value>Optimisation du sujet du livre</value>
+  </data>
+  <data name="GenerateChapterContent" xml:space="preserve">
+    <value>Rédaction du contenu du chapitre (niveau {0})</value>
+  </data>
+  <data name="GenerateChapterStepCount" xml:space="preserve">
+    <value>Génération des paragraphes {0}/{1}</value>
+  </data>
+  <data name="GenerateQuizConvertJsonException" xml:space="preserve">
+    <value>Convertion échouée de la structure Json : {0}</value>
+  </data>
+  <data name="GenerateSectionContent" xml:space="preserve">
+    <value>Rédaction du contenu de la section</value>
+  </data>
+  <data name="GeneratingAudioBlockFile" xml:space="preserve">
+    <value>Génération du fichier audio pour un bloc de texte ({0} caractères)</value>
+  </data>
+  <data name="GeneratingAudioFile" xml:space="preserve">
+    <value>Génération du fichier audio (max par bloc = {0} caractères)</value>
+  </data>
+  <data name="GeneratingAudioTitleFile" xml:space="preserve">
+    <value>Génération du titre du livre en audio</value>
+  </data>
+  <data name="GeneratingChapterImage" xml:space="preserve">
+    <value>Génération de l'image</value>
+  </data>
+  <data name="ConvertingImageException" xml:space="preserve">
+    <value>Erreur de conversion  de l'image base64: {0}</value>
+  </data>
+  <data name="InsufficientCredit" xml:space="preserve">
+    <value>{0} crédits requis alors qu'il y a {1} crédits dans le profil</value>
+  </data>
+  <data name="InvoiceErrorDetection" xml:space="preserve">
+    <value>Falsification détectée dans le calcul de la facture</value>
+  </data>
+  <data name="ListenBook" xml:space="preserve">
+    <value>Vous allez débuter l'écoute du livre :</value>
+  </data>
+  <data name="LoadBookStates" xml:space="preserve">
+    <value>Chargement des données du livre (BID = {0})</value>
+  </data>
+  <data name="LockingUserFailed" xml:space="preserve">
+    <value>Échec du verrouillage de l'utilisateur</value>
+  </data>
+  <data name="MappingUserDefinedBookStructure" xml:space="preserve">
+    <value>Construction de la structure du livre selon les spécifications de l'utilisateur</value>
+  </data>
+  <data name="MappingUserDefinedBookStructureMissingChapter" xml:space="preserve">
+    <value>La structure définie par l'utilisateur est incomplète; une section doit avoir au minimum un chapitre</value>
+  </data>
+  <data name="MappingUserDefinedBookStructureMissingSection" xml:space="preserve">
+    <value>La structure définie par l'utilisateur est incomplète; il doit y avoir au moins une section</value>
+  </data>
+  <data name="MaximumDailyReached" xml:space="preserve">
+    <value>Nombre d'appels journaliers atteint</value>
+  </data>
+  <data name="MinimumChapterCountPolicyViolation" xml:space="preserve">
+    <value>Erreur interne: le nombre de {0} chapitres est plus petit que le minimum permit de {1}</value>
+  </data>
+  <data name="MissingBookTagsFromAI" xml:space="preserve">
+    <value>Aucune donnée retournée dans la structure Json pour référencer le livre</value>
+  </data>
+  <data name="MissingConclusionFromBookStructure" xml:space="preserve">
+    <value>Section 'Conclusion' introuvable dans la structure générée</value>
+  </data>
+  <data name="MissingExternalSourceTitle" xml:space="preserve">
+    <value>Titre non fourni de la source externe</value>
+  </data>
+  <data name="MissingImageFromDallE" xml:space="preserve">
+    <value>Image non retournée par Dall-E</value>
+  </data>
+  <data name="MissingIntroductionFromBookStructure" xml:space="preserve">
+    <value>Section 'Introduction' introuvable dans la structure générée</value>
+  </data>
+  <data name="MissingJsonPartFromContent" xml:space="preserve">
+    <value>Aucune partie de texte trouvée avec le marqueur ```json</value>
+  </data>
+  <data name="MissingSectionAudio" xml:space="preserve">
+    <value>Fichier audio manquant pour la section</value>
+  </data>
+  <data name="MissingSectionQuestionsFromJson" xml:space="preserve">
+    <value>Aucune donnée retournée dans la structure Json pour les questions du quiz pour la section</value>
+  </data>
+  <data name="MissingTagFromJson" xml:space="preserve">
+    <value>Aucune donnée retournée dans la structure JSON pour référencer le livre</value>
+  </data>
+  <data name="PolicyContentViolation" xml:space="preserve">
+    <value>Le sujet du livre ne respecte pas les politiques de contenus. Voici les politiques qui ont été soulevées par votre sujet de livre:</value>
+  </data>
+  <data name="PolicyViolationBadJson" xml:space="preserve">
+    <value>Le message renvoyé par ChatGPT n'est pas au format JSON comme demandé</value>
+  </data>
+  <data name="PolicyViolationInvalidResponse" xml:space="preserve">
+    <value>Le message retourné par ChatGPT ne contient pas de réponse valide</value>
+  </data>
+  <data name="PolicyViolationMissingJson" xml:space="preserve">
+    <value>Le message retourné par ChatGPT ne contient pas de réponse</value>
+  </data>
+  <data name="ProcessDeeperStructure" xml:space="preserve">
+    <value>Construction de la structure du livre à partir d'un fragment d'un livre existant</value>
+  </data>
+  <data name="ProcessDeeperStructureSuccess" xml:space="preserve">
+    <value>Construction de la structure complétée</value>
+  </data>
+  <data name="ProcessExam" xml:space="preserve">
+    <value>Génération de l'examen à partir des informations du livre</value>
+  </data>
+  <data name="ProcessExamSuccess" xml:space="preserve">
+    <value>Génération complétée</value>
+  </data>
+  <data name="ProcessorLimitNotFound" xml:space="preserve">
+    <value>Configuration introuvable de la limite d'utilisation du processor</value>
+  </data>
+  <data name="ProcessStructure" xml:space="preserve">
+    <value>Construction de la structure du livre à partir du sujet et des mots clés</value>
+  </data>
+  <data name="ProcessStructureSuccess" xml:space="preserve">
+    <value>Construction de la structure complétée</value>
+  </data>
+  <data name="QuestionDistributionValues" xml:space="preserve">
+    <value>Distribution: {0}</value>
+  </data>
+  <data name="RandomQuestionsAndAnswers" xml:space="preserve">
+    <value>Mélange des questions et des réponses</value>
+  </data>
+  <data name="RandomQuestionsAndAnswersException" xml:space="preserve">
+    <value>Erreur survenue lors du mélange des questions et des réponses</value>
+  </data>
+  <data name="ReviewGenerateAudioFailed" xml:space="preserve">
+    <value>Génération échouée du fichier audio</value>
+  </data>
+  <data name="ScheduleStateViolation" xml:space="preserve">
+    <value>Cette tâche ne peut être planifiée une deuxième fois</value>
+  </data>
+  <data name="SectionAudioForbiddenForSynthesis" xml:space="preserve">
+    <value>Fichier audio non autorisé pour le titre de la section de l'introduction et la conclusion</value>
+  </data>
+  <data name="SectionAudioGenerationFailed" xml:space="preserve">
+    <value>Génération échouée du fichier audio pour la section</value>
+  </data>
+  <data name="SectionLabel" xml:space="preserve">
+    <value>Section </value>
+  </data>
+  <data name="SubjectContentPolicyCheck" xml:space="preserve">
+    <value>Validation des données utilisateurs avec les politiques de contenu</value>
+  </data>
+  <data name="SubjectContentPolicyViolation" xml:space="preserve">
+    <value>Le sujet ne respecte pas les politiques de contenu</value>
+  </data>
+  <data name="SubjectContentPolicyViolationScore" xml:space="preserve">
+    <value>Pointage: {0}</value>
+  </data>
+  <data name="TransfertAudioBook" xml:space="preserve">
+    <value>Transfert du livre audio dans l'entrepôt des fichiers</value>
+  </data>
+  <data name="TryToleranceReached" xml:space="preserve">
+    <value>Le nombre maximal de {0} essais est atteint</value>
+  </data>
+  <data name="UnableToDecreaseChapterCountPolicyRule" xml:space="preserve">
+    <value>Impossible de diminuer le nombre de chapitres car le minimum permet est {0}</value>
+  </data>
+  <data name="UnsupportedLanguageCode" xml:space="preserve">
+    <value>Code de langue non pris en charge ('{0}')</value>
+  </data>
+  <data name="UpdateUserProfileException" xml:space="preserve">
+    <value>Mise à jour du profil utilisateur échouée</value>
+  </data>
+  <data name="UserProfileNotExists" xml:space="preserve">
+    <value>Profil utilisateur introuvable</value>
+  </data>
+  <data name="ExamCorrectSentence" xml:space="preserve">
+    <value>La phrase est: {0}</value>
+  </data>
+  <data name="ExamWordBoxQuestionTitle" xml:space="preserve">
+    <value>Placer les mots manquants à partir des choix disponibles.</value>
+  </data>
+  <data name="ExamFindErrorQuestionText" xml:space="preserve">
+    <value>Il y a une erreur dans cette phrase. Choisissez le mot correct pour corriger l'affirmation.</value>
+  </data>
+  <data name="ExamLineLinkQuestionText" xml:space="preserve">
+    <value>Créer les liens de cause à effet entre les mots de gauche et ceux de droite.</value>
+  </data>
+  <data name="ExamIntegrityAIReturned" xml:space="preserve">
+    <value>La structure retournée par l'AI ne respecte pas l'intégrité des données attendues</value>
+  </data>
+  <data name="ExamMatrixCategoriesQuestionText" xml:space="preserve">
+    <value>Sélectionnez les informations correspondant aux catégories par colonne</value>
+  </data>
+  <data name="ExamMissingDataAIReturned" xml:space="preserve">
+    <value>Valeurs manquantes dans la réponse de la question de type flow</value>
+  </data>
+  <data name="ExamFlowQuestion" xml:space="preserve">
+    <value>Déterminez l'ordre logique pour exécuter les étapes suivantes afin de garantir le succès</value>
+  </data>
+  <data name="CanPublishExamException" xml:space="preserve">
+    <value>La publication de l'examen a échouée</value>
+  </data>
+  <data name="PublishingExam" xml:space="preserve">
+    <value>Publication de l'examen au format JSon</value>
+  </data>
+  <data name="ExamIntruderDeserializeJsonFailed" xml:space="preserve">
+    <value> Erreur de désérialisation d'une question à choix multiple avec un intru en Json</value>
+  </data>
+  <data name="CanSimplifyChapterContent" xml:space="preserve">
+    <value>Simplification et ajustement de conclusion</value>
+  </data>
+  <data name="ExamDeserializeException" xml:space="preserve">
+    <value>Échec de la désérialisation de la structure Json</value>
+  </data>
+  <data name="ExamNoResponseAIRetry" xml:space="preserve">
+    <value>Nouvelle tentative ({0}/{1})</value>
+  </data>
+  <data name="ExamNoResponseAIInternalError" xml:space="preserve">
+    <value>Erreur interne: veuillez contacter le support technique</value>
+  </data>
+  <data name="LegalNoticeMp3NotFound" xml:space="preserve">
+    <value>Contenu du Url introuvable: {0}</value>
+  </data>
+  <data name="TextContentPolicyCheck" xml:space="preserve">
+    <value>Validation des données utilisateurs avec les politiques de contenu</value>
+  </data>
+  <data name="SpellingCheckPrompt" xml:space="preserve">
+    <value>Correction de la grammaire et de l’orthographe.</value>
+  </data>
+  <data name="SpellingCheckIssuesFound" xml:space="preserve">
+    <value>{0} erreur(s) d’orthographe trouvée(s).</value>
+  </data>
+  <data name="SpellingCheckMissingResponse" xml:space="preserve">
+    <value>Aucune réponse reçue.</value>
+  </data>
+  <data name="GeneratingImageFailedMissingData" xml:space="preserve">
+    <value>Échec de la génération de l'image car aucune donnée retournée par le service distant.</value>
+  </data>
+  <data name="ExamCanLoadBook" xml:space="preserve">
+    <value>Chargement de la structure du livre</value>
+  </data>
+  <data name="ExamCanLoadBookException" xml:space="preserve">
+    <value>Échec du chargement de la structure du livre</value>
+  </data>
+  <data name="KeepOriginalJsonBook" xml:space="preserve">
+    <value>Copie du contenu original avant de traiter le livre.</value>
+  </data>
+  <data name="SavingReleasedBookFailed" xml:space="preserve">
+    <value>Sauvegarde échoué du livre publié dans le stockage ;  facturation non appliquée.</value>
+  </data>
+  <data name="ReferToBookForExample" xml:space="preserve">
+    <value>Référez-vous au livre pour consulter l'exemple: {0}.</value>
+  </data>
+  <data name="TextExpanderMissingText" xml:space="preserve">
+    <value>Le texte est manquant.</value>
+  </data>
+  <data name="TextExpanderExpandingSucceeded" xml:space="preserve">
+    <value>Expansion du texte terminée avec succès.</value>
+  </data>
+  <data name="MissingMarkdownTag" xml:space="preserve">
+    <value>La balise Markdown est manquante ou aucun texte n’est inclus.</value>
+  </data>
+  <data name="MissingJsonTag" xml:space="preserve">
+    <value>La balise Json est manquante ou aucun texte n’est inclus.</value>
+  </data>
+  <data name="TextRefactorMissingText" xml:space="preserve">
+    <value>Le texte est manquant.</value>
+  </data>
+  <data name="TextRefactorRefactoredSucceeded" xml:space="preserve">
+    <value>Restructuration du texte terminée avec succès.</value>
+  </data>
+  <data name="ContentTunerMissingAtLeastOneOption" xml:space="preserve">
+    <value>Au moins une option d'ajustement doit être activée.</value>
+  </data>
+  <data name="TuneLanguageSucceeded" xml:space="preserve">
+    <value>Le contenu a été traduit en {0} avec succès.</value>
+  </data>
+  <data name="TuneAudienceSucceeded" xml:space="preserve">
+    <value>Le contenu a été adapté avec succès pour un public {0}.</value>
+  </data>
+  <data name="TuningLanguage" xml:space="preserve">
+    <value>Traduction du contenu en {0}.</value>
+  </data>
+  <data name="TuningForAudience" xml:space="preserve">
+    <value>Adaptation du contenu pour une audience {0}.</value>
+  </data>
+  <data name="TuneToneSucceeded" xml:space="preserve">
+    <value>Le contenu a été révisé avec succès pour adopter un ton {0}.</value>
+  </data>
+  <data name="TuningToTone" xml:space="preserve">
+    <value>Adaptation du contenu afin d’employer un ton {0}.</value>
+  </data>
+  <data name="TuningCulture" xml:space="preserve">
+    <value>Adaptation du contenu dans la culture {0}.</value>
+  </data>
+  <data name="TuningWritingType" xml:space="preserve">
+    <value>Conversion du contenu dans le style d'écriture {0}.</value>
+  </data>
+  <data name="TuneWritingTypeSucceeded" xml:space="preserve">
+    <value>Le contenu a été converti avec succès au style d'écriture {0}.</value>
+  </data>
+  <data name="TuneCultureSucceeded" xml:space="preserve">
+    <value>Le contenu a bien été adapté pour respecter la culture {0}.</value>
+  </data>
+  <data name="ContentKpiSucceeded" xml:space="preserve">
+    <value>Analyse approfondie des indices de performance complétée.</value>
+  </data>
+  <data name="ContentKpiMissingText" xml:space="preserve">
+    <value>Le texte du contenu à analyser est manquant. </value>
+  </data>
+  <data name="ContentKpiDeserializeFailed" xml:space="preserve">
+    <value>La désérialisation JSON a échoué (type={0})</value>
+  </data>
+  <data name="FindExamplesSucceeded" xml:space="preserve">
+    <value>Recensement réussi des exemples dans le contenu.</value>
+  </data>
+  <data name="GeneratingAudioSummaryFile" xml:space="preserve">
+    <value>Génération du sommaire du livre en audio</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>Présentation</value>
+  </data>
+  <data name="ContentKpiAnalyseKpi" xml:space="preserve">
+    <value>Analyse approfondie des indicateurs de performance du contenu {0}.</value>
+  </data>
+  <data name="ContentKpiAnalyserAtLeastOneCatalog" xml:space="preserve">
+    <value>Au moins un catalogue d'indicateur doit être spécifié.</value>
+  </data>
+  <data name="SummarizingBookUnsuccessful" xml:space="preserve">
+    <value>Le résumé du livre a échoué. Taux de réussite: {0}%, tâches ignorées: {1}.</value>
+  </data>
+  <data name="SummarizingIndividualChapterFailed" xml:space="preserve">
+    <value>La synthèse du chapitre individuel a échoué.</value>
+  </data>
+  <data name="WriteOverview" xml:space="preserve">
+    <value>Rédaction du résumé du livre ({0}).</value>
+  </data>
+  <data name="SynthesisChapter" xml:space="preserve">
+    <value>Synthétiser le chapitre [{0},{1}] - {2}</value>
+  </data>
+  <data name="SynthesisChapterFailed" xml:space="preserve">
+    <value>Synthèse du chapitre [{0},{1}] échoué (titre-section={2}, titre-chapitre={3}, contenu-{4}).</value>
+  </data>
+  <data name="Chapter" xml:space="preserve">
+    <value>Chapitre</value>
+  </data>
+  <data name="Section" xml:space="preserve">
+    <value>Section</value>
+  </data>
+  <data name="SummarizingChaptersMissingChapter" xml:space="preserve">
+    <value>Le résumé des chapitres a échoué parce qu’une section doit inclure un chapitre.</value>
+  </data>
+  <data name="SynthesisChapterNoAiResponse" xml:space="preserve">
+    <value>Aucune réponse a été retournée par le service d'IA [{0},{1}].</value>
+  </data>
+  <data name="SynthesisBookNoAiResponse" xml:space="preserve">
+    <value>Aucune réponse a été retournée par le service d'IA.</value>
+  </data>
+  <data name="CombineChapterNoChapterFound" xml:space="preserve">
+    <value>Aucun chapitre trouvé dans le livre à traiter.</value>
+  </data>
+  <data name="AiTextWritterMissingOption" xml:space="preserve">
+    <value>Aucun contenu n’a été rédigé car aucune option n’a été activée.</value>
+  </data>
+  <data name="UnsupportedContentScope" xml:space="preserve">
+    <value>Portée de rédacteur de contenu non prise en charge {0}.</value>
+  </data>
+  <data name="AiTextWriterProcessing" xml:space="preserve">
+    <value>Rédaction du contenu pour la portée du livre {0}.</value>
+  </data>
+  <data name="AiTextWriterNotEnoughChapters" xml:space="preserve">
+    <value>{0} chapitres sont définis, alors que {1} sont nécessaires pour produire un contenu.</value>
+  </data>
+  <data name="WriteTitleNoAiResponse" xml:space="preserve">
+    <value>Aucun résultat n’a été retourné par le service d’IA.</value>
+  </data>
+  <data name="IdentifyingTextTitle" xml:space="preserve">
+    <value>Écriture du titre à partir du texte.</value>
+  </data>
+  <data name="WriteKeywordsNoAiResponse" xml:space="preserve">
+    <value>Aucun résultat n’a été retourné par le service d’IA.</value>
+  </data>
+  <data name="IdentifyingKeywords" xml:space="preserve">
+    <value>Identification des mots-clés à partir du texte.</value>
+  </data>
+  <data name="SummarizingBookSuccessRate" xml:space="preserve">
+    <value>Le taux de réussite du résumé du livre est de {0}%, avec {1} chapitres omis.</value>
+  </data>
+  <data name="WriteChapterContent" xml:space="preserve">
+    <value>Écriture du contenu du chapitre.</value>
+  </data>
+  <data name="WriteChapterContentNoAiResponse" xml:space="preserve">
+    <value>La rédaction du contenu du chapitre a échoué.</value>
+  </data>
+  <data name="AiTextWriterMissingChapterIndex" xml:space="preserve">
+    <value>L’index de la section ou du chapitre est manquant.</value>
+  </data>
+  <data name="AiTextWritterMissingChapterIndex" xml:space="preserve">
+    <value>L’indice de la section et celui du chapitre sont requis.</value>
+  </data>
+  <data name="CanUseMarkdown" xml:space="preserve">
+    <value>Formatage du texte avec Markdown.</value>
+  </data>
+  <data name="CanUseMarkdownIncomplete" xml:space="preserve">
+    <value>Formatage du texte avec Markdown échoué.</value>
+  </data>
+  <data name="DownloadCachedImageFailed" xml:space="preserve">
+    <value>Échec de téléchargement de l'image en cache</value>
+  </data>
+  <data name="EventGeneratedBook" xml:space="preserve">
+    <value>Livre généré : {0} (BID={1})</value>
+  </data>
+  <data name="EventGeneratedExam" xml:space="preserve">
+    <value>Examen généré : {0} (EID={1})</value>
+  </data>
+  <data name="GeneratingChapterChunkAudioTimestamps" xml:space="preserve">
+    <value>Génération des horodatages mot à mot pour le segment audio du chapitre (longueur={0}, maximum-autorisé={1})</value>
+  </data>
+  <data name="GeneratingSegmentedAudioWordTimestamps" xml:space="preserve">
+    <value>Générer les horodatages mot à mot pour le fichier audio du chapitre par segments de {1}. Durée totale de l’audio : {0}.</value>
+  </data>
+  <data name="GeneratingAudioWordTimestamps" xml:space="preserve">
+    <value>Générer les horodatages mot à mot pour le fichier audio du chapitre (longueur={0}, maximum-autorisé={1})</value>
+  </data>
+  <data name="GeneratingAudioWordTimestampsIgnored" xml:space="preserve">
+    <value>La génération des horodatages mot à mot pour le fichier audio du chapitre a été ignorée, car aucun audio n’est disponible</value>
+  </data>
+  <data name="MustBeGreaterThanZero" xml:space="preserve">
+    <value>'{0}' doit être supérieure à zéro</value>
+  </data>
+  <data name="InvalidAcronymDetected" xml:space="preserve">
+    <value>Le balisage des acronymes a été ignoré, car la réponse IA altérait le contenu du chapitre.</value>
+  </data>
+</root>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <!--Common part-->
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="exameditor/common.css">
+    <link rel="stylesheet" href="exameditor/mainmenu.css">
+    <link rel="stylesheet" href="banner.css">
+    <link rel="stylesheet" href="tab.css">
+    <link rel="stylesheet" href="common/topmenu.css">
+
+    <script src="azure-openid.js?v=auth-cookie-session-20260710"></script>
+    <script src="common.js"></script>
+    <script src="common/html-sanitizer.js"></script>
+    <script src="common-values.js"></script>
+    <script src="zoom.js"></script>
+    <script src="tab.js"></script>
+
+    <script src="exameditor/api.js?v=content-history-20260831"></script>
+    <script src="exameditor/language.js"></script>
+    <script src="exameditor/mainmenu.js"></script>
+    <script src="exameditor/common.js?v=statusbar-overlay-20260620"></script>
+    <script src="exameditor/menu.js?v=filter-menu-20260620"></script>
+    <script src="exameditor/renderer.js"></script>
+    <script src="exameditor/filters.js"></script>
+    <script src="exameditor/text-review.js"></script>
+    <script src="common/topmenu.js?v=topmenu-colors-20260620"></script>
+
+    <script src="common/values.js"></script>
+    <script src="common/language.js"></script>
+    <script src="common/menu.js"></script>
+    <script src="common/renderer.js"></script>
+    <script src="common/filters.js"></script>
+    <script src="exameditor-events.js"></script>
+
+    <script src="exameditor/values.js"></script>
+
+    <!--Question part-->
+    <script src="exameditor/question-kind-list.js"></script>
+    <script src="questionsjs/flow-editor.js"></script>
+    <script src="questionsjs/linelink-editor.js"></script>
+    <script src="questionsjs/wordbox-editor.js"></script>
+    <script src="questionsjs/textbox-editor.js"></script>
+    <script src="questionsjs/scrambled-editor.js"></script>
+    <script src="questionsjs/matrix-editor.js"></script>
+    <script src="questionsjs/finderror-editor.js"></script>
+    <script src="questionsjs/select-editor.js"></script>
+    <script src="questionsjs/choices-editor.js"></script>
+    <script src="questionsjs/intruder-editor.js"></script>
+
+    <script src="questionsjs/flow-viewer.js"></script>
+    <script src="questionsjs/linelink-viewer.js"></script>
+    <script src="questionsjs/wordbox-viewer.js"></script>
+    <script src="questionsjs/textbox-viewer.js"></script>
+    <script src="questionsjs/scrambled-viewer.js"></script>
+    <script src="questionsjs/matrix-viewer.js"></script>
+    <script src="questionsjs/finderror-viewer.js"></script>
+    <script src="questionsjs/select-viewer.js"></script>
+    <script src="questionsjs/choices-viewer.js"></script>
+    <script src="questionsjs/intruder-viewer.js"></script>
+    <script src="common/content-history.js?v=content-history-20260910-5"></script>
+
+    <link rel="stylesheet" href="exameditor/question-kind-list.css" />
+    <link rel="stylesheet" href="questionscss/flow.css">
+    <link rel="stylesheet" href="questionscss/matrix.css">
+    <link rel="stylesheet" href="questionscss/linelink.css">
+    <link rel="stylesheet" href="questionscss/wordbox.css">
+    <link rel="stylesheet" href="questionscss/scrambled.css">
+    <link rel="stylesheet" href="questionscss/intruder.css">
+    <link rel="stylesheet" href="common/responsive.css?v=statusbar-right-20260620">
+    <link rel="stylesheet" href="common/content-history.css?v=content-history-20260901-3">
+</head>
+
+<body class="body no-select" data-csp-action="hideMenusExam" data-content-history-kind="exam">
+
+    <div class="frame-outer-div">
+        <div class="frame-top-div banner-top" id="banner1" style="z-index: 1000;" data-csp-action="hideMenusEditor">
+
+            <div style="align-items: center; display: flex; ">
+
+                <button id="btn-load-exam" style="cursor: pointer; width: 44px; margin-left: 5px;" class="banner-button" data-csp-action="loadExamModal">
+                    <img id="btn-load-exam-img" style="margin-top: 4px;" src='images/icons8/id-2828-size-20-color-ffffff-daf24775.png'>
+                </button>
+
+                <button id="btn-save-exam" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button" data-csp-action="saveExam">
+                    <img id="btn-save-exam-img" style="margin-top: 4px;" src='images/icons8/id-u9SVIxvnE3YD-size-20-color-ffffff-a93db489.png'>
+                </button>
+
+                <button id="btn-content-history" type="button" style="cursor: pointer; width: 44px; margin-left: 2px; font-size: 23px;" class="banner-button">↶</button>
+
+                <button id="btn-exam-info" style="cursor: pointer; width: 44px; margin-left: 2px;"
+                        class="banner-button" data-csp-action="showExamInfoModal">
+                    <img id="btn-exam-info-img" style="margin-top: 4px;"
+                         src='images/icons8/id-77-size-20-color-ffffff-c9d007e9.png'>
+                </button>
+
+                <div id="reviewFilters" style="margin-left: 2px; position: relative; ">
+
+                    <div style="position: relative; display: flex;">
+                        <button id="btn-filters" style="cursor: pointer; width: 44px; "
+                                class="banner-button" data-csp-action="toggleMenuFilters">
+                            <img id="btn-filters-img" style="margin-top: 4px; "
+                                 src='images/icons8/id-3720-size-16-color-ffffff-714644be.png'>
+                        </button>
+
+                        <div id="menu-filters" class="menu-container-left" style="display: none;">
+                            <div id="menuFilterFlagged" class="menu menu-option-list" data-csp-action="menuFilterFlagged">
+                                <img id="menuFilterFlagged-img" class="menu-option-list-img" src="images/icons8/id-OlqAOgQMTa9r-size-16-color-ffffff-d78c7c27.png">
+                                <span data-translate="filterFlags"></span>
+                            </div>
+                            <div id="menuFilterMuted" class="menu menu-option-list" data-csp-action="menuFilterMuted">
+                                <img id="menuFilterMuted-img" class="menu-option-list-img" src="images/icons8/id-9407-size-16-color-ffffff-a933213a.png">
+                                <span data-translate="filterMuted"></span>
+                            </div>
+                            <div id="menuFilterToReview" class="menu menu-ribbon menu-option-list"
+                                 data-csp-action="menuFilterCurrent">
+                                <div class="menu-content-left">
+                                    <img id="menuFilterToReview-img" class="menu-option-list-img" src="images/icons8/id-78997-size-16-color-ffffff-ef12b36b.png">
+                                    <span data-translate="toReview"></span>
+                                </div>
+                            </div>
+                            <div id="menuFilterCorrect" class="menu menu-ribbon menu-option-list" data-csp-action="menuFilterCorrect">
+                                <div class="menu-content-left">
+                                    <img class="menu-option-list-img" src="images/icons8/id-G73qnboyHDjl-size-16-color-ffffff-1c79db6f.png">
+                                    <span data-translate="filterCorrects"></span>
+                                </div>
+                                <div class="menu-dots">
+                                    <div class="menu-dot-item notification-success"></div>
+                                    <div class="menu-dot-item notification-remark"></div>
+                                </div>
+                            </div>
+                            <div id="menuFilterIncorrect" class="menu menu-ribbon menu-option-list" data-csp-action="menuFilterIncorrect">
+                                <div class="menu-content-left">
+                                    <img id="menuFilterIncorrect-img" class="menu-option-list-img" src="images/icons8/id-82769-size-16-color-ffffff-4b289c2a.png">
+                                    <span data-translate="filterIncorrects"></span>
+                                </div>
+                                <div class="menu-dots">
+                                    <div class="menu-dot-item notification-error"></div>
+                                </div>
+                            </div>
+                            <div id="menuFilterRemark" class="menu menu-ribbon menu-option-list" data-csp-action="menuFilterRemark">
+                                <div class="menu-content-left">
+                                    <img id="menuFilterRemark-img" class="menu-option-list-img" src="images/icons8/id-maIkwvFnubem-size-16-color-ffffff-37db92e1.png">
+                                    <span data-translate="filterRemarks"></span>
+                                </div>
+                                <div class="menu-dots">
+                                    <div class="menu-dot-item notification-remark"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="btn-text-review" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button" data-csp-action="reviewExamModal">
+                    <img id="btn-text-review-img" style="margin-top: 4px;" src='images/icons8/id-78997-size-21-color-ffffff-3c1d24fd.png'>
+                </button>
+
+                <button id="btn-toggle-view" style="cursor: pointer; width: 44px; margin-left: 2px;" class="banner-button" data-csp-action="menuToggleView">
+                    <img id="btn-toggle-view-img" style="margin-top: 4px;" src='images/icons8/id-60022-size-20-color-ffffff-e5b6c646.png'>
+                </button>
+
+                <!--<button id="btn-links" style="margin-left: 2px; cursor: pointer; width: 44px; "
+                        class="banner-button" data-csp-action="toggleTopMainMenu">
+                    <img style="margin-top: 4px; "
+                         src='images/icons8/id-0GU4b5gZ4PdA-size-16-color-ffffff-ca255a3c.png'>
+                </button>-->
+            </div>
+
+            <div class="banner-left-child banner-text" style="align-items: center; margin-left: 15px; margin-right: 5px;">
+                <img style="margin-top: 4px; " id="exam-validated"
+                     src="images/icons8/id-GSYoL5PjLpC8-size-30-color-bbbbbb-2734b67d.png">
+            </div>
+            <div class="banner-right-child" style="margin-right: 5px; display: none; ">
+                <button id="btn-decrease-text" class="banner-button zoom-small-a" data-csp-action="decreaseFontSize">A-</button>
+                <button id="btn-increase-text" class="banner-button icon-button zoom-large-a" data-csp-action="increaseFontSize">A+</button>
+            </div>
+        </div>
+
+        <div class="frame-remaining-div scroll-container" data-csp-action="hideMenusEditor"
+             style="margin-top: 5px; gap: 3px;">
+            <div class="scroll-left" id="examFormNo" style="font-size: 14px; "></div>
+            <div class="scroll-center" id="examFormQuestions" style="width: 100%;"></div>
+            <div class="scroll-right questionItemContainer" id="examQuestionKinds"></div>
+        </div>
+
+        <div class="state-bar" style="font-family: 'Times New Roman';">
+            <div id="status-text" class="status-text state-bar-alert" style="margin-right: 2px; z-index: 10000; float: left;"></div>
+            <div></div>
+            <div class="alerts-container">
+                <div id="toreview-global-alert" class="state-bar-alert" style="display: none; background-color: #9e5f26;"></div>
+                <div id="filtered-global-alert" class="state-bar-alert" style="display: none; background-color: #444;"></div>
+                <div id="questions-global-alert" class="state-bar-alert"></div>
+                <div id="chapters-global-alert" class="state-bar-alert"></div>
+                <div id="editing-global-alert" class="state-bar-alert"></div>
+                <div id="session-alert" data-translate="sessionAlert"
+                     data-csp-action="cacheIfSessionActive"
+                     class="state-bar-alert" style="cursor: pointer;"></div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="openExamModal" class="popup-background">
+        <div id='openExamView' class="popup-view-left-top">
+            <div class="popup-title" data-translate="loadingExam"></div>
+
+            <div class="popup-content">
+                <div id="openExamList" style="display: flex; flex-direction: column; height: 400px;"></div>
+
+                <div style="float:right; margin-top: 20px; margin-bottom: 10px;">
+                    <button style="margin-right:2px;" data-csp-action="hideLoadExamModal" data-translate="cancelButton"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="examInfoModal" class="popup-background">
+        <div id='examExamInfoView' class="popup-view-left-top" style="max-width: 350px;">
+            <div class="popup-title" data-translate="examInformationModal"></div>
+
+            <div class="tabs-container">
+                <div class="tabs">
+                    <div class="tab active" data-tab="tab1" data-translate="examInformationGeneralTab"></div>
+                    <div class="tab" data-tab="tab2" data-translate="examInformationGeneralScores"></div>
+                </div>
+                <div id="tab1" class="tab-content active">
+                    <div id="examInfoContainer" class="popup-content"></div>
+                </div>
+                <div id="tab2" class="tab-content">
+                    <div id="examScoresContainer" class="popup-content"></div>
+                </div>
+            </div>
+
+            <div style="background-color: #880000; font-size: 16px; font-weight: normal; color: white; margin-top: 10px;" id="exam-settings-error"></div>
+
+            <div style="float:right; margin-top: 20px; margin-bottom: 10px; margin-right: 10px;">
+                <button style="margin-right:2px;" data-csp-action="hideExamInfoModal" data-translate="cancelButton"></button>
+                <button data-csp-action="confirmExamInfoModal" data-translate="confirmButton"></button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="reviewModal" class="popup-background">
+        <div id='openExamView' class="popup-view-center">
+            <div class="popup-title" data-translate="reviewExam" style="width: 100%; padding-left: 10px;"></div>
+
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+                <div style="display: flex;">
+                    <img width="36" height="36" src="images/icons8/id-4hGUZoWc6Eyu-size-36-color-000000-fac46f3b.png">
+
+                    <div style="margin-left: 5px; margin-right: 5px;">
+                        <label id="reviewQuestionCounts" style="color: var(--app-blue, #3f6f68); font-weight: bold;"></label>
+                        <label data-translate="reviewExplanation1"></label>
+                        <br /><br />
+                        <label data-translate="reviewExplanation2"></label>
+                        <br /><br />
+                        <label style="background: #f3f4e9; font-weight: bold;" data-translate="reviewExplanation3"></label>
+                    </div>
+                </div>
+                <div class="popup-content">
+
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="hideReviewExamModal"
+                                data-translate="cancelButton"></button>
+                        <button id="btnConfirmReview" data-csp-action="confirmReviewExamModal"
+                                data-translate="confirmButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="genericModal" class="popup-background">
+        <div id='genericModalView' class="popup-view-center">
+            <div class="popup-title" id="genericModalTitle" style="width: 100%; padding-left: 10px;"></div>
+            <div style="margin: 5px; margin-top: 7px; text-align: justify; font-size: 15px; font-weight: normal; ">
+                <div class="popup-content">
+                    <div><label id="genericModalText"></label></div>
+                    <div style="float: right; margin-top: 10px; margin-bottom: 10px;">
+                        <button style="margin-right:2px;" data-csp-action="closeGenericModal"
+                                data-translate="closeButton"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="right-main-menu" id="right-main-menu" data-csp-action="toggleRightMainMenu" style="overflow: auto">
+        <div id="menu-question-kind" class="right-main-menu-vertical-scroll" style="margin-left: 2px;"></div>
+    </div>
+
+    <div class="right-main-menu-button" id="right-main-menu-button" data-csp-action="toggleRightMainMenu">
+        <div></div>
+    </div>
+
+</body>
+</html>

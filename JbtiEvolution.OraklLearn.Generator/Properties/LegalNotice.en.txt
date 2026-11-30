@@ -1,0 +1,7 @@
+﻿This audiobook was created with Orakl Learn, an application that uses generative AI. Its source code is available at: github.com slash jimmybourque.
+
+This book may contain inaccurate information or sensitive content. The person who generated or distributes it is responsible for its content and must ensure that copyright laws are respected.
+
+Any commercial or professional use of this book requires an appropriate license.
+
+Orakl Learn hopes you enjoy listening.

@@ -1,0 +1,422 @@
+.no-select {
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none; /* Firefox */
+    -ms-user-select: none; /* Internet Explorer */
+    user-select: none; /* Standard */
+}
+
+.helpLabel {
+    font-weight: normal;
+    color: black;
+    margin-top: -5px;
+    padding-bottom: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: var(--app-blue, #3f6f68);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    height: 30px;
+}
+
+    button:disabled {
+        background-color: gray;
+        color: white;
+    }
+
+.banner-top-welcome {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.banner-bottom {
+    position: fixed;
+    bottom: -10px;
+    left: 0px;
+    right: 0px;
+    height: 50px;
+    background-color: #eee;
+    padding-bottom: 10px;
+    color: #555;
+    max-width: 600px;
+    text-align: left;
+    display: flex; /* Flexbox layout for the parent container */
+    justify-content: space-between; /* Pushes child divs to opposite sides */
+    align-items: center; /* Aligns items vertically in the center (optional) */
+}
+
+.banner-left-child {
+    text-align: left; /* Aligns content within this div to the left */
+}
+
+.banner-right-child {
+    text-align: right; /* Aligns content within this div to the right */
+}
+
+.wrap-text {
+    white-space: normal; /* Allows text to wrap to the next line */
+    word-wrap: break-word; /* Breaks long words if needed */
+    word-break: break-word; /* Ensures long words don't overflow */
+    overflow-wrap: break-word; /* Ensures wrapping in modern browsers */
+}
+
+.correct {
+    background-color: #c8e6c9 !important;
+}
+
+.incorrect {
+    background-color: #ffcdd2 !important;
+}
+
+.questionWrapper {
+    text-align: left;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 0.5px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.4);
+    background-color: white;
+    overflow: hidden;
+}
+
+.noQuestion {
+    display: none;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    padding: 10px;
+    height: 140px;
+    text-align: center;
+    justify-content: space-between; /* Pushes child divs to opposite sides */
+    align-items: center; /* Aligns items vertically in the center (optional) */
+}
+
+.noQuestionText {
+    font-weight: bold;
+    font-size: 24px;
+    color: gray;
+    max-width: 275px;
+}
+
+.question {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.question-number {
+    height: 20px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background: var(--app-blue, #3f6f68);
+    font-size: 16px;
+    margin-right: 10px;
+    padding-left: 3px;
+    padding-right: 3px;
+}
+
+.answerWrapper {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: normal;
+    padding: 5px 5px 5px 0px;
+    padding-left: 5px;
+    border-radius: 10px;
+}
+
+.explanationHeader {
+    font-weight: bold;
+    color: #888;
+    padding-bottom: 5px;
+}
+
+.explanation {
+    margin-top: 10px;
+    background-color: #eee;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.icon {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.textAnswer {
+    color: green;
+}
+
+.input-text {
+    width: 100%;
+    max-width: 700px;
+    height: 20px;
+    margin-left: 5px;
+    border: 1px solid gray;
+}
+
+.input-text-disabled:disabled {
+    border: 0px;
+}
+
+.input-checkbox {
+    width: 20px;
+    min-width: 20px !important;
+    height: 20px;
+    min-height: 20px !important;
+    appearance: none;
+    border: 1px solid gray;
+    cursor: pointer;
+}
+
+    .input-checkbox:checked {
+        border-color: gray;
+        background-color: #191919;
+    }
+
+
+
+.input-isvalid-checkbox {
+    width: 20px;
+    min-width: 20px;
+    height: 20px;
+    min-height: 20px;
+    appearance: none;
+    border: 1px solid gray;
+    cursor: pointer;
+}
+
+    .input-isvalid-checkbox:checked {
+        border-color: gray;
+        background-color: #c8e6c9;
+    }
+
+
+
+.input-checkbox-incorrect {
+    border-color: gray;
+    background-color: white;
+}
+
+    .input-checkbox-incorrect:checked {
+        border-color: red;
+        background-color: red;
+    }
+
+.input-checkbox-correct:checked {
+    border-color: green;
+    background-color: green;
+}
+
+
+
+.input-radio {
+    width: 20px;
+    min-width: 20px;
+    height: 20px;
+    min-height: 20px !important;
+    appearance: none;
+    border: 1px solid gray;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+    .input-radio:checked {
+        border-color: gray;
+        background-color: #191919;
+    }
+
+
+
+
+.input-isvalid-radio {
+    width: 20px;
+    min-width: 20px;
+    height: 20px;
+    min-height: 20px;
+    appearance: none;
+    border: 1px solid gray;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+    .input-isvalid-radio:checked {
+        border-color: gray;
+        background-color: #c8e6c9;
+    }
+
+
+
+
+.input-radio-incorrect {
+    border-color: gray;
+    background-color: white;
+}
+
+    .input-radio-incorrect:checked {
+        border-color: red;
+        background-color: red;
+    }
+
+.input-radio-correct:checked {
+    border-color: green;
+    background-color: green;
+}
+
+.strikeline-text {
+    text-decoration: line-through;
+}
+
+a {
+    color: darkgreen;
+}
+
+    a:hover {
+        color: darkgreen;
+    }
+
+    a:visited {
+        color: darkgreen;
+    }
+
+    a:active {
+        color: darkgreen;
+    }
+
+.img-left {
+    float: left; /* Flotte l'image à gauche */
+    margin-right: 10px; /* Espace entre l'image et le texte */
+    width: 84px; /* Largeur de l'image */
+    height: auto; /* Garde le ratio de l'image */
+}
+
+.clearfix {
+    max-width: 900px;
+}
+
+    /* Clear le flottement après le texte */
+    .clearfix::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+
+.book-title1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.book-title2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.exam-resume {
+    color: black;
+    font-size: 16px;
+}
+
+.magnify {
+    font-weight: bold;
+    color: #444;
+}
+
+.image-exam {
+    max-width: 400px;
+    max-height: 250px;
+}
+
+.menu {
+    font-weight: normal;
+    padding-top: 8px;
+    padding-bottom: 12px;
+    padding-right: 5px;
+    background-color: var(--app-blue, #3f6f68);
+    border-radius: 10px;
+    color: white;
+    padding-left: 5px;
+}
+
+    .menu[data-disabled=true] {
+        pointer-events: none;
+        background-color: #ccc;
+        color: #000;
+    }
+
+button[data-disabled=true] {
+    pointer-events: none;
+    background-color: #ccc;
+    color: #000;
+}
+
+.menu[data-activated=true] {
+    background-color: var(--app-blue, #3f6f68);
+    color: white;
+}
+
+button[data-activated=true] {
+    background-color: var(--app-blue, #3f6f68);
+    color: white;
+}
+
+.menu-container-right {
+    position: absolute;
+    right: 0px;
+    z-index: 10000;
+    text-align: center;
+}
+
+.menu-container-left {
+    position: absolute;
+    left: 0px;
+    z-index: 10000;
+    text-align: center;
+}
+
+.menu-option-list {
+    width: 125px;
+    text-align: left;
+    margin-top: 1px;
+}
+
+.menu-content-left {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-question {
+    width: 100px;
+    margin-bottom: 1px;
+}
+
+.menu-option-list-img {
+    vertical-align: middle;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.menu-link {
+    width: 95px;
+    text-align: left;
+    margin-top: 1px;
+}
+
+.menu-link-img {
+    vertical-align: middle;
+    padding-left: 5px;
+    padding-right: 5px;
+}

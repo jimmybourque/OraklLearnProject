@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="OraklLearn is a technical learning platform that transforms expert knowledge into structured books, assessments, multimedia resources, and adaptive revision workflows.">
+    <title>OraklLearn | Technical overview</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css?v=20260622-portal-button">
+    <script src="/docs/config.js" defer></script>
+    <script src="script.js?v=20260622-portal-button" defer></script>
+</head>
+<body data-page="home">
+    <header class="site-header" aria-label="Primary navigation">
+        <a class="brand" href="../index.html" aria-label="OraklLearn portal">
+            <img src="../images/orakllearn-logo.png" alt="OraklLearn">
+        </a>
+        <nav class="nav-links" aria-label="Page sections">
+            <a href="index.html#workflows" data-i18n="navWorkflows">Workflows</a>
+            <a href="index.html#modules" data-i18n="navModules">Modules</a>
+            <a href="admin.html" data-i18n="navAdmin">Admin</a>
+            <a href="index.html#platform" data-i18n="navPlatform">Platform</a>
+            <a href="infrastructure.html" data-i18n="navInfrastructure">Infrastructure</a>
+            <a href="https://github.com/jimmybourque/OraklLearnProject/wiki" target="_blank" rel="noopener noreferrer" data-i18n="navDocument">Documentation</a>
+        </nav>
+        <div class="header-actions">
+            <div class="language-switch" aria-label="Language">
+                <button type="button" class="language-button is-active" data-language="en" aria-pressed="true">EN</button>
+                <button type="button" class="language-button" data-language="fr" aria-pressed="false">FR</button>
+            </div>
+            <a class="promo-portal-button" href="#" data-admin-portal-link data-i18n="navAdmin">Admin</a>
+            <a class="promo-portal-button" href="/ads/index.html" data-i18n="navAds">Explore OraklLearn</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow" data-i18n="heroEyebrow">OraklLearn technical overview</p>
+                <h1 id="hero-title" data-i18n="heroTitle">A platform that transforms information into learning.</h1>
+                <p class="hero-copy" data-i18n="heroCopy">OraklLearn orchestrates AI, content, and adaptive revision to turn a subject or an expert’s knowledge into structured books, assessments, and multimedia learning resources. The workflow pairs authenticated access, validation, traceability, and recoverable state.</p>
+                <div class="hero-actions">
+                    <a class="primary-action" href="../index.html" data-i18n="heroPrimary">Open the platform</a>
+                    <a class="secondary-action" href="#architecture" data-i18n="heroSecondary">Explore the architecture</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="proof-strip" aria-label="Product highlights">
+            <article>
+                <strong data-i18n="proofOneValue">French + English</strong>
+                <span data-i18n="proofOneLabel">a bilingual generation workflow</span>
+            </article>
+            <article>
+                <strong data-i18n="proofTwoValue">Validated question schemas</strong>
+                <span data-i18n="proofTwoLabel">multiple formats for assessment and practice</span>
+            </article>
+            <article>
+                <strong data-i18n="proofThreeValue">Versioned content</strong>
+                <span data-i18n="proofThreeLabel">books and assessments can be compared and restored</span>
+            </article>
+            <article>
+                <strong data-i18n="proofFourValue">Structured content</strong>
+                <span data-i18n="proofFourLabel">Web reading, PDF and EPUB publishing, media, assessments, and adaptive revision</span>
+            </article>
+        </section>
+
+        <section class="section-intro" id="workflows">
+            <p class="eyebrow" data-i18n="workflowEyebrow">Learning production pipeline</p>
+            <h2 data-i18n="workflowTitle">From a defined need to a measurable learning loop.</h2>
+            <p data-i18n="workflowCopy">OraklLearn frames a subject, produces structured assets, validates them, and feeds practice insights into the next revision.</p>
+        </section>
+
+        <section class="workflow-grid" aria-label="Learning workflow">
+            <article class="workflow-card">
+                <span class="step-number">01</span>
+                <h3 data-i18n="workflowOneTitle">Frame the request</h3>
+                <p data-i18n="workflowOneCopy">Capture the topic, audience, learning level, context, and objective before generation begins.</p>
+            </article>
+            <article class="workflow-card">
+                <span class="step-number">02</span>
+                <h3 data-i18n="workflowTwoTitle">Generate structured assets</h3>
+                <p data-i18n="workflowTwoCopy">Produce sections, chapters, summaries, references, media, quizzes, and documented learning content.</p>
+            </article>
+            <article class="workflow-card">
+                <span class="step-number">03</span>
+                <h3 data-i18n="workflowThreeTitle">Review and version content</h3>
+                <p data-i18n="workflowThreeCopy">Use editor tools and validation to refine content, compare saved versions, and restore a previous reference when needed.</p>
+            </article>
+            <article class="workflow-card">
+                <span class="step-number">04</span>
+                <h3 data-i18n="workflowFourTitle">Assess and adapt</h3>
+                <p data-i18n="workflowFourCopy">Generate validated assessments, run revision sessions, and use response history to target the next concepts to reinforce.</p>
+            </article>
+        </section>
+
+        <section class="audience-band" aria-label="Audience benefits">
+            <div>
+                <p class="eyebrow" data-i18n="audienceEyebrow">Built for learning operations</p>
+                <h2 data-i18n="audienceTitle">One system for the people who create, govern, and use learning.</h2>
+            </div>
+            <div class="audience-list">
+                <p data-i18n="audienceOne">For learning teams: turn a defined subject into structured material, assessments, and reusable learning paths.</p>
+                <p data-i18n="audienceTwo">For learners: find published content, read it in the right format, and practice the knowledge that needs reinforcement.</p>
+                <p data-i18n="audienceThree">For platform teams: keep generation, validation, credits, storage, traceability, and revision activity visible through the platform.</p>
+            </div>
+        </section>
+
+        <section class="section-intro" id="platform">
+            <p class="eyebrow" data-i18n="platformEyebrow">Technical foundations</p>
+            <h2 data-i18n="platformTitle">A platform that transforms information into learning.</h2>
+            <p data-i18n="platformCopy">OraklLearn orchestrates AI, content, and revision workflows to convert a subject or an expert’s knowledge into books, assessments, and multimedia resources. The workflow pairs authenticated access, validation, traceability, and recoverable state.</p>
+        </section>
+
+        <section class="platform-layout">
+            <div class="architecture-panel">
+                <div class="pipeline">
+                    <span data-i18n="pipeApi">API</span>
+                    <span data-i18n="pipeQueue">Transactions</span>
+                    <span data-i18n="pipeWorker">Generator host</span>
+                    <span data-i18n="pipeModels">AI models</span>
+                    <span data-i18n="pipeOutput">Books, assessments, PDF, EPUB, and media</span>
+                </div>
+            </div>
+            <div class="platform-points">
+                <article>
+                    <h3 data-i18n="platformOneTitle">Scoped and validated requests</h3>
+                    <p data-i18n="platformOneCopy">Subjects, generation settings, structures, questions, and editor changes are checked before they become durable content.</p>
+                </article>
+                <article>
+                    <h3 data-i18n="platformTwoTitle">Asynchronous, traceable processing</h3>
+                    <p data-i18n="platformTwoCopy">Each asynchronous operation creates a portal-visible transaction. Private workers process long-running generation, store results, and retain the traces needed for follow-up.</p>
+                </article>
+                <article>
+                    <h3 data-i18n="platformThreeTitle">Structured content across the learning loop</h3>
+                    <p data-i18n="platformThreeCopy">Structured content supports Web reading, PDF and EPUB publishing, media, quizzes, assessments, and revision workflows.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-intro" id="versions">
+            <p class="eyebrow" data-i18n="versionsEyebrow">Versioned content</p>
+            <h2 data-i18n="versionsTitle">Change content without losing the saved reference.</h2>
+            <p data-i18n="versionsCopy">Books and assessments retain immutable history so teams can retrieve a previous version, compare meaningful differences, and restore an earlier state as a new version.</p>
+        </section>
+
+        <section class="technical-grid version-grid" aria-label="Version and publishing features">
+            <article>
+                <h3 data-i18n="versionHistoryTitle">Retrieve a saved reference</h3>
+                <p data-i18n="versionHistoryCopy">Open the saved history of a book or assessment, inspect version metadata, and load the exact content that was retained.</p>
+            </article>
+            <article>
+                <h3 data-i18n="versionCompareTitle">Compare structured changes</h3>
+                <p data-i18n="versionCompareCopy">Compare two saved versions across metadata, chapters, content, questions, answers, and references.</p>
+            </article>
+            <article>
+                <h3 data-i18n="versionRestoreTitle">Restore without erasing history</h3>
+                <p data-i18n="versionRestoreCopy">Restore an earlier book or assessment revision as a new current version while preserving the existing history.</p>
+            </article>
+            <article>
+                <h3 data-i18n="epubExportTitle">Publish from the same model</h3>
+                <p data-i18n="epubExportCopy">Deliver the same structured book in the browser, as PDF, or as EPUB for compatible e-readers.</p>
+            </article>
+        </section>
+
+        <section class="architecture-section" id="architecture" aria-labelledby="architecture-title">
+            <div class="section-intro architecture-intro">
+                <p class="eyebrow" data-i18n="architectureEyebrow">Event-driven architecture</p>
+                <h2 id="architecture-title" data-i18n="architectureTitle">A processing chain designed to stay responsive.</h2>
+                <p data-i18n="architectureCopy">For asynchronous work, the public API authenticates the user, validates the request, and creates a transaction. Queues route work to private workers, which generate content and media before preserving results, traces, and revision state in structured storage.</p>
+                <div class="inline-actions">
+                    <a class="primary-action" href="infrastructure.html" data-i18n="architectureDetailAction">View detailed infrastructure</a>
+                </div>
+            </div>
+
+            <div class="architecture-diagram" role="img" aria-labelledby="architecture-title">
+                <div class="diagram-row">
+                    <article class="diagram-node public-node">
+                        <span data-i18n="diagramUser">Learner / subject expert</span>
+                        <strong data-i18n="diagramPortal">OraklLearn portal</strong>
+                    </article>
+                    <span class="diagram-arrow" aria-hidden="true"></span>
+                    <article class="diagram-node api-node">
+                        <span data-i18n="diagramAuth">OpenID Connect</span>
+                        <strong data-i18n="diagramApi">Web API + SPA</strong>
+                    </article>
+                    <span class="diagram-arrow" aria-hidden="true"></span>
+                    <article class="diagram-node bus-node">
+                        <span data-i18n="diagramQueues">fast / moderated / slow workloads</span>
+                        <strong data-i18n="diagramBus">Azure Service Bus</strong>
+                    </article>
+                </div>
+                <div class="diagram-row lower-row">
+                    <article class="diagram-node storage-node">
+                        <span data-i18n="diagramBlobPrivate">private containers</span>
+                        <strong data-i18n="diagramConfig">Configuration, traces, and cache blobs</strong>
+                    </article>
+                    <span class="diagram-arrow reverse-arrow" aria-hidden="true"></span>
+                    <article class="diagram-node worker-node">
+                        <span data-i18n="diagramContainers">Docker or managed containers</span>
+                        <strong data-i18n="diagramWorkers">Private generator processors</strong>
+                    </article>
+                    <span class="diagram-arrow reverse-arrow" aria-hidden="true"></span>
+                    <article class="diagram-node ai-node">
+                        <span data-i18n="diagramScopes">chat, image, audio, moderation</span>
+                        <strong data-i18n="diagramAi">OpenAI inference scopes</strong>
+                    </article>
+                </div>
+                <div class="diagram-output">
+                    <span data-i18n="diagramOutput">Outputs</span>
+                    <strong data-i18n="diagramOutputDetail">Structured books, assessments, PDFs, audio, images, logs, and revision state</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="technical-grid" aria-label="Technical differentiators">
+            <article>
+                <h3 data-i18n="techCostTitle">Structured state in Blob storage</h3>
+                <p data-i18n="techCostCopy">Profiles, transactions, traces, cache files, generated books, and assessments are retained in Blob containers as structured artifacts, simplifying deployment and keeping state portable.</p>
+            </article>
+            <article>
+                <h3 data-i18n="techScaleTitle">Queue-aware workload scaling</h3>
+                <p data-i18n="techScaleCopy">Fast, moderated, and slow queues separate responsive interactions from longer generation work, so worker capacity can be added where latency appears.</p>
+            </article>
+            <article>
+                <h3 data-i18n="techTraceTitle">Traceable transaction lifecycle</h3>
+                <p data-i18n="techTraceCopy">Each asynchronous operation creates a transaction, records processor logs, stores results, and lets the portal follow state until the output is ready.</p>
+            </article>
+            <article>
+                <h3 data-i18n="techGradTitle">Adaptive revision with GRAD</h3>
+                <p data-i18n="techGradCopy">GRAD prioritizes questions using response history, then adjusts their priority after correct, partial, incorrect, or skipped answers.</p>
+            </article>
+            <article>
+                <h3 data-i18n="techAiTitle">Capability-scoped AI</h3>
+                <p data-i18n="techAiCopy">Dedicated inference scopes route text, long-form content, review, spelling, image, audio, and moderation tasks to the appropriate model policy and cost profile.</p>
+            </article>
+            <article>
+                <h3 data-i18n="techSecurityTitle">Public API, private workers</h3>
+                <p data-i18n="techSecurityCopy">The Web API handles authentication and message creation while generator instances process queues without direct public exposure.</p>
+            </article>
+        </section>
+
+        <section class="grad-section" id="grad" aria-labelledby="grad-title">
+            <div class="section-intro grad-intro">
+                <p class="eyebrow" data-i18n="gradEyebrow">Adaptive revision</p>
+                <h2 id="grad-title" data-i18n="gradTitle">Practice that responds to learning history.</h2>
+                <p data-i18n="gradCopy">GRAD uses each question’s response history to prioritize the knowledge that needs reinforcement. Correct, partial, incorrect, and skipped answers update priority for subsequent sessions.</p>
+            </div>
+            <div class="grad-grid" aria-label="GRAD explanation">
+                <article>
+                    <span>01</span>
+                    <h3 data-i18n="gradSelectTitle">Prioritize fragile knowledge</h3>
+                    <p data-i18n="gradSelectCopy">Each question retains a KPI history and a bucket value. Lower buckets are selected earlier, so weaker or recently missed questions return before already-mastered ones.</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3 data-i18n="gradAdaptTitle">Update priority after each answer</h3>
+                    <p data-i18n="gradAdaptCopy">Correct answers move questions to higher buckets and reduce repetition. Incorrect or skipped answers move them down. Partial answers can hold position until stronger evidence is available.</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3 data-i18n="gradSessionTitle">Build focused sessions</h3>
+                    <p data-i18n="gradSessionCopy">A revision session receives a limited question block, avoids items already answered or temporarily buffered, tracks progress, and reports recent success rates.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-intro" id="modules">
+            <p class="eyebrow" data-i18n="modulesEyebrow">Connected modules</p>
+            <h2 data-i18n="modulesTitle">One technical system across the learning loop.</h2>
+            <p data-i18n="modulesCopy">The portal connects generation, editing, reading, assessment, practice, and settings so teams can move from creation to revision without stitching tools together.</p>
+        </section>
+
+        <section class="detail-grid module-detail-grid" aria-label="OraklLearn module details">
+            <a class="detail-card" href="module-book-generator.html">
+                <img src="images/menu/book-generator.png" alt="">
+                <div>
+                    <p class="eyebrow" data-i18n="groupGenerator">Generator</p>
+                    <h2 data-i18n="moduleBookGenTitle">Generate a book</h2>
+                    <p data-i18n="moduleBookGenDetail">Creates a complete structured micro-book from a subject, keywords, language, skill level, perspective, constraints, and a chosen chapter structure.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="moduleBookGenExample">Create a beginner French book about safe home solar installation, with images, quizzes, audio, and external references enabled.</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="detail-card" href="module-book-deeper.html">
+                <img src="images/menu/book-deeper.png" alt="">
+                <div>
+                    <p class="eyebrow" data-i18n="groupGenerator">Generator</p>
+                    <h2 data-i18n="moduleDeepTitle">Go deeper</h2>
+                    <p data-i18n="moduleDeepDetail">Builds a deeper version of an existing book or selected fragment when a chapter, method, cause, or related topic deserves more detail.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="moduleDeepExample">Take a chapter about battery storage and generate a focused follow-up book about sizing, safety margins, and maintenance.</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="detail-card" href="module-exam-generator.html">
+                <img src="images/menu/exam-generator.png" alt="">
+                <div>
+                    <p class="eyebrow" data-i18n="groupGenerator">Generator</p>
+                    <h2 data-i18n="moduleExamGenTitle">Generate an exam</h2>
+                    <p data-i18n="moduleExamGenDetail">Creates exams from existing books with validated question schemas, scores, countdown settings, and multiple question formats.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="moduleExamGenExample">Generate a practice set across selected chapters, mixing choices, text answers, word boxes, flow ordering, and intruder detection.</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="detail-card" href="module-book-editor.html">
+                <img src="images/menu/book-editor.png" alt="">
+                <div>
+                    <p class="eyebrow" data-i18n="groupEditor">Editor</p>
+                    <h2 data-i18n="moduleEditorTitle">Edit a book</h2>
+                    <p data-i18n="moduleEditorDetail">Lets users revise book metadata, chapters, Markdown content, summaries, quizzes, external references, cover images, and chapter images.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="moduleEditorExample">Replace a chapter image, rewrite a confusing section, run spelling review, expand an explanation, and save the updated book version.</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="detail-card" href="module-exam-editor.html">
+                <img src="images/menu/exam-editor.png" alt="">
+                <div>
+                    <p class="eyebrow" data-i18n="groupEditor">Editor</p>
+                    <h2 data-i18n="moduleExamEditorTitle">Edit an exam</h2>
+                    <p data-i18n="moduleExamEditorDetail">Reviews generated questions and answers, flags weak items, mutes questions, adjusts explanations, and validates question data before study.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="moduleExamEditorExample">Flag ambiguous questions, correct an answer reference, mute a duplicate item, then keep the stronger version for the final exam.</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="detail-card" href="module-book-reader.html">
+                <img src="images/menu/book-reader.png" alt="">
+                <div>
+                    <p class="eyebrow" data-i18n="groupReading">Reading and study</p>
+                    <h2 data-i18n="moduleReadTitle">Read a book</h2>
+                    <p data-i18n="moduleReadDetail">Opens generated books in a focused reading experience with cover, table of contents, chapter navigation, acronyms, and reading controls.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="moduleReadExample">Open the solar installation book before a workshop, jump to the safety section, and review the chapter summary before practice.</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="detail-card" href="module-exam-practicing.html">
+                <img src="images/menu/exam-revision.png" alt="">
+                <div>
+                    <p class="eyebrow" data-i18n="groupReading">Reading and study</p>
+                    <h2 data-i18n="moduleRevisionTitle">Study for an exam</h2>
+                    <p data-i18n="moduleRevisionDetail">Runs revision sessions from exam collections, submits answers, tracks scores, and helps decide which chapters should be reviewed next.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="moduleRevisionExample">Start a focused practice session and use the results to revisit the chapters with the lowest score levels.</span>
+                    </div>
+                </div>
+            </a>
+
+            <a class="detail-card" href="module-settings.html">
+                <img src="images/menu/settings.png" alt="">
+                <div>
+                    <p class="eyebrow" data-i18n="groupSettings">Workspace area</p>
+                    <h2 data-i18n="moduleSettingsTitle">Settings</h2>
+                    <p data-i18n="moduleSettingsDetail">Keeps shared preferences for generation and study, including language, images, audio, content options, and defaults used by the portal.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="moduleSettingsExample">Set French as the working language, disable chapter audio for quick drafts, then enable media again before final generation.</span>
+                    </div>
+                </div>
+            </a>
+        </section>
+
+        <section class="closing-band">
+            <div>
+                <p class="eyebrow" data-i18n="closingEyebrow">Built for a learning loop that lasts</p>
+                <h2 data-i18n="closingTitle">Structure the knowledge. Validate the content. Improve what people learn next.</h2>
+            </div>
+            <div class="closing-actions">
+                    <a class="primary-action" href="../index.html" data-i18n="closingAction">Open the platform</a>
+                <a class="secondary-action" href="index.html#modules" data-i18n="closingModulesAction">Explore modules</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>OraklLearn</span>
+        <span data-i18n="footerText">Structured learning infrastructure.</span>
+    </footer>
+</body>
+</html>

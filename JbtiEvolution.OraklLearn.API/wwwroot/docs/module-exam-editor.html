@@ -1,0 +1,54 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="OraklLearn exam editor with version history, question-level comparison, restoration, validation, and AI-assisted review.">
+    <title>OraklLearn Exam Editor</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css?v=20260622-portal-button">
+    <script src="/docs/config.js" defer></script>
+    <script src="script.js?v=20260622-portal-button" defer></script>
+</head>
+<body data-page="moduleExamEditor">
+    <header class="site-header" aria-label="Primary navigation">
+        <a class="brand" href="../index.html" aria-label="OraklLearn portal"><img src="../images/orakllearn-logo.png" alt="OraklLearn"></a>
+        <nav class="nav-links" aria-label="Page sections"><a href="index.html#workflows" data-i18n="navWorkflows">Workflows</a><a href="index.html#modules" data-i18n="navModules">Modules</a><a href="admin.html" data-i18n="navAdmin">Admin</a><a href="index.html#platform" data-i18n="navPlatform">Platform</a></nav>
+        <div class="header-actions"><div class="language-switch" aria-label="Language"><button type="button" class="language-button is-active" data-language="en" aria-pressed="true">EN</button><button type="button" class="language-button" data-language="fr" aria-pressed="false">FR</button></div><a class="promo-portal-button" href="#" data-admin-portal-link data-i18n="navAdmin">Admin</a><a class="promo-portal-button" href="../index.html" data-i18n="navPortal">Portal</a></div>
+    </header>
+    <main>
+        <section class="module-page-hero"><div class="module-hero-layout"><div class="module-hero-copy">
+            <img class="module-hero-icon" src="images/menu/exam-editor.png" alt="">
+            <p class="eyebrow"><span class="lang-en">Editor module</span><span class="lang-fr">Module éditeur</span></p>
+            <h1><span class="lang-en">Edit, validate and improve generated questions.</span><span class="lang-fr">Éditer, valider et améliorer les questions générées.</span></h1>
+            <p><span class="lang-en">The editor lets users add, edit and remove questions, preview items and use AI assistance. Dynamic validation adapts to the selected format.</span><span class="lang-fr">L'éditeur permet d'ajouter, modifier et retirer des questions, de prévisualiser les items et d'utiliser l'assistance IA. La validation dynamique s'adapte à la forme choisie.</span></p>
+            <div class="module-hero-actions"><a class="primary-action" href="../exameditor.html" data-i18n="closingAction">Launch OraklLearn</a><a class="secondary-action" href="index.html#modules" data-i18n="closingModulesAction">Explore modules</a></div>
+        </div><figure class="module-hero-media"><img src="images/examples/exam-editor-ui.png" alt=""><figcaption><span class="lang-en">Exam editor rendered locally without a loaded exam.</span><span class="lang-fr">Éditeur d'examen rendu localement sans examen chargé.</span></figcaption></figure></div></section>
+
+        <section class="module-section"><div><p class="eyebrow"><span class="lang-en">Functions</span><span class="lang-fr">Fonctions</span></p><h2><span class="lang-en">Make questions reliable</span><span class="lang-fr">Rendre les questions fiables</span></h2></div>
+            <ul class="feature-list">
+                <li><strong><span class="lang-en">Create and edit items</span><span class="lang-fr">Créer et éditer les items</span></strong><span class="lang-en">Add, remove and adjust questions, answers, explanations, flags and scoring data.</span><span class="lang-fr">Ajouter, retirer et ajuster questions, réponses, explications, indicateurs et données de pointage.</span></li>
+                <li><strong><span class="lang-en">Preview the behavior</span><span class="lang-fr">Prévisualiser le comportement</span></strong><span class="lang-en">Use the previewer to inspect how each question will appear to learners.</span><span class="lang-fr">Utiliser le prévisualiseur pour inspecter l'affichage côté apprenant.</span></li>
+                <li><strong><span class="lang-en">Validate by type</span><span class="lang-fr">Valider selon le type</span></strong><span class="lang-en">Apply dynamic rules for each question kind so invalid structures are caught before study.</span><span class="lang-fr">Appliquer les règles dynamiques de chaque type afin de repérer les structures invalides avant l'étude.</span></li>
+                <li><strong><span class="lang-en">Retrieve exam versions</span><span class="lang-fr">Récupérer les versions d'examen</span></strong><span class="lang-en">Browse the immutable exam history and reopen any saved revision for inspection.</span><span class="lang-fr">Parcourir l'historique immuable de l'examen et rouvrir toute révision sauvegardée pour l'inspecter.</span></li>
+                <li><strong><span class="lang-en">Compare and restore</span><span class="lang-fr">Comparer et restaurer</span></strong><span class="lang-en">Compare questions, answers, explanations, scoring and references, then restore an earlier exam as a new version.</span><span class="lang-fr">Comparer questions, réponses, explications, pointage et références, puis restaurer un ancien examen comme nouvelle version.</span></li>
+            </ul>
+        </section>
+
+        <section class="module-section"><div><p class="eyebrow"><span class="lang-en">Example flow</span><span class="lang-fr">Exemple de flux</span></p><h2><span class="lang-en">From generated exam to trusted practice</span><span class="lang-fr">De l'examen généré à la pratique fiable</span></h2></div>
+            <ol class="flow-list">
+                <li><div><strong><span class="lang-en">Open an exam</span><span class="lang-fr">Ouvrir un examen</span></strong><span class="lang-en">Load an exam generated from a book.</span><span class="lang-fr">Charger un examen généré depuis un livre.</span></div></li>
+                <li><div><strong><span class="lang-en">Inspect items</span><span class="lang-fr">Inspecter les items</span></strong><span class="lang-en">Preview each question and check explanations, answers and scoring.</span><span class="lang-fr">Prévisualiser chaque question et vérifier explications, réponses et pointage.</span></div></li>
+                <li><div><strong><span class="lang-en">Use assisted review</span><span class="lang-fr">Utiliser la révision assistée</span></strong><span class="lang-en">Ask AI-assisted tools to review weak or ambiguous questions.</span><span class="lang-fr">Demander aux outils IA de revoir les questions faibles ou ambiguës.</span></div></li>
+                <li><div><strong><span class="lang-en">Save the stronger exam</span><span class="lang-fr">Sauvegarder l'examen renforcé</span></strong><span class="lang-en">Keep the validated version for revision projects.</span><span class="lang-fr">Conserver la version validée pour les projets de révision.</span></div></li>
+                <li><div><strong><span class="lang-en">Compare saved revisions</span><span class="lang-fr">Comparer les révisions sauvegardées</span></strong><span class="lang-en">Retrieve saved exam versions and review the exact item-level differences before choosing which revision to restore.</span><span class="lang-fr">Récupérer des versions sauvegardées de l'examen et revoir les différences précises entre les items avant de choisir une révision à restaurer.</span></div></li>
+            </ol>
+        </section>
+
+        <section class="module-gallery"><p class="eyebrow"><span class="lang-en">Example images</span><span class="lang-fr">Images d'exemple</span></p><h2><span class="lang-en">Editor and question formats</span><span class="lang-fr">Éditeur et formats de questions</span></h2>
+            <div class="example-gallery-grid"><figure class="example-image-card"><img src="images/examples/exam-editor-ui.png" alt=""><figcaption><span class="lang-en">Exam editor workspace.</span><span class="lang-fr">Espace de l'éditeur d'examen.</span></figcaption></figure><figure class="example-image-card"><img src="images/examples/choices-icon-fr.png" alt=""><figcaption><span class="lang-en">Choice question format.</span><span class="lang-fr">Format de question à choix.</span></figcaption></figure><figure class="example-image-card"><img src="images/examples/flow-icon-fr.png" alt=""><figcaption><span class="lang-en">Flow ordering question format.</span><span class="lang-fr">Format d'ordre de flux.</span></figcaption></figure></div>
+        </section>
+
+        <section class="module-next-grid" aria-label="Related modules"><a class="module-next-card" href="module-exam-generator.html"><strong><span class="lang-en">Generate the source exam</span><span class="lang-fr">Générer l'examen source</span></strong><span><span class="lang-en">Create the first version from a book.</span><span class="lang-fr">Créer la première version depuis un livre.</span></span></a><a class="module-next-card" href="module-exam-practicing.html"><strong><span class="lang-en">Practice the validated exam</span><span class="lang-fr">Pratiquer l'examen validé</span></strong><span><span class="lang-en">Use it in adaptive revision sessions.</span><span class="lang-fr">L'utiliser dans des sessions de révision adaptatives.</span></span></a></section>
+    </main>
+</body>
+</html>

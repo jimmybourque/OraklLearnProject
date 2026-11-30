@@ -1,0 +1,308 @@
+﻿.error-input-message {
+    display: none;
+    color: white;
+    font-size: 12px;
+    border-radius: 5px;
+    padding-left: 3px;
+    background-color: #c46c00;
+    padding-bottom: 1px;
+    padding-top: 1px;
+}
+
+.remaining-chars {
+    font-size: 11px;
+    color: black;
+    background-color: white;
+    margin-top: -4px;
+}
+
+
+
+.selectable:hover {
+    opacity: 0.7;
+}
+
+
+.structure-textarea-container {
+    width: 100%;
+    height: 80px;
+    display: none;
+    margin-right: 3px;
+    background-color: white;
+    z-index: 1000;
+}
+
+.structure-textarea-edit {
+    width: 100%;
+    height: 70px;
+    min-height: 50px;
+    font-weight: normal;
+    font-size: 16px;
+    padding-right: 32px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-right: 3px;
+    outline: none;
+    box-sizing: border-box;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    resize: vertical;
+    border: 0.5px solid black;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: white;
+}
+
+.input-hover-container {
+    position: relative;
+    display: inline-block;
+}
+
+.hover-text {
+    display: none;
+    position: absolute;
+    top: 100%; /* Places it directly below the hover div */
+    left: 0;
+    width: 63vw;
+    max-width: 355px;
+    margin-top: 5px;
+    background-color: white;
+    color: black;
+    text-align: left;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    font-weight: normal;
+    font-size: 13px;
+}
+
+.input-hover-container:hover .hover-text {
+    display: flow-root;
+    z-index: 10000;
+}
+
+input[id*="struct-editor-section-input"], input[id*="struct-editor-chapter-input"], input[id*="relatedContent-editor-content-input"] {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #004085;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    font-size: 16px;
+    background-color: white;
+    color: black;
+    font-weight: normal;
+    box-sizing: border-box;
+    height: 30px;
+}
+
+button[id="struct-editor-addsection-btn"] {
+    background-color: #e6f7ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0px 0px 0px 0px;
+}
+
+    button[id="struct-editor-addsection-btn"]:disabled {
+        background-color: #e6f7ff;
+        cursor: default;
+        opacity: 0.3;
+    }
+
+    button[id="struct-editor-addsection-btn"] img {
+        width: 20px;
+        height: 20px;
+    }
+
+ul.book-structure {
+    list-style-type: none;
+    margin-block-start: 1em;
+    padding-inline-start: 20px;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    margin: 0px;
+    padding: 0px;
+    max-width: 450px;
+}
+
+li.book-structure {
+    background-color: #fdffff; /* #f4f4f4; /* Light background for visibility */
+    padding: 1px;
+    padding-left: 8px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    word-wrap: break-word; /* Ensure long words break */
+    display: flex;
+    flex-direction: column; /* Stack elements in a column */
+}
+
+.title {
+    font-weight: bold;
+}
+
+button[scope="struct-editor-treeview"] span {
+    color: black;
+    position: relative;
+    top: -5px;
+}
+
+button[scope="struct-editor-treeview"] {
+    border: none;
+    cursor: pointer;
+    border-radius: 0px;
+    box-shadow: 0px 0px 0px 0px;
+    height: 30px;
+    width: 20px;
+    position: relative;
+}
+
+.struct-editor-button-label:hover:disabled {
+    background-color: #e6f7ff;
+    cursor: default;
+    opacity: 0.3;
+}
+
+.struct-editor-button-label div {
+    display: flex;
+    vertical-align: middle;
+    align-items: center;
+    height: 30px;
+}
+
+.struct-editor-button-label:hover {
+    background-color: transparent;
+    opacity: 0.7;
+}
+
+.struct-editor-button-label:disabled {
+    background-color: transparent;
+    cursor: default;
+    opacity: 0.3;
+}
+
+.struct-editor-button-label {
+    background-color: transparent;
+    color: black;
+    display: flex;
+    align-items: center;
+}
+
+button[scope="struct-editor-treeview"].editstate img {
+    width: 20px;
+    height: 20px;
+}
+
+button[scope="struct-editor-treeview"].readstate img {
+    width: 20px;
+    height: 20px;
+    position: relative;
+    left: 0px;
+    top: -5px;
+}
+
+button[scope="struct-editor-treeview"] div {
+    position: relative;
+    left: 3px;
+    top: 5px;
+}
+
+.struct-editor-icon-section {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+.struct-editor-icon-chapter {
+    width: 8px;
+    height: 8px;
+    margin-right: 10px;
+}
+
+.struct-editor-span-section-title {
+    display: inline-block;
+    min-width: 30px;
+    font-weight: bold;
+}
+
+.struct-editor-span-chapter-title {
+    display: inline-block;
+    min-width: 30px;
+    font-weight: normal;
+}
+
+.struct-editor-input-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Assure que le bouton est toujours collé à droite */
+    width: 100%;
+    position: relative;
+}
+
+    .struct-editor-input-wrapper > div {
+        flex-grow: 1; /* Permet au texte de prendre l'espace disponible */
+        min-width: 0; /* Empêche les problèmes de débordement */
+        overflow-wrap: break-word; /* Permet au texte de se casser */
+        white-space: normal; /* Assure que le texte peut passer à la ligne */
+    }
+
+    .struct-editor-input-wrapper > button {
+        padding-right: 20px;
+    }
+
+.struct-editor-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4);
+    position: absolute;
+    top: 110px;
+    left: 400px;
+    width: 1150px;
+    height: 690px;
+}
+
+.struct-editor-after-list {
+    border-color: silver;
+    border-width: 0.5px;
+    background-color: #e6f7ff;
+    border-style: solid;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4);
+    overflow: auto;
+    max-height: 400px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    left: 100px;
+    width: 900px;
+}
+
+    .struct-editor-after-list button {
+        z-index: 100; /* Assurez-vous que le bouton est au-dessus des autres éléments */
+    }
+
+.burger-button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border-radius: 5px;
+    background-color: transparent;
+    background-image: url('../images/icons8/id-LALXQcDwgx8U-size-24-color-004085-9a740b03.png');
+    background-size: cover;
+}
+
+    .burger-button:hover {
+        background-image: url('../images/icons8/id-LALXQcDwgx8U-size-24-color-4C79A9-43f8faa3.png');
+    }

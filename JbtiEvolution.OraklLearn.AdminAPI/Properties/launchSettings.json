@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "JbtiEvolution.OraklLearn.AdminAPI": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "index.html",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:32443;http://localhost:32001"
+    }
+  }
+}

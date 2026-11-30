@@ -1,0 +1,44 @@
+﻿body {
+    background-color: #eff;
+}
+
+.swagger-ui .topbar-wrapper::before {
+    content: "";
+    background: url('/images/logo-jbti.png') no-repeat;
+    background-size: contain;
+    height: 50px;
+    width: 150px;
+    display: block;
+}
+
+a[rel="noopener noreferrer"] {
+    display: none;
+}
+
+.swagger-ui .topbar {
+    background-color: #0056b3;
+}
+
+.information-container {
+    display: block;
+}
+
+.swagger-ui .opblock-tag[data-tag="transaction"] {
+    background: #fbfbfb !important;
+    border-radius: 5px;
+}
+
+.swagger-ui .opblock-tag[data-tag="state"] {
+    background: #fbfbfb !important;
+    border-radius: 5px;
+}
+
+.swagger-ui .opblock-tag[data-tag="review"] {
+    background: #fbfbfb !important;
+    border-radius: 5px;
+}
+
+.swagger-ui .opblock-tag[data-tag="semantic"] {
+    background: #fbfbfb !important;
+    border-radius: 5px;
+}

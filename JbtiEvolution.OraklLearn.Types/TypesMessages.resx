@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ChapterCountMaxPolicy" xml:space="preserve">
+    <value>La valeur de {0} ne peut pas être supérieure à {1}.</value>
+  </data>
+  <data name="ChapterCountMinPolicy" xml:space="preserve">
+    <value>La valeur de {0} ne peut pas être inférieure à {1}.</value>
+  </data>
+  <data name="EnumValueNotSupported" xml:space="preserve">
+    <value>{0}.{1} n'est pas pris en charge</value>
+  </data>
+  <data name="FormatSubjectAndKeywords" xml:space="preserve">
+    <value>{0} avec les informations telles que {1}</value>
+  </data>
+  <data name="Model_AtLeastTwoQuestionKinds" xml:space="preserve">
+    <value>Au moins 2 types de questions doivent être activées</value>
+  </data>
+  <data name="Model_BadValueFragment" xml:space="preserve">
+    <value>Mauvaise valeur de référence d'un fragment de livre</value>
+  </data>
+  <data name="Model_ChaptersMandatoryViolation" xml:space="preserve">
+    <value>Une section doit contenir au minimum 1 chapitre</value>
+  </data>
+  <data name="Model_ChapterTitleLengthViolation" xml:space="preserve">
+    <value>La longueur du titre d'un chapitre doit être entre {0} et {1} caractères</value>
+  </data>
+  <data name="Model_InvalidChapterCountRange" xml:space="preserve">
+    <value>Le nombre de chapitres souhaités doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidChoicesWeighting" xml:space="preserve">
+    <value>La pondération d'une question à choix de réponses doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidCountdownCount" xml:space="preserve">
+    <value>Les durée d'examen permises sont {0}</value>
+  </data>
+  <data name="Model_InvalidCountdownOptionCount" xml:space="preserve">
+    <value>Les options permises de la durée de l'examen sont {0}</value>
+  </data>
+  <data name="Model_InvalidFindErrorWeighting" xml:space="preserve">
+    <value>La pondération d'une question à trouver l'erreur doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidFlowWeighting" xml:space="preserve">
+    <value>La pondération d'une question d'un processus doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidLineLinkWeighting" xml:space="preserve">
+    <value>La pondération de mots liés doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidMatrixCategoryWeighting" xml:space="preserve">
+    <value>La pondération de la matrice par catégorie doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidQuestionCount" xml:space="preserve">
+    <value>Les nombres de questions permis sont {0}</value>
+  </data>
+  <data name="Model_InvalidScrambledWeighting" xml:space="preserve">
+    <value>La pondération d’une question à lettres mélangées doit être comprise entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidSelectWeighting" xml:space="preserve">
+    <value>La pondération d'une question à choix unique de réponse doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidTextWeighting" xml:space="preserve">
+    <value>La pondération d'une question à réponse écrite doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidVerbosity" xml:space="preserve">
+    <value>La verbosité doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidWordBoxWeighting" xml:space="preserve">
+    <value>La pondération d'une question à boite de mots doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_InvalidYesNoWeighting" xml:space="preserve">
+    <value>La pondération d'une question oui|non doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_KeyworkdsLengthViolation" xml:space="preserve">
+    <value>La longueur du texte des mots clés du livre doit être entre {0} et {1} caractères</value>
+  </data>
+  <data name="Model_MissingBid" xml:space="preserve">
+    <value>Valeur BID manquante </value>
+  </data>
+  <data name="Model_SectionTitleLengthViolation" xml:space="preserve">
+    <value>La longueur du titre d'une section doit être entre {0} et {1} caractères</value>
+  </data>
+  <data name="Model_SubjectLengthViolation" xml:space="preserve">
+    <value>La longueur du texte du sujet du livre doit être entre {0} et {1} caractères</value>
+  </data>
+  <data name="Model_UnsupportedLanguageCode" xml:space="preserve">
+    <value>Le code de langue est non reconnu</value>
+  </data>
+  <data name="Model_UnsupportedPerspective" xml:space="preserve">
+    <value>Perspective '{0}' non supportée</value>
+  </data>
+  <data name="Model_UnsupportedSkill" xml:space="preserve">
+    <value>Niveau de connaissance non supporté</value>
+  </data>
+  <data name="Model_UnsupportedVoiceType" xml:space="preserve">
+    <value>Le type de voix est invalide</value>
+  </data>
+  <data name="PromptFormatSubjectAndKeywords" xml:space="preserve">
+    <value>{0} avec des informations telles que {1}</value>
+  </data>
+  <data name="PropMaxPolicy" xml:space="preserve">
+    <value>La valeur de {0} ne peut être &gt; {1}</value>
+  </data>
+  <data name="PropMinPolicy" xml:space="preserve">
+    <value>La valeur de {0} ne peut être &lt; {1}</value>
+  </data>
+  <data name="UnsupportedLevelValue" xml:space="preserve">
+    <value>Niveau de détail '{0}' du livre non supporté</value>
+  </data>
+  <data name="UnsupportedVoiceValue" xml:space="preserve">
+    <value>Voix '{0}' du livre audio non supportée</value>
+  </data>
+  <data name="Model_InvalidIntruderWeighting" xml:space="preserve">
+    <value>La pondération des mots intrus doit être entre {0} et {1}</value>
+  </data>
+  <data name="Model_BookChapterCountPolicy" xml:space="preserve">
+    <value>La section [S={0}] doit contenir entre {1} et {2} chapitres.</value>
+  </data>
+  <data name="Model_BookChapterTitlePolicy" xml:space="preserve">
+    <value>Le titre du chapitre [S={0},C={1}] doit contenir entre {2} et {3} caractères.</value>
+  </data>
+  <data name="Model_BookIntroConclusionPolicy" xml:space="preserve">
+    <value>Les premières et dernières sections sont réservées à l'introduction et à la conclusion, car elles ne doivent contenir qu'un seul chapitre.</value>
+  </data>
+  <data name="Model_BookSectionTitleLength" xml:space="preserve">
+    <value>Le titre de la section [S={0}] doit contenir entre {1} et {2} caractères.</value>
+  </data>
+  <data name="Model_BookSectionCountPolicy" xml:space="preserve">
+    <value>Un livre doit inclure au moins une section d'introduction, entre {0} et {1} section(s) de contenu, et une section de conclusion.</value>
+  </data>
+  <data name="Model_BookTitleLengthPolicy" xml:space="preserve">
+    <value>Le titre du livre doit contenir entre {0} et {1} caractères.</value>
+  </data>
+  <data name="Model_BookSummaryLengthPolicy" xml:space="preserve">
+    <value>Le résumé doit contenir entre {0} et {1} caractères.</value>
+  </data>
+  <data name="Model_BookTagCountPolicy" xml:space="preserve">
+    <value>Le nombre de tags doit être compris entre {0} et {1}.</value>
+  </data>
+  <data name="Model_BookTagLengthPolicy" xml:space="preserve">
+    <value>Un mot étiquette doit contenir entre {0} et {1} caractères.</value>
+  </data>
+  <data name="Model_BookChapterContentPolicy" xml:space="preserve">
+    <value>Le contenu du chapitre [S={0}, C={1}] doit contenir entre {2} et {3} caractères.</value>
+  </data>
+  <data name="Model_BookRelatedContentLengthPolicy" xml:space="preserve">
+    <value>Le texte du synopsis [S={0}, C={1}] doit contenir entre {2} et {3} caractères.</value>
+  </data>
+  <data name="Model_BookRelatedContentCountPolicy" xml:space="preserve">
+    <value>Le chapitre [S={0}, C={1}] doit contenir entre {2} et {3} éléments de synopsis.</value>
+  </data>
+  <data name="Model_MissingBookStructure" xml:space="preserve">
+    <value>La structure des sections et des chapitres est manquante</value>
+  </data>
+  <data name="Model_EnumValueNotSupported" xml:space="preserve">
+    <value>Unsupported values are not permitted for the {0} property.</value>
+  </data>
+  <data name="ContentWriterChapterCountViolation" xml:space="preserve">
+    <value>La structure du livre doit comprendre entre {0} et {1} titres de chapitres.</value>
+  </data>
+  <data name="ContentWriterChapterNonChapterCountViolation" xml:space="preserve">
+    <value>La structure du livre doit comprendre entre {0} et {1} chapitres, chacun contenant au moins {2} caractères de contenu.</value>
+  </data>
+  <data name="ContentWriterMissingProperty" xml:space="preserve">
+    <value>Propriété obligatoire manquante</value>
+  </data>
+  <data name="Model_ContentWriterMissingOption" xml:space="preserve">
+    <value>Au moins {0} doivent être activés.</value>
+  </data>
+  <data name="Model_ContentWriterInvalidScope" xml:space="preserve">
+    <value>Portée invalide '{0}'.</value>
+  </data>
+  <data name="ContentWriterNotAllowedChapterIndexes" xml:space="preserve">
+    <value>Aucune valeur ne peut être attribuée à SectionIndex et ChapterIndex pour la portée {0}.</value>
+  </data>
+  <data name="ContentWriterInvalidChapterIndex" xml:space="preserve">
+    <value>Les références pour SectionIndex et ChapterIndex sont invalides.</value>
+  </data>
+  <data name="ModelSectionChapterIndexesRequired" xml:space="preserve">
+    <value>L’indice de la section et celui du chapitre sont requis.</value>
+  </data>
+  <data name="ContentWriterMissingWriteContentOrText" xml:space="preserve">
+    <value>Lorsque l’option WriterExternalReferences est activée, l’option WriterContent doit également être activée ou le contenu du chapitre doit contenir au moins {0} caractères.</value>
+  </data>
+</root>

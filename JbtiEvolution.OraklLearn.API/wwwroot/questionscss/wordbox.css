@@ -1,0 +1,23 @@
+.missing-word-answer {
+	display: inline-block;
+	margin: 5px;
+	padding: 5px 10px;
+	background-color: #f0f0f0;
+	border: 1px solid #ccc;
+	cursor: pointer;
+	border-radius: 5px;
+	min-width: 35px;
+	text-align: center;
+}
+
+.missing-word-blank {
+	display: inline-block;
+	margin: 5px;
+	padding: 5px 10px;
+	background-color: #f0f0f0;
+	border: 1px solid #ccc;
+	cursor: pointer;
+	border-radius: 5px;
+	min-width: 30px;
+	text-align: center; 
+}

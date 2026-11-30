@@ -1,0 +1,7 @@
+AppMetrics
+| where TimeGenerated >= ago(1d)
+| where Name == "orakllearn.processor.execution_errors"
+| extend processorType = tostring(Properties["processor.type"])
+| extend processorType = iff(isempty(processorType) or processorType =~ "unknown", "Unknown", processorType)
+| summarize errors = sum(Sum) by processorType
+| order by errors desc

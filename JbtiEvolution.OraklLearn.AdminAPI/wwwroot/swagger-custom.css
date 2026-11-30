@@ -1,0 +1,15 @@
+body {
+    background-color: #eff;
+}
+
+.swagger-ui .topbar {
+    background-color: #0056b3;
+}
+
+a[rel="noopener noreferrer"] {
+    display: none;
+}
+
+.information-container {
+    display: block;
+}

@@ -1,0 +1,192 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Detailed OraklLearn infrastructure overview: authenticated requests, asynchronous queues, private workers, structured Blob storage, and adaptive revision.">
+    <title>OraklLearn Infrastructure</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css?v=20260622-portal-button">
+    <script src="/docs/config.js" defer></script>
+    <script src="script.js?v=20260622-portal-button" defer></script>
+</head>
+<body data-page="infrastructure">
+    <header class="site-header" aria-label="Primary navigation">
+        <a class="brand" href="../index.html" aria-label="OraklLearn portal">
+            <img src="../images/orakllearn-logo.png" alt="OraklLearn">
+        </a>
+        <nav class="nav-links" aria-label="Page sections">
+            <a href="index.html#workflows" data-i18n="navWorkflows">Workflows</a>
+            <a href="index.html#modules" data-i18n="navModules">Modules</a>
+            <a href="admin.html" data-i18n="navAdmin">Admin</a>
+            <a href="index.html#platform" data-i18n="navPlatform">Platform</a>
+            <a href="infrastructure.html" data-i18n="navInfrastructure">Infrastructure</a>
+        </nav>
+        <div class="header-actions">
+            <div class="language-switch" aria-label="Language">
+                <button type="button" class="language-button is-active" data-language="en" aria-pressed="true">EN</button>
+                <button type="button" class="language-button" data-language="fr" aria-pressed="false">FR</button>
+            </div>
+            <a class="promo-portal-button" href="#" data-admin-portal-link data-i18n="navAdmin">Admin</a>
+            <a class="promo-portal-button" href="../index.html" data-i18n="navPortal">Portal</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="subpage-hero">
+            <p class="eyebrow"><span class="lang-en">Technical foundations</span><span class="lang-fr">Fondations techniques</span></p>
+            <h1><span class="lang-en">A queue-first architecture for turning information into learning.</span><span class="lang-fr">Une architecture orientée files qui transforme l’information en apprentissage.</span></h1>
+            <p><span class="lang-en">OraklLearn keeps the learner experience responsive while authenticated requests become validated, traceable books, assessments, media, and revision state. Public APIs coordinate transactions; private workers execute long-running generation.</span><span class="lang-fr">OraklLearn maintient une expérience d’apprentissage réactive pendant que les demandes authentifiées deviennent des livres, évaluations, médias et états de révision validés et traçables. Les API publiques orchestrent les transactions; des workers privés exécutent les générations longues.</span></p>
+            <div class="hero-actions">
+                <a class="primary-action" href="index.html#architecture"><span class="lang-en">Back to architecture summary</span><span class="lang-fr">Retour au résumé d'architecture</span></a>
+            </div>
+        </section>
+
+        <section class="infra-map" aria-label="Detailed infrastructure map">
+            <div class="infra-diagram">
+                <div class="infra-row">
+                    <article class="infra-node infra-public">
+                        <span><span class="lang-en">Experience</span><span class="lang-fr">Expérience</span></span>
+                        <strong><span class="lang-en">Portal and admin UI</span><span class="lang-fr">Portail et interface admin</span></strong>
+                        <p><span class="lang-en">Static browser modules for generation, editing, reading, practicing, settings and administration.</span><span class="lang-fr">Modules Web statiques pour génération, édition, lecture, pratique, paramètres et administration.</span></p>
+                    </article>
+                    <article class="infra-node infra-api">
+                        <span><span class="lang-en">Identity</span><span class="lang-fr">Identité</span></span>
+                        <strong><span class="lang-en">OpenID Connect</span><span class="lang-fr">OpenID Connect</span></strong>
+                        <p><span class="lang-en">The public API and admin portal protect calls before user profile, credit or content operations run.</span><span class="lang-fr">L'API publique et le portail admin protègent les appels avant les opérations de profil, crédits ou contenu.</span></p>
+                    </article>
+                    <article class="infra-node infra-api">
+                    <span><span class="lang-en">Public entry point</span><span class="lang-fr">Point d'entrée public</span></span>
+                        <strong><span class="lang-en">Web API and admin API</span><span class="lang-fr">API Web et API admin</span></strong>
+                        <p><span class="lang-en">Controllers validate input, apply policies, create transactions, expose collections and poll state.</span><span class="lang-fr">Les contrôleurs valident les entrées, appliquent les politiques, créent les transactions, exposent les collections et suivent l'état.</span></p>
+                    </article>
+                    <article class="infra-node infra-bus">
+                        <span><span class="lang-en">Work routing</span><span class="lang-fr">Routage du travail</span></span>
+                        <strong><span class="lang-en">Azure Service Bus queues</span><span class="lang-fr">Files Azure Service Bus</span></strong>
+                        <p><span class="lang-en">Messages use transaction schemas and are routed to fast, moderated or slow queues depending on workload profile.</span><span class="lang-fr">Les messages utilisent des schémas de transaction et sont routés vers les files rapide, modérée ou lente selon le profil de charge.</span></p>
+                    </article>
+                </div>
+                <div class="infra-row">
+                    <article class="infra-node infra-storage">
+                        <span><span class="lang-en">Durable state</span><span class="lang-fr">État durable</span></span>
+                        <strong><span class="lang-en">Blob containers</span><span class="lang-fr">Conteneurs Blob</span></strong>
+                        <p><span class="lang-en">Content, configuration, long-term traces, short-term working files, editor caches and revision projects are persisted as structured files.</span><span class="lang-fr">Contenu, configuration, traces long terme, fichiers de travail, caches éditeurs et projets de révision sont conservés comme fichiers structurés.</span></p>
+                    </article>
+                    <article class="infra-node infra-worker">
+                        <span><span class="lang-en">Private processing</span><span class="lang-fr">Traitement privé</span></span>
+                        <strong><span class="lang-en">Generator host</span><span class="lang-fr">Hôte générateur</span></strong>
+                        <p><span class="lang-en">A scheduler listens to the active queue, renews message locks, chooses a processor by schema and completes or dead-letters the message.</span><span class="lang-fr">Un ordonnanceur écoute la file active, renouvelle les verrous, choisit un processeur par schéma et complète ou rejette le message.</span></p>
+                    </article>
+                    <article class="infra-node infra-worker">
+                        <span><span class="lang-en">Processors</span><span class="lang-fr">Processeurs</span></span>
+                        <strong><span class="lang-en">Book, exam and editor tasks</span><span class="lang-fr">Tâches livre, examen et éditeur</span></strong>
+                        <p><span class="lang-en">Specialized processors generate structure, content, images, audio, exams, spelling reviews, text expansion and KPI analysis.</span><span class="lang-fr">Des processeurs spécialisés génèrent structure, contenu, images, audio, examens, corrections, expansion de texte et analyses KPI.</span></p>
+                    </article>
+                    <article class="infra-node infra-ai">
+                        <span><span class="lang-en">Inference</span><span class="lang-fr">Inférence</span></span>
+                        <strong><span class="lang-en">Scoped AI endpoints</span><span class="lang-fr">Endpoints IA par scope</span></strong>
+                        <p><span class="lang-en">Separate scopes route chat, long content, text review, spelling, moderation, image and audio work to appropriate model policies.</span><span class="lang-fr">Des scopes distincts dirigent chat, contenu long, révision, orthographe, modération, image et audio vers les politiques de modèles appropriées.</span></p>
+                    </article>
+                </div>
+                <div class="infra-output">
+                    <span><span class="lang-en">Outputs</span><span class="lang-fr">Sorties</span></span>
+                    <strong><span class="lang-en">Books, exams, PDFs, media, logs and revision state</span><span class="lang-fr">Livres, examens, PDF, médias, journaux et états de révision</span></strong>
+                    <p><span class="lang-en">Structured content and linked learning data support browser readers, editors, generated assets, admin inspection, and adaptive revision sessions.</span><span class="lang-fr">Les contenus structurés et les données pédagogiques liées soutiennent les lecteurs Web, les éditeurs, les actifs générés, l’inspection admin et les sessions de révision adaptatives.</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="infra-layers" aria-label="Infrastructure layers">
+            <article class="infra-layer">
+                <h2><span class="lang-en">Public layer</span><span class="lang-fr">Couche publique</span></h2>
+                <ul>
+                    <li><span class="lang-en">SPA-style portal modules serve the learning workflow.</span><span class="lang-fr">Les modules du portail Web servent le parcours d'apprentissage.</span></li>
+                    <li><span class="lang-en">The API authenticates requests, checks profiles and exposes collections.</span><span class="lang-fr">L'API authentifie les requêtes, vérifie les profils et expose les collections.</span></li>
+                    <li><span class="lang-en">The admin portal manages profiles, credits, costing, books, exams and events.</span><span class="lang-fr">Le portail admin gère profils, crédits, tarification, livres, examens et événements.</span></li>
+                </ul>
+            </article>
+            <article class="infra-layer">
+                <h2><span class="lang-en">Asynchronous layer</span><span class="lang-fr">Couche asynchrone</span></h2>
+                <ul>
+                    <li><span class="lang-en">Transactions are serialized and stored before a message is queued.</span><span class="lang-fr">Les transactions sont sérialisées et stockées avant la mise en file.</span></li>
+                    <li><span class="lang-en">Messages carry a schema so the worker can select the correct processor.</span><span class="lang-fr">Les messages portent un schéma pour sélectionner le bon processeur.</span></li>
+                    <li><span class="lang-en">Queue separation keeps quick interactions apart from long generation jobs.</span><span class="lang-fr">La séparation des files distingue les interactions rapides des longues générations.</span></li>
+                </ul>
+            </article>
+            <article class="infra-layer">
+                <h2><span class="lang-en">Worker layer</span><span class="lang-fr">Couche workers</span></h2>
+                <ul>
+                    <li><span class="lang-en">Generator hosts listen privately to configured queues.</span><span class="lang-fr">Les hôtes générateurs écoutent en privé les files configurées.</span></li>
+                    <li><span class="lang-en">Processors write trace state while work is running.</span><span class="lang-fr">Les processeurs écrivent l'état de trace pendant l'exécution.</span></li>
+                    <li><span class="lang-en">Resource monitoring and retry tolerance help diagnose long tasks.</span><span class="lang-fr">Le suivi des ressources et la tolérance aux reprises aident à diagnostiquer les longues tâches.</span></li>
+                </ul>
+            </article>
+            <article class="infra-layer">
+                <h2><span class="lang-en">Storage layer</span><span class="lang-fr">Couche stockage</span></h2>
+                <ul>
+                    <li><span class="lang-en">Blob storage replaces a traditional relational database for most durable state.</span><span class="lang-fr">Blob storage remplace une base relationnelle traditionnelle pour la majorité de l'état durable.</span></li>
+                    <li><span class="lang-en">Separate containers isolate content, configuration, tracing, working files and caches.</span><span class="lang-fr">Des conteneurs distincts isolent contenu, configuration, traces, fichiers de travail et caches.</span></li>
+                    <li><span class="lang-en">Generated books and exams stay portable as structured JSON and media assets.</span><span class="lang-fr">Les livres et examens restent portables comme JSON structuré et actifs média.</span></li>
+                </ul>
+            </article>
+            <article class="infra-layer">
+                <h2><span class="lang-en">AI layer</span><span class="lang-fr">Couche IA</span></h2>
+                <ul>
+                    <li><span class="lang-en">Model policies constrain titles, summaries, chapters, sections, quizzes and references.</span><span class="lang-fr">Les politiques contraignent titres, résumés, chapitres, sections, quiz et références.</span></li>
+                    <li><span class="lang-en">Dedicated inference scopes separate content writing from review, spelling, media and moderation.</span><span class="lang-fr">Les scopes séparent rédaction, révision, orthographe, médias et modération.</span></li>
+                    <li><span class="lang-en">Credits and costing make expensive generation visible before work starts.</span><span class="lang-fr">Les crédits et la tarification rendent le coût visible avant le démarrage.</span></li>
+                </ul>
+            </article>
+            <article class="infra-layer">
+                <h2><span class="lang-en">Revision layer</span><span class="lang-fr">Couche révision</span></h2>
+                <ul>
+                    <li><span class="lang-en">Revision projects persist exams, sessions and question KPI history.</span><span class="lang-fr">Les projets conservent examens, sessions et historique KPI des questions.</span></li>
+                    <li><span class="lang-en">GRAD selects lower-bucket questions first and adjusts buckets after each score.</span><span class="lang-fr">GRAD choisit d'abord les questions à bucket bas et ajuste les buckets après chaque score.</span></li>
+                    <li><span class="lang-en">Practice reports identify which book sections deserve rereading.</span><span class="lang-fr">Les rapports indiquent quelles sections du livre méritent une relecture.</span></li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="infra-flow" aria-label="Transaction processing flow">
+            <h2><span class="lang-en">Transaction processing flow</span><span class="lang-fr">Flux de traitement d'une transaction</span></h2>
+            <ol>
+                <li><div><strong><span class="lang-en">The user starts an operation</span><span class="lang-fr">L'utilisateur démarre une opération</span></strong><span class="lang-en">A book, exam, editor or revision action is requested through the portal after authentication.</span><span class="lang-fr">Une action de livre, examen, éditeur ou révision est demandée dans le portail après authentification.</span></div></li>
+                <li><div><strong><span class="lang-en">The API applies the relevant rules</span><span class="lang-fr">L’API applique les règles pertinentes</span></strong><span class="lang-en">Depending on the operation, controllers apply model policies, profile rules, content constraints, and credit or cost checks.</span><span class="lang-fr">Selon l’opération, les contrôleurs appliquent les politiques de modèle, les règles de profil, les contraintes de contenu et les vérifications de crédits ou de coût.</span></div></li>
+                <li><div><strong><span class="lang-en">A transaction is persisted</span><span class="lang-fr">Une transaction est conservée</span></strong><span class="lang-en">The platform stores the transaction state and its signature so workers can validate it later.</span><span class="lang-fr">La plateforme stocke l'état de transaction et sa signature pour validation par les workers.</span></div></li>
+                <li><div><strong><span class="lang-en">A queue message is sent</span><span class="lang-fr">Un message est envoyé en file</span></strong><span class="lang-en">The message includes the transaction schema as content type, which becomes the processor selection key.</span><span class="lang-fr">Le message inclut le schéma de transaction comme type de contenu, utilisé comme clé de sélection du processeur.</span></div></li>
+                <li><div><strong><span class="lang-en">A private worker receives it</span><span class="lang-fr">Un worker privé le reçoit</span></strong><span class="lang-en">The scheduler listens to the active queue, renews the lock during long work, and prevents the public API from doing the heavy processing.</span><span class="lang-fr">L'ordonnanceur écoute la file active, renouvelle le verrou pendant le long traitement et évite que l'API publique fasse le travail lourd.</span></div></li>
+                <li><div><strong><span class="lang-en">The processor runs and traces progress</span><span class="lang-fr">Le processeur s'exécute et trace le progrès</span></strong><span class="lang-en">The selected processor writes logs, resource snapshots and updated transaction state while generating the requested output.</span><span class="lang-fr">Le processeur sélectionné écrit journaux, instantanés de ressources et état de transaction pendant la génération.</span></div></li>
+                <li><div><strong><span class="lang-en">Outputs are stored and surfaced</span><span class="lang-fr">Les sorties sont stockées et exposées</span></strong><span class="lang-en">Books, exams, media, PDFs, cache files and revision state are written to storage and become available to the portal and admin views.</span><span class="lang-fr">Livres, examens, médias, PDF, caches et états de révision sont écrits au stockage et deviennent disponibles au portail et à l'admin.</span></div></li>
+            </ol>
+        </section>
+
+        <section class="infra-notes" aria-label="Infrastructure operating notes">
+            <div>
+                <p class="eyebrow"><span class="lang-en">Operating model</span><span class="lang-fr">Modèle d'exploitation</span></p>
+                <h2><span class="lang-en">Why this infrastructure fits OraklLearn</span><span class="lang-fr">Pourquoi cette infrastructure convient à OraklLearn</span></h2>
+            </div>
+            <ul>
+                <li><span class="lang-en">It lowers platform cost by using Blob storage for durable objects instead of requiring a database for every artifact.</span><span class="lang-fr">Elle réduit les coûts en utilisant Blob storage pour les objets durables plutôt qu'une base de données pour chaque artefact.</span></li>
+                <li><span class="lang-en">It improves resilience because the transaction remains visible even if a long-running processor fails or a queue message is dead-lettered.</span><span class="lang-fr">Elle améliore la résilience parce que la transaction reste visible même si un processeur échoue ou si un message est rejeté.</span></li>
+                <li><span class="lang-en">It supports scaling by queue: more worker containers can listen to the queue where latency appears.</span><span class="lang-fr">Elle soutient la mise à l'échelle par file: davantage de conteneurs workers peuvent écouter la file où la latence apparaît.</span></li>
+                <li><span class="lang-en">It keeps security boundaries clearer: the public API accepts requests, while generation workers stay behind the queue and do not need public exposure.</span><span class="lang-fr">Elle clarifie les frontières de sécurité: l'API publique accepte les demandes, tandis que les workers de génération restent derrière la file sans exposition publique.</span></li>
+            </ul>
+        </section>
+
+        <section class="closing-band">
+            <div>
+                <p class="eyebrow"><span class="lang-en">From infrastructure to product</span><span class="lang-fr">De l'infrastructure au produit</span></p>
+                <h2><span class="lang-en">The architecture exists to keep the learning loop responsive.</span><span class="lang-fr">L'architecture existe pour garder la boucle d'apprentissage réactive.</span></h2>
+            </div>
+            <div class="closing-actions">
+                <a class="primary-action" href="index.html#modules" data-i18n="closingModulesAction">Explore modules</a>
+                <a class="secondary-action" href="admin.html" data-i18n="modulesAdminAction">View admin portal</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>OraklLearn</span>
+        <span data-i18n="footerText">Structured learning infrastructure.</span>
+    </footer>
+</body>
+</html>

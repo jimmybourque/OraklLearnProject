@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Cycle de collaboration et de validation éditoriale</title>
+  <desc id="desc">Un brouillon est édité, soumis, commenté, corrigé, approuvé puis publié.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#52637a"/></marker>
+    <style>
+      .b{fill:#fff;stroke:#334155;stroke-width:2;rx:14}.p{fill:#e8f0ff;stroke:#315ca8}.g{fill:#e8f8f1;stroke:#287a58}.o{fill:#fff5dd;stroke:#a66b13}.v{fill:#f5ebff;stroke:#7444a4}
+      .t{font:600 17px "Segoe UI",Arial;fill:#182235;text-anchor:middle}.s{font:14px "Segoe UI",Arial;fill:#40506a;text-anchor:middle}.h{font:700 26px "Segoe UI",Arial;fill:#152238}
+      .l{stroke:#52637a;stroke-width:2.2;fill:none;marker-end:url(#a)}.d{stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="1200" height="500" fill="#f7f9fc"/>
+  <text x="45" y="48" class="h">Cycle éditorial collaboratif</text>
+  <rect x="55" y="165" width="160" height="90" class="b p"/>
+  <text x="135" y="201" class="t">Brouillon</text><text x="135" y="227" class="s">Version N</text>
+  <rect x="270" y="165" width="160" height="90" class="b p"/>
+  <text x="350" y="201" class="t">Édition</text><text x="350" y="227" class="s">Éditeurs</text>
+  <rect x="485" y="165" width="160" height="90" class="b o"/>
+  <text x="565" y="201" class="t">En révision</text><text x="565" y="227" class="s">Version figée</text>
+  <rect x="700" y="165" width="160" height="90" class="b v"/>
+  <text x="780" y="201" class="t">Décision</text><text x="780" y="227" class="s">Commentaires</text>
+  <rect x="915" y="85" width="210" height="90" class="b g"/>
+  <text x="1020" y="121" class="t">Approuvé</text><text x="1020" y="147" class="s">Version exacte</text>
+  <rect x="915" y="290" width="210" height="90" class="b o"/>
+  <text x="1020" y="326" class="t">Modifications</text><text x="1020" y="352" class="s">Retour aux éditeurs</text>
+  <rect x="915" y="415" width="210" height="60" class="b g"/>
+  <text x="1020" y="451" class="t">Publication</text>
+  <path d="M215 210 H270" class="l"/><path d="M430 210 H485" class="l"/><path d="M645 210 H700" class="l"/>
+  <path d="M860 190 L915 150" class="l"/><path d="M860 230 L915 310" class="l"/>
+  <path d="M915 335 C700 420 350 385 350 255" class="l d"/>
+  <path d="M1020 175 V415" class="l"/>
+</svg>

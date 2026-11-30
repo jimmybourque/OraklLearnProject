@@ -1,0 +1,81 @@
+.lineLinkContainer {
+	position: relative;
+	display: flex;
+	justify-content: space-between;
+	max-width: 500px;
+	overflow: hidden;
+	text-align: left;
+	justify-content: flex-start;			
+}
+
+.lineLinkHolder {
+	display: flex;	
+	white-space: pre-wrap;
+	font-size: 16px;
+	align-items: center;	
+	border-top: none;
+	border-bottom: 1px solid #ccc;
+	border-left: none;
+	border-right: none;
+	margin-bottom: 5px;
+	border-radius: 5px;
+}
+
+.lineLinkHolder span {
+	display: block;
+}
+
+.lineLinkHolderLeft {		
+	justify-content: right;
+}
+
+.lineLinkHolderRight {		
+	justify-content: left;
+}
+
+.lineLinkColumn {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+	z-index: 1;
+}
+
+.lineLinkLeftColumn .lineLinkWord {
+	justify-content: space-between;
+}
+
+.lineLinkLeftColumn .lineLinkDot {
+	border: 1px solid gray;
+	background-color: #eeeeee;
+}
+			
+.lineLinkRightColumn .lineLinkWord {
+	justify-content: flex-start;
+}
+		
+.lineLinkRightColumn .lineLinkDot {
+	border: 1px solid gray;
+	background-color: #eeeeee;
+}
+		
+.lineLinkDot {
+	min-width: 35px;
+	max-width: 35px;
+	min-height: 28px;
+	max-height: 28px;
+	border-radius: 40%;
+	margin: 8px;
+	cursor: grab;
+	touch-action: none;
+}
+
+.lineLinkDot:active {
+  cursor: grabbing;
+}
+
+canvas {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 0;
+}	

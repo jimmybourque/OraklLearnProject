@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="OraklLearn Admin portal overview for user profiles, credits, costing, collections, and events.">
+    <title>OraklLearn Admin Portal</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css?v=20260622-portal-button">
+    <script src="/docs/config.js" defer></script>
+    <script src="script.js?v=20260622-portal-button" defer></script>
+</head>
+<body data-page="admin">
+    <header class="site-header" aria-label="Primary navigation">
+        <a class="brand" href="../index.html" aria-label="OraklLearn portal">
+            <img src="../images/orakllearn-logo.png" alt="OraklLearn">
+        </a>
+        <nav class="nav-links" aria-label="Page sections">
+            <a href="index.html#workflows" data-i18n="navWorkflows">Workflows</a>
+            <a href="index.html#modules" data-i18n="navModules">Modules</a>
+            <a href="admin.html" data-i18n="navAdmin">Admin</a>
+            <a href="index.html#platform" data-i18n="navPlatform">Platform</a>
+        </nav>
+        <div class="header-actions">
+            <div class="language-switch" aria-label="Language">
+                <button type="button" class="language-button is-active" data-language="en" aria-pressed="true">EN</button>
+                <button type="button" class="language-button" data-language="fr" aria-pressed="false">FR</button>
+            </div>
+            <a class="promo-portal-button" href="#" data-admin-portal-link data-i18n="navAdmin">Admin</a>
+            <a class="promo-portal-button" href="../index.html" data-i18n="navPortal">Portal</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="subpage-hero admin-hero">
+            <p class="eyebrow" data-i18n="adminPageEyebrow">Admin portal</p>
+            <h1 data-i18n="adminPageTitle">Operate OraklLearn users, credits, collections, and events.</h1>
+            <p data-i18n="adminPageCopy">The admin portal is a management interface. It is designed for administrators who manage access and profile rules.</p>
+            <div class="hero-actions">
+                <a class="primary-action" href="#" data-admin-portal-link data-i18n="adminOpenAction">Open admin portal</a>
+                <a class="secondary-action" href="index.html#modules" data-i18n="adminModulesAction">Review user modules</a>
+            </div>
+        </section>
+
+        <section class="admin-summary" aria-label="Admin portal summary">
+            <article>
+                <strong data-i18n="adminAuthTitle">Protected access</strong>
+                <span data-i18n="adminAuthCopy">OpenID Connect sign-in with a OraklLearn.Admin cookie session.</span>
+            </article>
+            <article>
+                <strong data-i18n="adminApiTitle">Profile API</strong>
+                <span data-i18n="adminApiCopy">CRUD endpoints under /api/userprofiles.</span>
+            </article>
+            <article>
+                <strong data-i18n="adminStorageTitle">Configuration storage</strong>
+                <span data-i18n="adminStorageCopy">User profile JSON is read and written through configured blob storage.</span>
+            </article>
+        </section>
+
+        <section class="section-intro">
+            <p class="eyebrow" data-i18n="adminCapabilitiesEyebrow">Capabilities</p>
+            <h2 data-i18n="adminCapabilitiesTitle">What administrators can manage</h2>
+            <p data-i18n="adminCapabilitiesCopy">The admin UI is optimized for repeated operational work: find a user, review their status and credits, adjust costing values, inspect their generated content, and close outstanding events.</p>
+        </section>
+
+        <section class="detail-grid admin-detail-grid">
+            <article class="detail-card compact-card">
+                <div>
+                    <h2 data-i18n="adminUsersTitle">User profiles</h2>
+                    <p data-i18n="adminUsersCopy">Create, edit, delete, and search user profiles. The detail view shows first name, last name, user ID, status, credits, books, exams, and unconfirmed events.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="adminUsersExample">Create a new profile for an instructor, mark the account active, and save the profile with an initial credit balance.</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="detail-card compact-card">
+                <div>
+                    <h2 data-i18n="adminFinanceTitle">Credits and costing</h2>
+                    <p data-i18n="adminFinanceCopy">Edit available credits and enable per-profile costing for book structure, deep structure, images, sections, chapters, audio, quizzes, exams, and topic optimization.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="adminFinanceExample">Raise a learner to 250 credits and adjust chapter image or exam block costs for a pilot group.</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="detail-card compact-card">
+                <div>
+                    <h2 data-i18n="adminCollectionTitle">Books and exams</h2>
+                    <p data-i18n="adminCollectionCopy">Inspect a profile collection, copy book IDs, see created dates, open full searchable lists, and remove content references from a user profile.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="adminCollectionExample">Search a user's exams, copy the BID for support, then remove an obsolete generated book from the collection.</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="detail-card compact-card">
+                <div>
+                    <h2 data-i18n="adminEventsTitle">Events and confirmations</h2>
+                    <p data-i18n="adminEventsCopy">Review recent events. Confirm one event or all pending events.</p>
+                    <div class="example-box">
+                        <strong data-i18n="exampleLabel">Example</strong>
+                        <span data-i18n="adminEventsExample">Review generation warnings for a user, confirm the handled events, and save the profile so support history stays clean.</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="admin-flow" aria-label="Admin workflow">
+            <p class="eyebrow" data-i18n="adminFlowEyebrow">Typical admin flow</p>
+            <ol>
+                <li data-i18n="adminFlowOne">Sign in to the admin portal.</li>
+                <li data-i18n="adminFlowTwo">Search or select a user from the left panel.</li>
+                <li data-i18n="adminFlowThree">Check status, credits, books, exams, and outstanding events in the sticky summary ribbon.</li>
+                <li data-i18n="adminFlowFour">Edit allowed profile fields, costing values, collection references, or event confirmations.</li>
+                <li data-i18n="adminFlowFive">Save the user profile.</li>
+            </ol>
+        </section>
+
+        <section class="closing-band">
+            <div>
+                <p class="eyebrow" data-i18n="adminClosingEyebrow">Operational control</p>
+                <h2 data-i18n="adminClosingTitle">Keep learning content creation accountable and supportable.</h2>
+            </div>
+            <div class="closing-actions">
+                <a class="primary-action" href="#" data-admin-portal-link data-i18n="adminOpenAction">Open admin portal</a>
+                <a class="secondary-action" href="index.html" data-i18n="adminHomeAction">Back to marketing page</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>OraklLearn</span>
+        <span data-i18n="footerText">Structured learning infrastructure.</span>
+    </footer>
+</body>
+</html>

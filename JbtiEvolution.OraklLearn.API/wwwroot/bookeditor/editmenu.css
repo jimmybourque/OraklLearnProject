@@ -1,0 +1,66 @@
+﻿#editor-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.custom-icon-insert-tooltip:before {
+    content: " _";
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-image: url('../images/icons8/id-61209-size-16-color-000000-481b2494.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.EasyMDEContainer .CodeMirror {
+    box-sizing: border-box;
+    height: auto;
+    margin-top: 0px;
+    padding: 0px;
+    border: 0px solid #ccc;
+    font: inherit;
+    z-index: 0;
+    word-wrap: break-word;
+}
+
+.CodeMirror {
+    overflow-y: hidden !important;
+}
+
+.popup-menu {
+    position: absolute;
+    display: none;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 5px;
+    z-index: 1000;
+    min-width: 180px;
+}
+
+    .popup-menu button {
+        display: block;
+        width: 100%;
+        background: white;
+        border: none;
+        text-align: left;
+        padding: 8px 12px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+        .popup-menu button:hover {
+            background-color: #f0f0f0;
+        }
+
+    .popup-menu hr {
+        margin: 6px 0;
+        border: none;
+        border-top: 1px solid #ccc;
+    }
+
+.editor-preview {
+    background: #eee;
+}

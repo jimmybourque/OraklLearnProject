@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Access denied | JBTI Evolution | OraklLearn Portal</title>
+    <style>
+        :root { color-scheme: light; font-family: Inter, Roboto, "Segoe UI", Arial, sans-serif; }
+        * { box-sizing: border-box; }
+        body { align-items: center; background: radial-gradient(circle at 15% 20%, rgba(63, 111, 104, .14), transparent 38%), radial-gradient(circle at 85% 75%, rgba(63, 111, 104, .1), transparent 40%), #f3f6f5; color: #18231f; display: flex; justify-content: center; margin: 0; min-height: 100vh; padding: 24px; }
+        main { background: rgba(255, 255, 255, .94); border: 1px solid #dbe4df; border-radius: 14px; box-shadow: 0 18px 45px rgba(24, 35, 31, .12); max-width: 500px; overflow: hidden; padding: 0 42px 42px; text-align: center; width: 100%; }
+        .portal-bar { background: #3f6f68; height: 8px; margin: 0 -42px 34px; }
+        .brand { color: #3f6f68; font-size: .78rem; font-weight: 800; letter-spacing: .16em; margin-bottom: 18px; text-transform: uppercase; }
+        h1 { color: #a8333b; font-size: 1.8rem; margin: 0 0 16px; }
+        p { color: #65756f; font-size: 1.05rem; line-height: 1.55; margin: 0 0 14px; }
+        .countdown { color: #3f6f68; font-size: 1rem; }
+        .countdown strong { font-size: 1.4rem; }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="portal-bar" aria-hidden="true"></div>
+        <div class="brand">OraklLearn User Portal</div>
+        <h1 id="accessDeniedTitle">Access denied</h1>
+        <p id="accessDeniedMessage">You are not authorized to access this website. Contact your administrator.</p>
+        <p class="countdown"><span id="logoutPrefix">You will be signed out in</span> <strong id="logoutCountdown">5</strong> <span id="logoutSuffix">seconds.</span></p>
+    </main>
+    <script src="/auth/access-denied.js"></script>
+</body>
+</html>

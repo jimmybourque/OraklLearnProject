@@ -1,0 +1,30 @@
+﻿.expand-icon {
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    width: 27px;
+    height: 27px;
+    margin: 0px auto;
+    font-size: 14px;
+    line-height: 27px;
+    background-color: #bbb;
+    color: white;
+    border-radius: 50%;
+}
+
+.additional-content {
+    display: none;
+    margin-top: 10px;
+}
+
+.show .additional-content {
+    display: block;
+}
+
+.show .expand-icon::before {
+    content: "−";
+}
+
+.expand-icon::before {
+    content: "+";
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="common/topmenu.css">
+    <link rel="stylesheet" href="common/common.css">
+    <link rel="stylesheet" href="settings/common.css?v=text-widths2-20260620">
+    <link rel="stylesheet" href="settings/mainmenu.css">
+    <link rel="stylesheet" href="common/responsive.css">
+
+    <script src="api.js"></script>
+    <script src="common.js"></script>
+    <script src="common-values.js"></script>
+    <script src="common/language.js"></script>
+    <script src="generator/language.js"></script>
+    <script src="common/topmenu.js?v=topmenu-colors-20260620"></script>
+    <script src="settings/language.js"></script>
+    <script src="bookeditor/language.js"></script>
+    <script src="azure-openid.js?v=auth-cookie-session-20260710"></script>
+    <script src="settings/render.js"></script>
+    <script src="settings/mainmenu.js"></script>
+    <script src="settings-events.js"></script>
+
+</head>
+<body class="container no-select" style="background-color: #ddd">
+
+    <div id="view" class="view">
+        <div class="option-group">
+            <div id="optionsGeneralHeader" class="header-name"></div>
+            <hr />
+
+            <div class="user-input">
+                <label id="lblUserName" class="label" style="color: darkgreen;"></label>
+                <input id="txtUserName" type="text" style="background-color: #eee;" readonly />
+            </div>
+
+            <div class="user-input">
+                <label id="lblUserIdHeader" class="label" style="color: darkgreen;"></label>
+                <label id="lblUserIdDesc" class="description"></label>
+                <input id="txtEmail" type="text" style="background-color: #eee;" readonly />
+                <label id="lblUserIdNote" style="margin-top: 5px; font-size: 13px; font-weight: normal; color: darkgreen;"></label>
+
+                <div class="checkbox-container" style="margin-top: 10px;">
+                    <input id="chkSendEmail" name="chkSendEmail" type="checkbox" />
+                    <label id="lblSendEmail" for="chkSendEmail"></label>
+                </div>
+            </div>
+
+            <div class="user-input">
+                <label id="lblIntelliniumHeader" class="label"></label>
+                <label id="lblIntelliniumDesc" class="description"></label>
+
+                <div style="display: flex; flex-direction: row;">
+                    <div class="credits-badge">
+                        <div class="credits-badge-content">
+                            <img src='images/intellinium-black-64p-icon.png' width="24" height="24" style="margin-right: 8px;" />
+                            <div id="txtTokens">---</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="user-input">
+                <label id="lblLanguageHeader" class="label"></label>
+                <label id="lblLanguageDesc" class="description"></label>
+                <select id="selLanguage" style="width: 120px;"></select>
+            </div>
+        </div>
+
+        <div class="option-group">
+            <div id="optionsBookGenHeader" class="header-name"></div>
+            <hr />
+            <div id="optionsBookGenDesc" style="font-size: 14px; margin-bottom: 10px;"></div>
+
+            <div class="user-input">
+                <label id="lblBookHeader" class="label"></label>
+                <label id="lblBookDescription" class="description"></label>
+
+                <div class="checkbox-container">
+                    <input id="chkBookImage" name="chkBookImage" type="checkbox" />
+                    <label id="lblBookImage" for="chkBookImage"></label>
+                </div>
+
+                <div class="checkbox-container">
+                    <input id="chkAudioBook" name="chkAudioBook" type="checkbox" />
+                    <label id="lblAudioBook" for="chkAudioBook"></label>
+                    <select id="selVoice" style="width: 150px; margin-left: 20px;"></select>
+                </div>
+            </div>
+
+            <div class="user-input">
+                <label id="lblChapterHeader" class="label"></label>
+                <label id="lblChapterDescription" class="description"></label>
+
+                <div class="checkbox-container">
+                    <input id="chkChapterImage" name="chkChapterImage" type="checkbox" />
+                    <label id="lblChapterImage" for="chkChapterImage"></label>
+                </div>
+
+                <div class="checkbox-container">
+                    <input id="chkSectionQuiz" name="chkSectionQuiz" type="checkbox" />
+                    <label id="lblSectionQuiz" for="chkSectionQuiz"></label>
+                </div>
+
+                <div class="checkbox-container">
+                    <input id="chkChapterExternalReference" name="chkExternalReference" type="checkbox" />
+                    <label id="lblChapterExternalReference" for="chkExternalReference"></label>
+                </div>
+            </div>
+
+            <div class="user-input">
+                <label id="lblFiltersHeader" class="label"></label>
+                <label id="lblFiltersDescription" class="description"></label>
+
+                <label id="lblFilterLocation" style="font-size: 14px; font-weight: normal; margin-top: 5px;"></label>
+                <input id="txtFilterLocation" type="text" style="font-weight: normal;" />
+
+                <label id="lblFilterPeriod" style="font-size: 14px; font-weight: normal; margin-top: 5px;"></label>
+                <input id="txtFilterPeriod" type="text" />
+
+                <label id="lblFilterJob" style="font-size: 14px; font-weight: normal; margin-top: 5px;"></label>
+                <input id="txtFilterJob" type="text" />
+            </div>
+        </div>
+
+        <div class="option-group">
+            <div id="optionsExamGenHeader" class="header-name"></div>
+            <hr />
+
+            <div class="user-input">
+                <label id="lblExamQuestionCountLabel" class="label"></label>
+                <label id="lblExamQuestionCountDesc" class="description"></label>
+                <select id="selExamQuestionCount" style="width: 80px;"></select>
+            </div>
+
+            <div class="user-input">
+                <label id="lblExamQuestionTypesLabel" class="label"></label>
+                <label id="lblExamQuestionTypesDesc" class="description"></label>
+
+                <div class="checkbox-container">
+                    <input id="chkExamEasyQuestions" name="chkExamEasyQuestions" type="checkbox" />
+                    <label id="lblExamEasyQuestions" for="chkExamEasyQuestions"></label>
+                </div>
+
+                <div class="checkbox-container">
+                    <input id="chkExamModeratedQuestions" name="chkExamModeratedQuestions" type="checkbox" />
+                    <label id="lblExamModeratedQuestions" for="chkExamModeratedQuestions"></label>
+                </div>
+
+                <div class="checkbox-container">
+                    <input id="chkExamHardQuestions" name="chkExamHardQuestions" type="checkbox" />
+                    <label id="lblExamHardQuestions" for="chkExamHardQuestions"></label>
+                </div>
+            </div>
+
+            <div class="user-input">
+                <label id="lblExamCountdownLabel" class="label"></label>
+                <label id="lblExamCountdownDesc" class="description"></label>
+
+                <div>
+                    <select id="selExamCountdownOption" style="width: 120px;"></select>
+                    <select id="selExamCountdown" style="width: 80px;"></select>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="option-group">
+            <div id="optionsKpiHeader" class="header-name"></div>
+            <hr />
+            <div id="optionsKpiDesc" style="font-size: 14px; margin-bottom: 10px;"></div>
+
+            <div id="kpiCategories" class="user-input">
+                <label id="lblKpiCategoryLabel" class="label"></label>
+                <label id="lblKpiCategoryDesc" class="description"></label>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="ribbon">
+        <button id="btnSave" style="height: 30px; width: 250px;" data-csp-action="saveSettings"></button>
+        <div class="settings-copyright">&copy; 2026 JBTI &Eacute;volution and Jimmy Bourque</div>
+        <div style="height: 6px; width: 100%; background-color: #bbb;"></div>
+    </div>
+</body>
+</html>

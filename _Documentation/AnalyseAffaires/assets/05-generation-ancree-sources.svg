@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Flux de génération ancrée dans des sources</title>
+  <desc id="desc">Les documents approuvés sont extraits et indexés, puis les passages autorisés alimentent une génération dont les citations sont vérifiées.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#52637a"/></marker>
+    <style>
+      .b{fill:#fff;stroke:#334155;stroke-width:2;rx:14}.p{fill:#e8f0ff;stroke:#315ca8}.g{fill:#e8f8f1;stroke:#287a58}.o{fill:#fff5dd;stroke:#a66b13}.v{fill:#f5ebff;stroke:#7444a4}
+      .t{font:600 17px "Segoe UI",Arial;fill:#182235;text-anchor:middle}.s{font:14px "Segoe UI",Arial;fill:#40506a;text-anchor:middle}.h{font:700 26px "Segoe UI",Arial;fill:#152238}
+      .l{stroke:#52637a;stroke-width:2.2;fill:none;marker-end:url(#a)}.d{stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="1200" height="520" fill="#f7f9fc"/>
+  <text x="45" y="48" class="h">Génération avec preuves vérifiables</text>
+  <rect x="45" y="115" width="180" height="90" class="b p"/>
+  <text x="135" y="150" class="t">Documents privés</text><text x="135" y="177" class="s">Version et droits</text>
+  <rect x="290" y="115" width="180" height="90" class="b g"/>
+  <text x="380" y="150" class="t">Extraction</text><text x="380" y="177" class="s">Passages et provenance</text>
+  <rect x="535" y="115" width="180" height="90" class="b o"/>
+  <text x="625" y="150" class="t">Index hybride</text><text x="625" y="177" class="s">Texte et vecteurs</text>
+  <rect x="535" y="320" width="180" height="90" class="b o"/>
+  <text x="625" y="355" class="t">Recherche</text><text x="625" y="382" class="s">Filtrée par tenant</text>
+  <rect x="780" y="320" width="180" height="90" class="b v"/>
+  <text x="870" y="355" class="t">Génération</text><text x="870" y="382" class="s">Contexte non fiable</text>
+  <rect x="1025" y="320" width="140" height="90" class="b g"/>
+  <text x="1095" y="355" class="t">Vérification</text><text x="1095" y="382" class="s">Citations connues</text>
+  <rect x="1025" y="115" width="140" height="90" class="b p"/>
+  <text x="1095" y="150" class="t">Livre</text><text x="1095" y="177" class="s">Preuves visibles</text>
+  <path d="M225 160 H290" class="l"/><path d="M470 160 H535" class="l"/><path d="M625 205 V320" class="l"/>
+  <path d="M715 365 H780" class="l"/><path d="M960 365 H1025" class="l"/><path d="M1095 320 V205" class="l"/>
+  <path d="M1025 160 C875 160 840 275 870 320" class="l d"/>
+  <text x="834" y="244" class="s">passages autorisés</text>
+</svg>

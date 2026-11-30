@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Boucle du planificateur de révision adaptatif</title>
+  <desc id="desc">La réponse met à jour GRAD et l’intervalle, qui produit une échéance et alimente le plan quotidien.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#52637a"/></marker>
+    <style>
+      .b{fill:#fff;stroke:#334155;stroke-width:2;rx:14}.p{fill:#e8f0ff;stroke:#315ca8}.g{fill:#e8f8f1;stroke:#287a58}.o{fill:#fff5dd;stroke:#a66b13}.v{fill:#f5ebff;stroke:#7444a4}
+      .t{font:600 17px "Segoe UI",Arial;fill:#182235;text-anchor:middle}.s{font:14px "Segoe UI",Arial;fill:#40506a;text-anchor:middle}.h{font:700 26px "Segoe UI",Arial;fill:#152238}
+      .l{stroke:#52637a;stroke-width:2.2;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1200" height="500" fill="#f7f9fc"/>
+  <text x="45" y="48" class="h">Boucle de révision planifiée</text>
+  <rect x="55" y="180" width="170" height="90" class="b p"/>
+  <text x="140" y="216" class="t">Réponse</text><text x="140" y="242" class="s">Score obtenu</text>
+  <rect x="285" y="180" width="170" height="90" class="b g"/>
+  <text x="370" y="216" class="t">GRAD</text><text x="370" y="242" class="s">Niveau de maîtrise</text>
+  <rect x="515" y="180" width="170" height="90" class="b o"/>
+  <text x="600" y="216" class="t">Intervalle</text><text x="600" y="242" class="s">Calcul configurable</text>
+  <rect x="745" y="180" width="170" height="90" class="b o"/>
+  <text x="830" y="216" class="t">Échéance</text><text x="830" y="242" class="s">NextReviewAt UTC</text>
+  <rect x="975" y="180" width="170" height="90" class="b v"/>
+  <text x="1060" y="216" class="t">Plan du jour</text><text x="1060" y="242" class="s">Objectif et retard</text>
+  <path d="M225 225 H285" class="l"/><path d="M455 225 H515" class="l"/><path d="M685 225 H745" class="l"/><path d="M915 225 H975" class="l"/>
+  <path d="M1060 270 C1060 390 140 390 140 270" class="l"/>
+  <text x="600" y="380" class="s">La prochaine session fournit une nouvelle réponse et ajuste le plan</text>
+</svg>

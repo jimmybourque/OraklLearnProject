@@ -1,0 +1,306 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ApiPostTask_InvalidChapterCountValue" xml:space="preserve">
+    <value>La valeur pour la propriété '{0}' doit être entre [{1}:{2}]</value>
+  </data>
+  <data name="ApiPostTask_InvalidLevelValue" xml:space="preserve">
+    <value>La valeur pour la propriété '{0}' doit être entre [{1}:{2}]</value>
+  </data>
+  <data name="ApiPostTask_MissingNameClaim" xml:space="preserve">
+    <value>Le jeton d'accès n'inclue pas de revendication du nom de l'utilisateur (claim={0})</value>
+  </data>
+  <data name="ApiPostTask_UnsupportedLanguageCode" xml:space="preserve">
+    <value>Code de langue non pris en charge ('{0}')</value>
+  </data>
+  <data name="ApiPostTask_UnsupportedVoiceType" xml:space="preserve">
+    <value>Type de voix non pris en charge ('{0}')</value>
+  </data>
+  <data name="SubjectContentPolicyCheck" xml:space="preserve">
+    <value>Validation du sujet du livre avec les politiques de contenu</value>
+  </data>
+  <data name="ApiPostTask_CreateTransactionUnknownError" xml:space="preserve">
+    <value>Création échouée de la transaction; erreur inconnue</value>
+  </data>
+  <data name="ApiPostTask_CreateTransactionUnknownError1" xml:space="preserve">
+    <value>Création échouée de la transaction; erreur inconnue</value>
+  </data>
+  <data name="UnsupportedBookStyle" xml:space="preserve">
+    <value>Le prompt ne peut pas être généré pour l'enumérateur '{0}.{1}'</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>Erreur inconnue</value>
+  </data>
+  <data name="NondispatchableTransaction" xml:space="preserve">
+    <value>La transaction ne peut être traitée</value>
+  </data>
+  <data name="UserProfileNotFound" xml:space="preserve">
+    <value>Le profil utilisateur est introuvable</value>
+  </data>
+  <data name="DefaultSystemCostingNotFound" xml:space="preserve">
+    <value>Erreur de chargement de la charte des prix</value>
+  </data>
+  <data name="InsufficientCredit" xml:space="preserve">
+    <value>{0} crédits nécessaire alors que {1} crédits au profil</value>
+  </data>
+  <data name="MissingSectionFromBookSettings" xml:space="preserve">
+    <value>Au moins une section doit être définie</value>
+  </data>
+  <data name="MissingQuestions" xml:space="preserve">
+    <value>Liste des questions est vide</value>
+  </data>
+  <data name="ExamDataVersionDoNotMatch" xml:space="preserve">
+    <value>(BadDataVersion) version de la structure de données ne correspond pas à celle du serveur</value>
+  </data>
+  <data name="BookDataVersionDoNotMatch" xml:space="preserve">
+    <value>(BadDataVersion) version de la structure de données ne correspond pas à celle du serveur</value>
+  </data>
+  <data name="SwaggerSummary" xml:space="preserve">
+    <value>Our AI-Powered Book Generation API is designed to dynamically create book content based on user-specified parameters. This API seamlessly integrates with an AI-driven platform, allowing users to generate structured, quality content tailored to their preferences.
+
+Key Features:
+
+- Book on Demand – Users can generate complete books considering multiple constraints.
+- AI-Driven Composition – Ensures well-structured narratives with logical flow coherence, and adaptability to various writing styles.
+- Audiobook &amp; Images Integration – The API supports text-to-speech conversion for audiobook creation and generates AI-assisted images to enhance content.
+- Knowledge Assessment – Supports exam creation to evaluate the user's comprehension and retention of the book's content.
+- Seamless Platform Integration – Designed to work with AI-powered writing and learning platforms for enhanced content creation and knowledge-building workflows.
+
+This API empowers users—authors, educators, publishers, and content creators—to efficiently produce books, audiobooks, and interactive learning materials while maintaining creative control and ensuring knowledge retention.
+
+support: jbourque@orakllearn.com</value>
+  </data>
+  <data name="RevisionProjectMissingAnswers" xml:space="preserve">
+    <value>Valeur manquante pour la propriété {0}</value>
+  </data>
+  <data name="RevisionProjectNotAllowedNoAnswered" xml:space="preserve">
+    <value>Valeur non autorisée pour la propriété {0}</value>
+  </data>
+  <data name="MissingScoreLevelValue" xml:space="preserve">
+    <value>Valeur manquante pour la propriété ScoreLevel d'une question.</value>
+  </data>
+  <data name="PendingTransactionLogEntry" xml:space="preserve">
+    <value>Demande de traitement dans la file d'attente du serveur</value>
+  </data>
+  <data name="AzureBlobStorageBookWriteException" xml:space="preserve">
+    <value>La sauvegarde du livre a échouée côté serveur.</value>
+  </data>
+  <data name="SpellingCheckMissingText" xml:space="preserve">
+    <value>Le texte à examiner est manquant.</value>
+  </data>
+  <data name="ContentKpiAnalyserAtLeastOneCatalog" xml:space="preserve">
+    <value>Au moins un catalogue d'indicateur doit être spécifié.</value>
+  </data>
+  <data name="ImagePostUrlCreationFailed" xml:space="preserve">
+    <value>La création de l’URL HTTP POST a échoué et le système n’a fourni aucune explication</value>
+  </data>
+  <data name="ProfileHttp412" xml:space="preserve">
+    <value>Le profil a été modifié par un autre utilisateur. Rechargez avant d’enregistrer.</value>
+  </data>
+  <data name="EventDeletedBook" xml:space="preserve">
+    <value>Livre supprimé: {0} (BID={1})</value>
+  </data>
+  <data name="EventLinkedBook" xml:space="preserve">
+    <value>Ajout du livre à la collection partir du catalogue: {0} (BID={1})</value>
+  </data>
+  <data name="EventUnlinkedBook" xml:space="preserve">
+    <value>Retrait du livre de catalog de la collection: {0} (BID={1})</value>
+  </data>
+  <data name="EventUnlinkedExam" xml:space="preserve">
+    <value>Retrait de l'examen de catalog de la collection: {0} (EID={1})</value>
+  </data>
+  <data name="EventDeletedExam" xml:space="preserve">
+    <value>Examen supprimé: {0} (EID={1})</value>
+  </data>
+  <data name="EventLinkedExam" xml:space="preserve">
+    <value>Ajout de l'examen à la collection à partir du catalogue: {0} (BID={1})</value>
+  </data>
+  <data name="ContentAlreadyPublished" xml:space="preserve">
+    <value>Le contenu est déjà publié</value>
+  </data>
+  <data name="UnsupportedContentKind" xml:space="preserve">
+    <value>Valeur non prise en charge '{0}.{1}'</value>
+  </data>
+  <data name="CanDeserializeFailed" xml:space="preserve">
+    <value>La désérialisation du JSON a échoué</value>
+  </data>
+  <data name="CanDeserializeException" xml:space="preserve">
+    <value>a désérialisation du JSON a échoué</value>
+  </data>
+  <data name="ContentNotPublished" xml:space="preserve">
+    <value>Le contenu n'est pas publié</value>
+  </data>
+  <data name="CanNotDeletePublishedBook" xml:space="preserve">
+    <value>Suppression impossible tant que le livre est publié dans le catalogue</value>
+  </data>
+  <data name="CanNotDeletePublishedExam" xml:space="preserve">
+    <value>Suppression impossible tant que l'examen est publié dans le catalogue</value>
+  </data>
+  <data name="TryGetStatesFailed" xml:space="preserve">
+    <value>Échec de la récupération des états pour la transaction {0}</value>
+  </data>
+  <data name="InvalidStoredJsonDataResult" xml:space="preserve">
+    <value>Le format du fichier JSON stocké est invalide</value>
+  </data>
+  <data name="FailedWriteExamToStorage" xml:space="preserve">
+    <value>Échec de l’écriture de l’examen dans le stockage : {0}</value>
+  </data>
+  <data name="FailedSerializeExam" xml:space="preserve">
+    <value>Échec de la sérialisation de l’examen : {0}</value>
+  </data>
+  <data name="BookCanWriteBookFailed" xml:space="preserve">
+    <value>Échec de la sérialisation du livre {0}: {1}</value>
+  </data>
+  <data name="BookCanReadCacheFailed" xml:space="preserve">
+    <value> Impossible de lire le livre depuis le cache</value>
+  </data>
+  <data name="ExamCanReadCacheFailed" xml:space="preserve">
+    <value> Impossible de lire l'examen depuis le cache</value>
+  </data>
+  <data name="BookSetCacheFailed" xml:space="preserve">
+    <value>Impossible d'écrire le livre dans le cache</value>
+  </data>
+  <data name="ExamCanWriteCacheFailed" xml:space="preserve">
+    <value>Impossible d'écrire l'examen dans le cache</value>
+  </data>
+  <data name="ExamSaveCacheFailed" xml:space="preserve">
+    <value>Enregistrement de l'examen dans le cache échoué</value>
+  </data>
+  <data name="ContentWriterTransactionRequiresSettings" xml:space="preserve">
+    <value>La transaction de rédacteur de contenu doit contenir des paramètres</value>
+  </data>
+  <data name="MissingServiceBusQueueConfiguration" xml:space="preserve">
+    <value>Configuration de la file d’attente Service Bus manquante pour '{0}'</value>
+  </data>
+  <data name="MissingDefaultServiceBusQueue" xml:space="preserve">
+    <value>Configuration par défaut de la file d’attente Service Bus manquante pour la transaction '{0}'</value>
+  </data>
+  <data name="TransactionDispatchException" xml:space="preserve">
+    <value>Échec de l’envoi de la transaction : {0}</value>
+  </data>
+  <data name="TransactionDispatchFailed" xml:space="preserve">
+    <value>Échec de l’envoi du message de transaction vers la file d’attente Service Bus '{0}'</value>
+  </data>
+  <data name="UploadedFileIsNotImage" xml:space="preserve">
+    <value>Le contenu téléversé n’est pas une image matricielle valide.</value>
+  </data>
+  <data name="InvalidIdentityIdTenantObject" xml:space="preserve">
+    <value>L’identité du profil doit être une clé 'tenantId-objectId' valide</value>
+  </data>
+</root>

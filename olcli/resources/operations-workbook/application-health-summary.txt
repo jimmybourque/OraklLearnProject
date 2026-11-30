@@ -1,0 +1,72 @@
+let ExpectedReplicas = datatable(Service:string, ExpectedReplicaCount:int)
+[
+    "admin-portal", 1,
+    "catalogue", 1,
+    "generator-fast", 1,
+    "generator-moderated", 1,
+    "generator-slow", 2,
+    "indexer", 1,
+    "user-portal", 1
+];
+let Heartbeats =
+    AppMetrics
+    | where TimeGenerated >= ago(12h)
+    | where Name == "orakllearn.instance.heartbeat"
+    | extend
+        InstanceId = coalesce(
+            tostring(Properties["instance.name"]),
+            tostring(AppRoleInstance),
+            tostring(AppRoleName),
+            "Unknown"),
+        ServiceName = coalesce(tostring(AppRoleName), tostring(Properties["instance.name"]), "Unknown")
+    | extend Service = replace_regex(
+        replace_regex(
+            replace_regex(ServiceName, @"^[0-9a-fA-F]+-", ""),
+            @"^orakllearn-", ""),
+        @"-+\d+$", "");
+let ServiceHealth =
+    Heartbeats
+    | summarize LastHeartbeat = max(TimeGenerated) by Service;
+let ActiveInstanceCounts =
+    Heartbeats
+    | summarize InstanceLastHeartbeat = max(TimeGenerated) by Service, InstanceId
+    | where InstanceLastHeartbeat > ago(2m)
+    | join kind=leftouter ExpectedReplicas on Service
+    | extend ExpectedReplicaCount = coalesce(ExpectedReplicaCount, 1)
+    | sort by Service asc, InstanceLastHeartbeat desc
+    | serialize
+    | extend InstanceRank = row_number(1, prev(Service) != Service)
+    | where InstanceRank <= ExpectedReplicaCount
+    | summarize RunningInstances = count() by Service;
+let HealthByService =
+    ServiceHealth
+    | join kind=leftouter ActiveInstanceCounts on Service
+    | extend
+        ActiveInstances = coalesce(RunningInstances, 0),
+        Status = case(
+            LastHeartbeat > ago(2m), "Up",
+            LastHeartbeat > ago(3m), "Delayed",
+            "Down");
+union
+(
+    HealthByService
+    | summarize Value = countif(Status == "Up")
+    | extend Title = "Services Up", Status = "Up", SortOrder = 1
+),
+(
+    HealthByService
+    | summarize Value = countif(Status == "Delayed")
+    | extend Title = "Services Delayed", Status = "Delayed", SortOrder = 2
+),
+(
+    HealthByService
+    | summarize Value = countif(Status == "Down")
+    | extend Title = "Services Down", Status = "Down", SortOrder = 3
+),
+(
+    HealthByService
+    | summarize Value = coalesce(toint(sum(ActiveInstances)), 0)
+    | extend Title = "Running Instances", Status = "Up", SortOrder = 4
+)
+| project Title, Status, Value, SortOrder
+| order by SortOrder asc

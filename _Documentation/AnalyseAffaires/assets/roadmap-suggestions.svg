@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">Ordonnancement recommandé des suggestions</title>
+  <desc id="desc">Trois vagues regroupent les fondations, l’extension des usages et la différenciation entreprise avec leurs principales dépendances.</desc>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#64748b"/></marker>
+    <style>
+      .band{fill:#fff;stroke:#c7d0dc;stroke-width:2;rx:18}.p1{fill:#e8f0ff;stroke:#315ca8}.p2{fill:#e8f8f1;stroke:#287a58}.p3{fill:#f5ebff;stroke:#7444a4}
+      .box{stroke-width:2;rx:12}.n{font:700 16px "Segoe UI",Arial;fill:#152238}.t{font:600 15px "Segoe UI",Arial;fill:#182235;text-anchor:middle}.s{font:13px "Segoe UI",Arial;fill:#52637a;text-anchor:middle}
+      .h{font:700 28px "Segoe UI",Arial;fill:#152238}.sh{font:600 19px "Segoe UI",Arial;fill:#334155}.l{stroke:#64748b;stroke-width:2;fill:none;marker-end:url(#a)}.d{stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="1400" height="760" fill="#f7f9fc"/>
+  <text x="45" y="48" class="h">Feuille de route fonctionnelle recommandée</text>
+  <text x="45" y="75" class="n">Les flèches indiquent les dépendances ou accélérateurs principaux.</text>
+
+  <rect x="40" y="105" width="1320" height="175" class="band"/>
+  <text x="65" y="138" class="sh">Vague A — Sécuriser et observer</text>
+  <rect x="80" y="165" width="240" height="80" class="box p1"/>
+  <text x="200" y="197" class="t">01 · Historique</text><text x="200" y="222" class="s">Versions et restauration</text>
+  <rect x="380" y="165" width="240" height="80" class="box p1"/>
+  <text x="500" y="197" class="t">02 · Modèles</text><text x="500" y="222" class="s">Recettes éditoriales</text>
+  <rect x="680" y="165" width="240" height="80" class="box p1"/>
+  <text x="800" y="197" class="t">03 · Travaux</text><text x="800" y="222" class="s">Suivi et contrôle</text>
+  <rect x="980" y="165" width="240" height="80" class="box p1"/>
+  <text x="1100" y="197" class="t">09 · Opérations</text><text x="1100" y="222" class="s">Santé et coûts</text>
+  <path d="M920 205 H980" class="l"/>
+
+  <rect x="40" y="310" width="1320" height="175" class="band"/>
+  <text x="65" y="343" class="sh">Vague B — Étendre les usages</text>
+  <rect x="80" y="370" width="240" height="80" class="box p2"/>
+  <text x="200" y="402" class="t">04 · Import</text><text x="200" y="427" class="s">DOCX, PDF, MD, HTML</text>
+  <rect x="380" y="370" width="240" height="80" class="box p2"/>
+  <text x="500" y="402" class="t">07 · Planificateur</text><text x="500" y="427" class="s">Révision quotidienne</text>
+  <rect x="680" y="370" width="240" height="80" class="box p2"/>
+  <text x="800" y="402" class="t">08 · EPUB</text><text x="800" y="427" class="s">Diffusion hors ligne</text>
+  <rect x="980" y="370" width="240" height="80" class="box p2"/>
+  <text x="1100" y="402" class="t">11 · Routage</text><text x="1100" y="427" class="s">Déploiements et budgets</text>
+  <path d="M800 245 V370" class="l d"/>
+
+  <rect x="40" y="515" width="1320" height="175" class="band"/>
+  <text x="65" y="548" class="sh">Vague C — Différencier l’offre entreprise</text>
+  <rect x="80" y="575" width="240" height="80" class="box p3"/>
+  <text x="200" y="607" class="t">05 · Sources</text><text x="200" y="632" class="s">Citations vérifiées</text>
+  <rect x="380" y="575" width="240" height="80" class="box p3"/>
+  <text x="500" y="607" class="t">06 · Catalogue</text><text x="500" y="632" class="s">Recherche sémantique</text>
+  <rect x="680" y="575" width="240" height="80" class="box p3"/>
+  <text x="800" y="607" class="t">10 · Collaboration</text><text x="800" y="632" class="s">Révision et approbation</text>
+  <rect x="980" y="575" width="240" height="80" class="box p3"/>
+  <text x="1100" y="607" class="t">08 · LMS</text><text x="1100" y="632" class="s">SCORM ou xAPI</text>
+
+  <path d="M200 450 V575" class="l"/>
+  <path d="M320 615 H380" class="l"/>
+  <path d="M200 245 C200 500 720 490 800 575" class="l d"/>
+  <path d="M1100 450 C980 505 450 500 255 575" class="l d"/>
+  <path d="M800 450 C850 500 1020 520 1100 575" class="l d"/>
+</svg>

@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<AssemblyName>ol</AssemblyName>
+		<TargetFramework>net10.0</TargetFramework>
+		<Version>1.2.0</Version>
+		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Azure.Identity" Version="1.21.0" />
+		<PackageReference Include="Azure.ResourceManager" Version="1.14.0" />
+		<PackageReference Include="Azure.ResourceManager.ApplicationInsights" Version="1.1.0" />
+		<PackageReference Include="Azure.ResourceManager.OperationalInsights" Version="1.4.0" />
+		<PackageReference Include="Azure.ResourceManager.Resources" Version="1.12.0" />
+		<PackageReference Include="Azure.ResourceManager.ServiceBus" Version="1.1.0" />
+		<PackageReference Include="Azure.ResourceManager.Storage" Version="1.7.0" />
+		<PackageReference Include="Azure.Storage.Blobs" Version="12.24.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+		<None Update="resources\operations-workbook\**\*.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="templates-containers-envs\**\*" Link="templates-containers-envs\%(RecursiveDir)%(Filename)%(Extension)">
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Include="templates-containers-envs-secrets\**\*" Link="templates-containers-envs-secrets\%(RecursiveDir)%(Filename)%(Extension)">
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Include="templates-docker-compose\**\*" Link="templates-docker-compose\%(RecursiveDir)%(Filename)%(Extension)">
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="..\_LibraryImages\front-book-magicbox.png" Link="assets\front-book-magicbox.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Include="..\JbtiEvolution.OraklLearn.Renderers.Pdf\Resources\Logo_JBTI-Cloud-gradient-2in.png" Link="assets\Logo_JBTI-Cloud-gradient-2in.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Include="..\JbtiEvolution.OraklLearn.Renderers.Pdf\Resources\Logo_OraklLearn.png" Link="assets\Logo_OraklLearn.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Include="..\JbtiEvolution.OraklLearn.Generator\Resources\LegalNotice-en.mp3" Link="assets\LegalNotice-en.mp3">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Include="..\JbtiEvolution.OraklLearn.Generator\Resources\LegalNotice-fr.mp3" Link="assets\LegalNotice-fr.mp3">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+	</ItemGroup>
+
+</Project>

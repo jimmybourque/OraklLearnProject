@@ -1,0 +1,9 @@
+AppEvents
+| where TimeGenerated >= startofday(ago(7d))
+| where Name == "orakllearn.user.activity.api_request"
+| where isempty(UserAuthenticatedId)
+| make-series anonymousApiCallCount = count() default = 0
+    on TimeGenerated
+    from startofday(ago(7d))
+    to now()
+    step 1h

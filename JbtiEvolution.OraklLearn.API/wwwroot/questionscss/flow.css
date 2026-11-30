@@ -1,0 +1,39 @@
+.flow-dragging {
+	background: #e0e0e0;
+	opacity: 0.7;
+	cursor: grabbing;
+	max-width: 250px;
+}
+
+.flow-container {
+	min-width: 200px;
+	max-width: 250px;
+	margin-top: 20px;
+}	
+
+.flow-box {
+	width: 100%;
+	padding: 5px;
+	margin: 10px 0;
+	background-color: #f4f4f4;
+	border: 1px solid #ccc;
+	color: black;
+	text-align: center;
+	border-radius: 5px;
+	cursor: grab;
+	touch-action: none; /* Improves touch performance */
+	word-wrap: break-word; /* Ensures text wraps */
+	overflow-wrap: break-word; /* Provides compatibility for Android and iOS */
+	white-space: normal; /* Ensures text wraps to the next line */			
+}
+
+.flow-box:hover {
+	background-color: #191919;
+	color: white;
+}
+
+.flow-box.dragging {
+	opacity: 0.7;
+	background-color: navy;
+	color: white;
+}
