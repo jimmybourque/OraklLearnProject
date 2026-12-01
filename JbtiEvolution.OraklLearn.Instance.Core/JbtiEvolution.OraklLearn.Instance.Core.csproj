@@ -30,6 +30,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
     <EmbeddedResource Update="CoreMessages.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>CoreMessages.Designer.cs</LastGenOutput>
