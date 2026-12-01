@@ -1,0 +1,50 @@
+LICENCE D’UTILISATION PERSONNELLE
+
+Copyright (c) 2026 Jimmy Bourque — JBTI Evolution
+
+https://orakllearn.com
+
+
+1. Autorisation d’utilisation personnelle
+
+Sous réserve du respect de la présente licence, l’auteur accorde à toute
+personne une licence gratuite, non exclusive, non transférable et révocable
+pour utiliser, copier et modifier ce projet exclusivement à des fins
+personnelles et non professionnelles.
+
+2. Modifications et copies
+
+Les copies et versions modifiées du projet doivent conserver le présent avis
+de droit d’auteur et les conditions de cette licence. Elles ne confèrent aucun
+droit de propriété intellectuelle sur le projet original.
+
+3. Usages interdits sans autorisation
+
+Tout usage commercial ou professionnel est interdit sans une licence ou une
+entente écrite préalable de l’auteur. Sont notamment interdits sans cette
+autorisation :
+
+- l’utilisation dans le cadre d’une activité d’entreprise, d’un emploi, d’un
+  mandat, d’un service professionnel ou d’une organisation;
+- la vente, la location, la distribution payante ou la monétisation du projet
+  ou de ses versions modifiées;
+- l’intégration du projet dans un produit, un service ou une offre commerciale;
+- l’utilisation du projet pour fournir un service à des tiers, contre
+  rémunération ou non, dans un contexte professionnel.
+
+4. Absence de garantie
+
+LE PROJET EST FOURNI « TEL QUEL », SANS GARANTIE D’AUCUNE SORTE, EXPRESSE OU
+IMPLICITE. DANS LA MESURE PERMISE PAR LA LOI, L’AUTEUR NE POURRA ÊTRE TENU
+RESPONSABLE DES DOMMAGES RÉSULTANT DE L’UTILISATION OU DE L’IMPOSSIBILITÉ
+D’UTILISER LE PROJET.
+
+5. Autorisation commerciale ou professionnelle
+
+Pour obtenir une licence ou conclure une entente pour un usage commercial ou
+professionnel, communiquez avec l’auteur : jbourque@orakllearn.com.
+
+6. Résiliation
+
+Les droits accordés par cette licence prennent fin automatiquement en cas de
+non-respect de ses conditions.

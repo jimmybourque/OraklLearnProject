@@ -2,3 +2,82 @@
     font-family: 'Roboto', sans-serif;
     margin: 8px;
 }
+
+.about-page {
+    display: grid;
+    justify-items: center;
+    color: #111;
+}
+
+.about-logo {
+    display: block;
+    max-width: min(320px, 85vw);
+    height: auto;
+    margin: 1.5rem 0;
+}
+
+.license-content {
+    box-sizing: border-box;
+    width: min(100%, 900px);
+    margin: 0 auto 2rem;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    background: #fff;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.75rem rgb(0 0 0 / 12%);
+    font-size: clamp(0.95rem, 1vw + 0.65rem, 1.05rem);
+    line-height: 1.6;
+}
+
+.license-content h1 {
+    margin: 0;
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    line-height: 1.2;
+}
+
+.license-content h2 {
+    margin: 2rem 0 0.5rem;
+    font-size: clamp(1.15rem, 2vw, 1.4rem);
+    line-height: 1.3;
+}
+
+.license-content p,
+.license-content ul {
+    margin: 0.5rem 0;
+}
+
+.license-content ul {
+    padding-left: 1.5rem;
+}
+
+.license-content li + li {
+    margin-top: 0.35rem;
+}
+
+.license-copyright {
+    margin-top: 0.75rem !important;
+    font-weight: 600;
+}
+
+.license-website {
+    margin-bottom: 1.5rem !important;
+}
+
+.license-content a {
+    color: #0b5cad;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    body {
+        margin: 0;
+    }
+
+    .about-logo {
+        margin: 1rem 0;
+    }
+
+    .license-content {
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
