@@ -35,6 +35,9 @@ public sealed class OraklLearnOperationsWorkbookTests
         Assert.Contains(
             "Logo_OraklLearn.png",
             items[0].GetProperty("content").GetProperty("json").GetString());
+        Assert.Contains(
+            "style=\"width: 25%; height: auto;\"",
+            items[0].GetProperty("content").GetProperty("json").GetString());
 
         var queryItems = EnumerateQueryItems(items).ToArray();
 

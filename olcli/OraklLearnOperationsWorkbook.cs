@@ -66,7 +66,7 @@ internal static class OraklLearnOperationsWorkbook
                 type = 1,
                 content = new
                 {
-                    json = $"![OrakLearn logo]({OraklLearnLogoUrl})\n\n# OrakLearn Operations Dashboard\n## Environment: {environmentPrefix}",
+                    json = $"<img src=\"{OraklLearnLogoUrl}\" alt=\"OrakLearn logo\" style=\"width: 25%; height: auto;\" />\n\n# OrakLearn Operations Dashboard\n## Environment: {environmentPrefix}",
                 },
                 name = "dashboard-header",
             },
