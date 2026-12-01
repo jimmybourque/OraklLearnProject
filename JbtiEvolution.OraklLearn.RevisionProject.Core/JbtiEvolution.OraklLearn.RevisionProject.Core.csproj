@@ -25,6 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Azure.Core" Version="1.65.0" />
     <EmbeddedResource Update="Mentions\Mentions.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Mentions.Designer.cs</LastGenOutput>
