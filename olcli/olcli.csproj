@@ -17,7 +17,7 @@
 		<PackageReference Include="Azure.ResourceManager.OperationalInsights" Version="1.4.0" />
 		<PackageReference Include="Azure.ResourceManager.Resources" Version="1.12.0" />
 		<PackageReference Include="Azure.ResourceManager.ServiceBus" Version="1.1.0" />
-		<PackageReference Include="Azure.ResourceManager.Storage" Version="1.7.0" />
+		<PackageReference Include="Azure.ResourceManager.Storage" Version="1.9.0" />
 		<PackageReference Include="Azure.Storage.Blobs" Version="12.24.1" />
 	</ItemGroup>
 
